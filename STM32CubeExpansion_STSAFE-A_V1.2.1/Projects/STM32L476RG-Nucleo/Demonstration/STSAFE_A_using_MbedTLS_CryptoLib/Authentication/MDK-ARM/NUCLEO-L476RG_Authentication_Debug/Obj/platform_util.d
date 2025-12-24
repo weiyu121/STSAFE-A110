@@ -1,0 +1,13 @@
+.\nucleo-l476rg_authentication_debug\obj\platform_util.o: ../../../../../../Middlewares/Third_Party/MbedTLS/library/platform_util.c
+.\nucleo-l476rg_authentication_debug\obj\platform_util.o: ../../../../../../Middlewares/Third_Party/MbedTLS/library/common.h
+.\nucleo-l476rg_authentication_debug\obj\platform_util.o: ../Inc/config_mbedtls.h
+.\nucleo-l476rg_authentication_debug\obj\platform_util.o: ../../../../../../Middlewares/Third_Party/MbedTLS/include/mbedtls/check_config.h
+.\nucleo-l476rg_authentication_debug\obj\platform_util.o: E:\KEIL\ARM\ARMCC\Bin\..\include\limits.h
+.\nucleo-l476rg_authentication_debug\obj\platform_util.o: ../../../../../../Middlewares/Third_Party/MbedTLS/include/mbedtls/platform_util.h
+.\nucleo-l476rg_authentication_debug\obj\platform_util.o: E:\KEIL\ARM\ARMCC\Bin\..\include\stddef.h
+.\nucleo-l476rg_authentication_debug\obj\platform_util.o: ../../../../../../Middlewares/Third_Party/MbedTLS/include/mbedtls/platform.h
+.\nucleo-l476rg_authentication_debug\obj\platform_util.o: E:\KEIL\ARM\ARMCC\Bin\..\include\stdio.h
+.\nucleo-l476rg_authentication_debug\obj\platform_util.o: E:\KEIL\ARM\ARMCC\Bin\..\include\stdlib.h
+.\nucleo-l476rg_authentication_debug\obj\platform_util.o: E:\KEIL\ARM\ARMCC\Bin\..\include\time.h
+.\nucleo-l476rg_authentication_debug\obj\platform_util.o: ../../../../../../Middlewares/Third_Party/MbedTLS/include/mbedtls/threading.h
+.\nucleo-l476rg_authentication_debug\obj\platform_util.o: E:\KEIL\ARM\ARMCC\Bin\..\include\string.h

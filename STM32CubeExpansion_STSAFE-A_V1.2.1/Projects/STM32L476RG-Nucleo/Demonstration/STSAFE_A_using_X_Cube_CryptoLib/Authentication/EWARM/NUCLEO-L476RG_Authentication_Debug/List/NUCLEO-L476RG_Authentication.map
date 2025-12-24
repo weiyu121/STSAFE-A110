@@ -1,0 +1,1035 @@
+###############################################################################
+#
+# IAR ELF Linker V9.20.1.318/W64 for ARM                  04/Oct/2023  17:46:25
+# Copyright 2007-2021 IAR Systems AB.
+#
+#    Output file  =
+#        C:\git\STM32CubeExpansion_STSAFE-A\Projects\STM32L476RG-Nucleo\Demonstration\STSAFE_A_using_X_Cube_CryptoLib\Authentication\EWARM\NUCLEO-L476RG_Authentication_Debug\Exe\NUCLEO-L476RG_Authentication.out
+#    Map file     =
+#        C:\git\STM32CubeExpansion_STSAFE-A\Projects\STM32L476RG-Nucleo\Demonstration\STSAFE_A_using_X_Cube_CryptoLib\Authentication\EWARM\NUCLEO-L476RG_Authentication_Debug\List\NUCLEO-L476RG_Authentication.map
+#    Command line =
+#        -f
+#        C:\git\STM32CubeExpansion_STSAFE-A\Projects\STM32L476RG-Nucleo\Demonstration\STSAFE_A_using_X_Cube_CryptoLib\Authentication\EWARM\NUCLEO-L476RG_Authentication_Debug\Exe\NUCLEO-L476RG_Authentication.out.rsp
+#        (C:\git\STM32CubeExpansion_STSAFE-A\Projects\STM32L476RG-Nucleo\Demonstration\STSAFE_A_using_X_Cube_CryptoLib\Authentication\EWARM\NUCLEO-L476RG_Authentication_Debug\Obj\Application\User\authentication.o
+#        C:\git\STM32CubeExpansion_STSAFE-A\Projects\STM32L476RG-Nucleo\Demonstration\STSAFE_A_using_X_Cube_CryptoLib\Authentication\EWARM\NUCLEO-L476RG_Authentication_Debug\Obj\Application\User\main.o
+#        C:\git\STM32CubeExpansion_STSAFE-A\Projects\STM32L476RG-Nucleo\Demonstration\STSAFE_A_using_X_Cube_CryptoLib\Authentication\EWARM\NUCLEO-L476RG_Authentication_Debug\Obj\Application\EWARM\startup_stm32l476xx.o
+#        C:\git\STM32CubeExpansion_STSAFE-A\Middlewares\ST\STM32_Cryptographic\Lib\STM32CryptographicV3.1.1_CM4_IARv8.a
+#        C:\git\STM32CubeExpansion_STSAFE-A\Projects\STM32L476RG-Nucleo\Demonstration\STSAFE_A_using_X_Cube_CryptoLib\Authentication\EWARM\NUCLEO-L476RG_Authentication_Debug\Obj\Drivers\STM32L4xx_HAL_Driver\stm32l4xx_hal.o
+#        C:\git\STM32CubeExpansion_STSAFE-A\Projects\STM32L476RG-Nucleo\Demonstration\STSAFE_A_using_X_Cube_CryptoLib\Authentication\EWARM\NUCLEO-L476RG_Authentication_Debug\Obj\Drivers\STM32L4xx_HAL_Driver\stm32l4xx_hal_cortex.o
+#        C:\git\STM32CubeExpansion_STSAFE-A\Projects\STM32L476RG-Nucleo\Demonstration\STSAFE_A_using_X_Cube_CryptoLib\Authentication\EWARM\NUCLEO-L476RG_Authentication_Debug\Obj\Drivers\STM32L4xx_HAL_Driver\stm32l4xx_hal_crc.o
+#        C:\git\STM32CubeExpansion_STSAFE-A\Projects\STM32L476RG-Nucleo\Demonstration\STSAFE_A_using_X_Cube_CryptoLib\Authentication\EWARM\NUCLEO-L476RG_Authentication_Debug\Obj\Drivers\STM32L4xx_HAL_Driver\stm32l4xx_hal_crc_ex.o
+#        C:\git\STM32CubeExpansion_STSAFE-A\Projects\STM32L476RG-Nucleo\Demonstration\STSAFE_A_using_X_Cube_CryptoLib\Authentication\EWARM\NUCLEO-L476RG_Authentication_Debug\Obj\Drivers\STM32L4xx_HAL_Driver\stm32l4xx_hal_dma.o
+#        C:\git\STM32CubeExpansion_STSAFE-A\Projects\STM32L476RG-Nucleo\Demonstration\STSAFE_A_using_X_Cube_CryptoLib\Authentication\EWARM\NUCLEO-L476RG_Authentication_Debug\Obj\Drivers\STM32L4xx_HAL_Driver\stm32l4xx_hal_exti.o
+#        C:\git\STM32CubeExpansion_STSAFE-A\Projects\STM32L476RG-Nucleo\Demonstration\STSAFE_A_using_X_Cube_CryptoLib\Authentication\EWARM\NUCLEO-L476RG_Authentication_Debug\Obj\Drivers\STM32L4xx_HAL_Driver\stm32l4xx_hal_gpio.o
+#        C:\git\STM32CubeExpansion_STSAFE-A\Projects\STM32L476RG-Nucleo\Demonstration\STSAFE_A_using_X_Cube_CryptoLib\Authentication\EWARM\NUCLEO-L476RG_Authentication_Debug\Obj\Drivers\STM32L4xx_HAL_Driver\stm32l4xx_hal_i2c.o
+#        C:\git\STM32CubeExpansion_STSAFE-A\Projects\STM32L476RG-Nucleo\Demonstration\STSAFE_A_using_X_Cube_CryptoLib\Authentication\EWARM\NUCLEO-L476RG_Authentication_Debug\Obj\Drivers\STM32L4xx_HAL_Driver\stm32l4xx_hal_i2c_ex.o
+#        C:\git\STM32CubeExpansion_STSAFE-A\Projects\STM32L476RG-Nucleo\Demonstration\STSAFE_A_using_X_Cube_CryptoLib\Authentication\EWARM\NUCLEO-L476RG_Authentication_Debug\Obj\Application\User\stm32l4xx_hal_msp.o
+#        C:\git\STM32CubeExpansion_STSAFE-A\Projects\STM32L476RG-Nucleo\Demonstration\STSAFE_A_using_X_Cube_CryptoLib\Authentication\EWARM\NUCLEO-L476RG_Authentication_Debug\Obj\Drivers\STM32L4xx_HAL_Driver\stm32l4xx_hal_pwr.o
+#        C:\git\STM32CubeExpansion_STSAFE-A\Projects\STM32L476RG-Nucleo\Demonstration\STSAFE_A_using_X_Cube_CryptoLib\Authentication\EWARM\NUCLEO-L476RG_Authentication_Debug\Obj\Drivers\STM32L4xx_HAL_Driver\stm32l4xx_hal_pwr_ex.o
+#        C:\git\STM32CubeExpansion_STSAFE-A\Projects\STM32L476RG-Nucleo\Demonstration\STSAFE_A_using_X_Cube_CryptoLib\Authentication\EWARM\NUCLEO-L476RG_Authentication_Debug\Obj\Drivers\STM32L4xx_HAL_Driver\stm32l4xx_hal_rcc.o
+#        C:\git\STM32CubeExpansion_STSAFE-A\Projects\STM32L476RG-Nucleo\Demonstration\STSAFE_A_using_X_Cube_CryptoLib\Authentication\EWARM\NUCLEO-L476RG_Authentication_Debug\Obj\Drivers\STM32L4xx_HAL_Driver\stm32l4xx_hal_rcc_ex.o
+#        C:\git\STM32CubeExpansion_STSAFE-A\Projects\STM32L476RG-Nucleo\Demonstration\STSAFE_A_using_X_Cube_CryptoLib\Authentication\EWARM\NUCLEO-L476RG_Authentication_Debug\Obj\Drivers\STM32L4xx_HAL_Driver\stm32l4xx_hal_uart.o
+#        C:\git\STM32CubeExpansion_STSAFE-A\Projects\STM32L476RG-Nucleo\Demonstration\STSAFE_A_using_X_Cube_CryptoLib\Authentication\EWARM\NUCLEO-L476RG_Authentication_Debug\Obj\Drivers\STM32L4xx_HAL_Driver\stm32l4xx_hal_uart_ex.o
+#        C:\git\STM32CubeExpansion_STSAFE-A\Projects\STM32L476RG-Nucleo\Demonstration\STSAFE_A_using_X_Cube_CryptoLib\Authentication\EWARM\NUCLEO-L476RG_Authentication_Debug\Obj\Application\User\stm32l4xx_it.o
+#        C:\git\STM32CubeExpansion_STSAFE-A\Projects\STM32L476RG-Nucleo\Demonstration\STSAFE_A_using_X_Cube_CryptoLib\Authentication\EWARM\NUCLEO-L476RG_Authentication_Debug\Obj\Drivers\BSP\STM32L4xx-Nucleo\stm32l4xx_nucleo.o
+#        C:\git\STM32CubeExpansion_STSAFE-A\Projects\STM32L476RG-Nucleo\Demonstration\STSAFE_A_using_X_Cube_CryptoLib\Authentication\EWARM\NUCLEO-L476RG_Authentication_Debug\Obj\Application\User\stm32l4xx_nucleo_bus.o
+#        C:\git\STM32CubeExpansion_STSAFE-A\Projects\STM32L476RG-Nucleo\Demonstration\STSAFE_A_using_X_Cube_CryptoLib\Authentication\EWARM\NUCLEO-L476RG_Authentication_Debug\Obj\Application\User\stm32l4xx_nucleo_crc.o
+#        C:\git\STM32CubeExpansion_STSAFE-A\Projects\STM32L476RG-Nucleo\Demonstration\STSAFE_A_using_X_Cube_CryptoLib\Authentication\EWARM\NUCLEO-L476RG_Authentication_Debug\Obj\Middlewares\STSAFE-A1xx\CoreModules\stsafea_core.o
+#        C:\git\STM32CubeExpansion_STSAFE-A\Projects\STM32L476RG-Nucleo\Demonstration\STSAFE_A_using_X_Cube_CryptoLib\Authentication\EWARM\NUCLEO-L476RG_Authentication_Debug\Obj\Middlewares\STSAFE-A1xx\CoreModules\stsafea_crypto.o
+#        C:\git\STM32CubeExpansion_STSAFE-A\Projects\STM32L476RG-Nucleo\Demonstration\STSAFE_A_using_X_Cube_CryptoLib\Authentication\EWARM\NUCLEO-L476RG_Authentication_Debug\Obj\Middlewares\STSAFE-A1xx\CoreModules\stsafea_service.o
+#        C:\git\STM32CubeExpansion_STSAFE-A\Projects\STM32L476RG-Nucleo\Demonstration\STSAFE_A_using_X_Cube_CryptoLib\Authentication\EWARM\NUCLEO-L476RG_Authentication_Debug\Obj\Application\User\stsafea_service_interface.o
+#        C:\git\STM32CubeExpansion_STSAFE-A\Projects\STM32L476RG-Nucleo\Demonstration\STSAFE_A_using_X_Cube_CryptoLib\Authentication\EWARM\NUCLEO-L476RG_Authentication_Debug\Obj\Drivers\CMSIS\system_stm32l4xx.o
+#        C:\git\STM32CubeExpansion_STSAFE-A\Projects\STM32L476RG-Nucleo\Demonstration\STSAFE_A_using_X_Cube_CryptoLib\Authentication\EWARM\NUCLEO-L476RG_Authentication_Debug\Obj\Middlewares\X509-Parser\x509.o
+#        C:\git\STM32CubeExpansion_STSAFE-A\Projects\STM32L476RG-Nucleo\Demonstration\STSAFE_A_using_X_Cube_CryptoLib\Authentication\EWARM\NUCLEO-L476RG_Authentication_Debug\Obj\Middlewares\X509-Parser\x509_crypto.o
+#        C:\git\STM32CubeExpansion_STSAFE-A\Projects\STM32L476RG-Nucleo\Demonstration\STSAFE_A_using_X_Cube_CryptoLib\Authentication\EWARM\NUCLEO-L476RG_Authentication_Debug\Obj\Middlewares\X509-Parser\x509_subparsing.o
+#        --redirect _Printf=_PrintfFull --redirect _Scanf=_ScanfFull
+#        --no_out_extension -o
+#        C:\git\STM32CubeExpansion_STSAFE-A\Projects\STM32L476RG-Nucleo\Demonstration\STSAFE_A_using_X_Cube_CryptoLib\Authentication\EWARM\NUCLEO-L476RG_Authentication_Debug\Exe\NUCLEO-L476RG_Authentication.out
+#        --map
+#        C:\git\STM32CubeExpansion_STSAFE-A\Projects\STM32L476RG-Nucleo\Demonstration\STSAFE_A_using_X_Cube_CryptoLib\Authentication\EWARM\NUCLEO-L476RG_Authentication_Debug\List\NUCLEO-L476RG_Authentication.map
+#        --config
+#        C:\git\STM32CubeExpansion_STSAFE-A\Projects\STM32L476RG-Nucleo\Demonstration\STSAFE_A_using_X_Cube_CryptoLib\Authentication\EWARM/stm32l476xx_flash.icf
+#        --semihosting --entry __iar_program_start --vfe --text_out locale)
+#
+###############################################################################
+
+*******************************************************************************
+*** RUNTIME MODEL ATTRIBUTES
+***
+
+CppFlavor       = *
+__CPP_Runtime   = 1
+__Heap_Handler  = Basic
+__SystemLibrary = DLib
+__dlib_version  = 6
+
+
+*******************************************************************************
+*** HEAP SELECTION
+***
+
+The basic heap was selected because no calls to memory allocation
+functions were found in the application outside of system library
+functions, and there are calls to deallocation functions in the
+application.
+
+
+*******************************************************************************
+*** PLACEMENT SUMMARY
+***
+
+"A0":  place at address 0x800'0000 { ro section .intvec };
+"P1":  place in [from 0x800'0000 to 0x80f'ffff] { ro };
+define block CSTACK with size = 4'608, alignment = 8 { };
+define block HEAP with size = 1K, alignment = 8 { };
+"P2":  place in [from 0x2000'0000 to 0x2001'7fff] {
+          rw, block CSTACK, block HEAP };
+"P3":  place in [from 0x2000'0000 to 0x2001'7fff] { };
+initialize by copy { rw };
+
+  Section            Kind         Address    Size  Object
+  -------            ----         -------    ----  ------
+"A0":                                       0x188
+  .intvec            ro code   0x800'0000   0x188  startup_stm32l476xx.o [1]
+                             - 0x800'0188   0x188
+
+"P1":                                      0xbc87
+  .text              ro code   0x800'0188  0x21a0  crypto.o [8]
+  .text              ro code   0x800'2328    0xa6  ABImemcpy.o [11]
+  .text              ro code   0x800'23ce    0x1e  xencoding_8859_1.o [9]
+  .text              ro code   0x800'23ec     0x6  ABImemclr4.o [11]
+  .rodata            const     0x800'23f2     0x2  stm32l4xx_nucleo.o [3]
+  .text              ro code   0x800'23f4     0x6  ABImemclr.o [11]
+  .text              ro code   0x800'23fa    0x4c  crypto.o [8]
+  .text              ro code   0x800'2446    0xc2  crypto.o [8]
+  .text              ro code   0x800'2508    0x1c  crypto.o [8]
+  .text              ro code   0x800'2524    0x32  crypto.o [8]
+  .text              ro code   0x800'2556    0x16  crypto.o [8]
+  .text              ro code   0x800'256c    0x8e  crypto.o [8]
+  .text              ro code   0x800'25fa    0x4e  crypto.o [8]
+  .text              ro code   0x800'2648   0x19a  crypto.o [8]
+  .text              ro code   0x800'27e2     0x8  crypto.o [8]
+  .text              ro code   0x800'27ea   0x174  crypto.o [8]
+  .text              ro code   0x800'295e   0x154  crypto.o [8]
+  .text              ro code   0x800'2ab2    0x30  crypto.o [8]
+  .text              ro code   0x800'2ae2    0x14  crypto.o [8]
+  .text              ro code   0x800'2af6   0x13e  crypto.o [8]
+  .text              ro code   0x800'2c34   0x106  crypto.o [8]
+  .rodata            const     0x800'2d3a     0x2  stm32l4xx_nucleo.o [3]
+  .text              ro code   0x800'2d3c    0xb4  crypto.o [8]
+  .text              ro code   0x800'2df0    0x46  crypto.o [8]
+  .rodata            const     0x800'2e36     0x2  stm32l4xx_nucleo.o [3]
+  .text              ro code   0x800'2e38    0x32  ABImemset48.o [11]
+  .rodata            const     0x800'2e6a     0x2  xlocale_c.o [9]
+  .text              ro code   0x800'2e6c    0x66  ABImemset.o [11]
+  .text              ro code   0x800'2ed2    0x24  crypto.o [8]
+  .text              ro code   0x800'2ef6    0x10  crypto.o [8]
+  .text              ro code   0x800'2f06     0xc  crypto.o [8]
+  .rodata            const     0x800'2f12     0x2  xlocale_c.o [9]
+  .text              ro code   0x800'2f14   0x104  crypto.o [8]
+  .text              ro code   0x800'3018    0x3e  crypto.o [8]
+  .text              ro code   0x800'3056    0xbe  crypto.o [8]
+  .text              ro code   0x800'3114    0x3e  crypto.o [8]
+  .text              ro code   0x800'3152   0x25e  crypto.o [8]
+  .text              ro code   0x800'33b0   0x238  crypto.o [8]
+  .text              ro code   0x800'35e8    0x20  crypto.o [8]
+  .text              ro code   0x800'3608    0x66  crypto.o [8]
+  .text              ro code   0x800'366e    0x4a  crypto.o [8]
+  .text              ro code   0x800'36b8    0x56  crypto.o [8]
+  .text              ro code   0x800'370e    0x40  crypto.o [8]
+  .text              ro code   0x800'374e    0x3c  crypto.o [8]
+  .text              ro code   0x800'378a    0x2c  crypto.o [8]
+  .text              ro code   0x800'37b6    0x3a  crypto.o [8]
+  .text              ro code   0x800'37f0    0x56  crypto.o [8]
+  .rodata            const     0x800'3846     0x1  xlocale_c.o [9]
+  .text              ro code   0x800'3848  0x101a  xprintffull.o [9]
+  .text              ro code   0x800'4864    0x7c  xlocale_c.o [9]
+  .text              ro code   0x800'48e0    0x16  strchr.o [11]
+  .text              ro code   0x800'48f8    0x40  xfail_s.o [9]
+  .text              ro code   0x800'4938    0x36  strlen.o [11]
+  .text              ro code   0x800'4970    0x58  memchr.o [11]
+  .text              ro code   0x800'49c8    0x70  frexp.o [10]
+  .text              ro code   0x800'4a38    0x34  DblCmpLe.o [10]
+  .text              ro code   0x800'4a6c    0x34  DblCmpGe.o [10]
+  .text              ro code   0x800'4aa0   0x13a  ldexp.o [10]
+  .text              ro code   0x800'4bdc    0x36  DblToS32.o [10]
+  .text              ro code   0x800'4c14    0x22  S32ToDbl.o [10]
+  .text              ro code   0x800'4c38   0x24e  DblAddSub.o [10]
+  .text              ro code   0x800'4e88   0x246  DblDiv.o [10]
+  .text              ro code   0x800'50d0    0x22  DblToU32.o [10]
+  .text              ro code   0x800'50f4    0x1c  U32ToDbl.o [10]
+  .text              ro code   0x800'5110   0x1aa  DblMul.o [10]
+  .text              ro code   0x800'52ba     0xa  xmbcurmax.o [9]
+  .text              ro code   0x800'52c4   0x230  I64DivMod.o [11]
+  .text              ro code   0x800'54f4     0x6  abort.o [9]
+  .text              ro code   0x800'54fc     0x2  I64DivZer.o [11]
+  .text              ro code   0x800'5500    0x14  exit.o [12]
+  .text              ro code   0x800'5514    0x7c  iarttio.o [12]
+  .text              ro code   0x800'5590     0x8  XShttio.o [9]
+  .text              ro code   0x800'5598   0x9bc  x509_subparsing.o [7]
+  .text              ro code   0x800'5f54    0x68  memcmp.o [11]
+  .text              ro code   0x800'5fbc   0x978  stm32l4xx_hal_rcc.o [5]
+  .text              ro code   0x800'6934    0x60  stm32l4xx_hal.o [5]
+  .text              ro code   0x800'6994     0xc  stm32l4xx_hal.o [5]
+  .text              ro code   0x800'69a0    0x94  stm32l4xx_hal_pwr_ex.o [5]
+  .text              ro code   0x800'6a34   0x180  stm32l4xx_hal_cortex.o [5]
+  .text              ro code   0x800'6bb4     0x2  stm32l4xx_hal_cortex.o [5]
+  .text              ro code   0x800'6bb8   0x7b6  stm32l4xx_hal_uart.o [5]
+  .text              ro code   0x800'736e     0x2  stm32l4xx_hal_uart.o [5]
+  .text              ro code   0x800'7370   0x6a0  stm32l4xx_hal_i2c.o [5]
+  .text              ro code   0x800'7a10    0xb0  stm32l4xx_hal_msp.o [2]
+  .text              ro code   0x800'7ac0    0x14  memset.o [11]
+  .text              ro code   0x800'7ad4   0x404  stm32l4xx_hal_gpio.o [5]
+  .text              ro code   0x800'7ed8   0x5c4  stm32l4xx_nucleo_bus.o [2]
+  .text              ro code   0x800'849c    0x28  stm32l4xx_hal.o [5]
+  .text              ro code   0x800'84c4    0x54  stm32l4xx_nucleo_bus.o [2]
+  .text              ro code   0x800'8518    0xc6  stm32l4xx_hal_i2c_ex.o [5]
+  .text              ro code   0x800'85e0   0x4de  x509.o [7]
+  .text              ro code   0x800'8ac0   0x35c  x509_crypto.o [7]
+  .text              ro code   0x800'8e1c   0x45a  stsafea_core.o [6]
+  .text              ro code   0x800'9278   0x3c4  stsafea_service.o [6]
+  .text              ro code   0x800'963c     0x4  stsafea_crypto.o [6]
+  .text              ro code   0x800'9640     0x6  stsafea_crypto.o [6]
+  .text              ro code   0x800'9648    0xb0  stsafea_service_interface.o [2]
+  .text              ro code   0x800'96f8    0x96  ABImemmove.o [11]
+  .text              ro code   0x800'9790   0x3dc  authentication.o [2]
+  .text              ro code   0x800'9b6c    0x28  printf.o [9]
+  .text              ro code   0x800'9b94    0x16  vla_alloc.o [9]
+  .text              ro code   0x800'9bac   0x13c  heap0.o [9]
+  .text              ro code   0x800'9ce8     0x4  heaptramp0.o [9]
+  .text              ro code   0x800'9cec    0x2c  xgetmemchunk.o [9]
+  .text              ro code   0x800'9d18   0x2ac  stm32l4xx_nucleo.o [3]
+  .text              ro code   0x800'9fc4    0x32  stm32l4xx_nucleo.o [3]
+  .text              ro code   0x800'9ff8   0x234  stm32l4xx_hal_crc.o [5]
+  .text              ro code   0x800'a22c     0x2  stm32l4xx_hal_crc.o [5]
+  .text              ro code   0x800'a22e    0x74  stm32l4xx_hal_crc_ex.o [5]
+  .rodata            const     0x800'a2a4   0x1a4  authentication.o [2]
+  .rodata            const     0x800'a448   0x1a4  authentication.o [2]
+  .rodata            const     0x800'a5ec   0x198  authentication.o [2]
+  .text              ro code   0x800'a784   0x184  main.o [2]
+  .text              ro code   0x800'a908    0x34  stm32l4xx_hal.o [5]
+  .text              ro code   0x800'a93c    0x12  setbuf.o [9]
+  .text              ro code   0x800'a94e    0xaa  setvbuf.o [9]
+  .text              ro code   0x800'a9f8    0xd8  xfspos.o [9]
+  .text              ro code   0x800'aad0    0xac  fflush.o [9]
+  .text              ro code   0x800'ab7c     0xc  xfgpos.o [9]
+  .text              ro code   0x800'ab88    0x4e  lseek.o [12]
+  .text              ro code   0x800'abd6    0x10  write.o [12]
+  .text              ro code   0x800'abe8    0x8c  XShHandles.o [9]
+  .text              ro code   0x800'ac74    0x1e  dwrite.o [12]
+  .text              ro code   0x800'ac92    0x20  iarwstd.o [12]
+  .text              ro code   0x800'acb2    0x22  iarwrite.o [12]
+  .text              ro code   0x800'acd4    0xd0  stm32l4xx_nucleo_crc.o [2]
+  .rodata            const     0x800'ada4    0xb4  x509_subparsing.o [7]
+  .text              ro code   0x800'ae58    0xb4  xfwprep.o [9]
+  .text              ro code   0x800'af0c    0x24  fseek.o [9]
+  .rodata            const     0x800'af30    0xac  authentication.o [2]
+  .rodata            const     0x800'afdc    0x78  stm32l4xx_nucleo_bus.o [2]
+  .text              ro code   0x800'b054    0x78  lz77_init_single.o [11]
+  .rodata            const     0x800'b0cc    0x6c  x509_subparsing.o [7]
+  .text              ro code   0x800'b138    0x60  system_stm32l4xx.o [4]
+  .rodata            const     0x800'b198    0x54  authentication.o [2]
+  .rodata            const     0x800'b1ec    0x54  authentication.o [2]
+  .rodata            const     0x800'b240    0x50  authentication.o [2]
+  .rodata            const     0x800'b290    0x50  x509_subparsing.o [7]
+  .rodata            const     0x800'b2e0    0x4c  authentication.o [2]
+  .rodata            const     0x800'b32c    0x4c  authentication.o [2]
+  .rodata            const     0x800'b378    0x44  authentication.o [2]
+  .text              ro code   0x800'b3bc    0x44  putchar.o [9]
+  .rodata            const     0x800'b400    0x40  authentication.o [2]
+  .rodata            const     0x800'b440    0x40  authentication.o [2]
+  .text              ro code   0x800'b480    0x40  xcloseall.o [9]
+  .text              ro code   0x800'b4c0    0x38  zero_init3.o [11]
+  .rodata            const     0x800'b4f8    0x34  authentication.o [2]
+  .rodata            const     0x800'b52c    0x30  main.o [2]
+  .rodata            const     0x800'b55c    0x30  stm32l4xx_nucleo_bus.o [2]
+  .rodata            const     0x800'b58c    0x30  system_stm32l4xx.o [4]
+  .rodata            const     0x800'b5bc    0x30  x509_crypto.o [7]
+  .rodata            const     0x800'b5ec    0x30  x509_crypto.o [7]
+  .rodata            const     0x800'b61c    0x30  x509_crypto.o [7]
+  .rodata            const     0x800'b64c    0x30  x509_crypto.o [7]
+  .rodata            const     0x800'b67c    0x30  x509_crypto.o [7]
+  .rodata            const     0x800'b6ac    0x30  x509_crypto.o [7]
+  .rodata            const     0x800'b6dc    0x30  x509_crypto.o [7]
+  .rodata            const     0x800'b70c    0x30  x509_crypto.o [7]
+  .rodata            const     0x800'b73c    0x30  x509_crypto.o [7]
+  .rodata            const     0x800'b76c    0x30  x509_crypto.o [7]
+  .rodata            const     0x800'b79c    0x30  x509_crypto.o [7]
+  .rodata            const     0x800'b7cc    0x30  x509_crypto.o [7]
+  .rodata            const     0x800'b7fc    0x30  x509_subparsing.o [7]
+  .rodata            const     0x800'b82c    0x2c  authentication.o [2]
+  .rodata            const     0x800'b858    0x2c  authentication.o [2]
+  .rodata            const     0x800'b884    0x2c  main.o [2]
+  .rodata            const     0x800'b8b0    0x28  authentication.o [2]
+  .rodata            const     0x800'b8d8    0x28  authentication.o [2]
+  .text              ro code   0x800'b900    0x28  data_init.o [11]
+  .rodata            const     0x800'b928    0x24  authentication.o [2]
+  .rodata            const     0x800'b94c    0x24  authentication.o [2]
+  .text              ro code   0x800'b970    0x22  fpinit_M.o [10]
+  .iar.init_table    const     0x800'b994    0x20  - Linker created -
+  .rodata            const     0x800'b9b4    0x20  x509_crypto.o [7]
+  .rodata            const     0x800'b9d4    0x20  x509_crypto.o [7]
+  .rodata            const     0x800'b9f4    0x20  x509_crypto.o [7]
+  .rodata            const     0x800'ba14    0x20  x509_crypto.o [7]
+  .rodata            const     0x800'ba34    0x20  x509_crypto.o [7]
+  .rodata            const     0x800'ba54    0x20  x509_crypto.o [7]
+  .rodata            const     0x800'ba74    0x20  x509_crypto.o [7]
+  .rodata            const     0x800'ba94    0x20  x509_crypto.o [7]
+  .rodata            const     0x800'bab4    0x20  x509_crypto.o [7]
+  .rodata            const     0x800'bad4    0x20  x509_crypto.o [7]
+  .rodata            const     0x800'baf4    0x20  x509_crypto.o [7]
+  .rodata            const     0x800'bb14    0x20  x509_crypto.o [7]
+  .text              ro code   0x800'bb34    0x1e  cmain.o [11]
+  .text              ro code   0x800'bb52     0x4  low_level_init.o [9]
+  .text              ro code   0x800'bb56     0x4  exit.o [9]
+  .text              ro code   0x800'bb5c     0xe  cexit.o [11]
+  .text              ro code   0x800'bb6c    0x1c  cstartup_M.o [11]
+  .text              ro code   0x800'bb88    0x18  stm32l4xx_hal.o [5]
+  .text              ro code   0x800'bba0    0x16  xprout.o [9]
+  .rodata            const     0x800'bbb8    0x10  main.o [2]
+  .rodata            const     0x800'bbc8    0x10  system_stm32l4xx.o [4]
+  .rodata            const     0x800'bbd8    0x10  x509.o [7]
+  .text              ro code   0x800'bbe8    0x10  startup_stm32l476xx.o [1]
+  .text              ro code   0x800'bbf8     0xc  stm32l4xx_it.o [2]
+  .rodata            const     0x800'bc04     0x8  system_stm32l4xx.o [4]
+  .rodata            const     0x800'bc0c     0x8  x509_subparsing.o [7]
+  .text              ro code   0x800'bc14     0x4  startup_stm32l476xx.o [1]
+  .text              ro code   0x800'bc18     0x4  startup_stm32l476xx.o [1]
+  .text              ro code   0x800'bc1c     0x4  startup_stm32l476xx.o [1]
+  .text              ro code   0x800'bc20     0x4  startup_stm32l476xx.o [1]
+  .text              ro code   0x800'bc24     0x4  startup_stm32l476xx.o [1]
+  .text              ro code   0x800'bc28     0x4  startup_stm32l476xx.o [1]
+  .text              ro code   0x800'bc2c     0x4  startup_stm32l476xx.o [1]
+  .text              ro code   0x800'bc30     0x4  startup_stm32l476xx.o [1]
+  .text              ro code   0x800'bc34     0x4  startup_stm32l476xx.o [1]
+  .text              ro code   0x800'bc38     0x4  startup_stm32l476xx.o [1]
+  .text              ro code   0x800'bc3c     0x4  startup_stm32l476xx.o [1]
+  .text              ro code   0x800'bc40     0x4  startup_stm32l476xx.o [1]
+  .text              ro code   0x800'bc44     0x4  startup_stm32l476xx.o [1]
+  .text              ro code   0x800'bc48     0x4  startup_stm32l476xx.o [1]
+  .text              ro code   0x800'bc4c     0x4  startup_stm32l476xx.o [1]
+  .text              ro code   0x800'bc50     0x4  startup_stm32l476xx.o [1]
+  .text              ro code   0x800'bc54     0x4  startup_stm32l476xx.o [1]
+  .text              ro code   0x800'bc58     0x4  startup_stm32l476xx.o [1]
+  .text              ro code   0x800'bc5c     0x4  startup_stm32l476xx.o [1]
+  .text              ro code   0x800'bc60     0x4  startup_stm32l476xx.o [1]
+  .text              ro code   0x800'bc64     0x4  startup_stm32l476xx.o [1]
+  .text              ro code   0x800'bc68     0x4  startup_stm32l476xx.o [1]
+  .text              ro code   0x800'bc6c     0x4  startup_stm32l476xx.o [1]
+  .text              ro code   0x800'bc70     0x4  startup_stm32l476xx.o [1]
+  .text              ro code   0x800'bc74     0x4  startup_stm32l476xx.o [1]
+  .text              ro code   0x800'bc78     0x4  startup_stm32l476xx.o [1]
+  .text              ro code   0x800'bc7c     0x4  startup_stm32l476xx.o [1]
+  .text              ro code   0x800'bc80     0x4  startup_stm32l476xx.o [1]
+  .text              ro code   0x800'bc84     0x4  startup_stm32l476xx.o [1]
+  .text              ro code   0x800'bc88     0x4  startup_stm32l476xx.o [1]
+  .text              ro code   0x800'bc8c     0x4  startup_stm32l476xx.o [1]
+  .text              ro code   0x800'bc90     0x4  startup_stm32l476xx.o [1]
+  .text              ro code   0x800'bc94     0x4  startup_stm32l476xx.o [1]
+  .text              ro code   0x800'bc98     0x4  startup_stm32l476xx.o [1]
+  .text              ro code   0x800'bc9c     0x4  startup_stm32l476xx.o [1]
+  .text              ro code   0x800'bca0     0x4  startup_stm32l476xx.o [1]
+  .text              ro code   0x800'bca4     0x4  startup_stm32l476xx.o [1]
+  .text              ro code   0x800'bca8     0x4  startup_stm32l476xx.o [1]
+  .text              ro code   0x800'bcac     0x4  startup_stm32l476xx.o [1]
+  .text              ro code   0x800'bcb0     0x4  startup_stm32l476xx.o [1]
+  .text              ro code   0x800'bcb4     0x4  startup_stm32l476xx.o [1]
+  .text              ro code   0x800'bcb8     0x4  startup_stm32l476xx.o [1]
+  .text              ro code   0x800'bcbc     0x4  startup_stm32l476xx.o [1]
+  .text              ro code   0x800'bcc0     0x4  startup_stm32l476xx.o [1]
+  .text              ro code   0x800'bcc4     0x4  startup_stm32l476xx.o [1]
+  .text              ro code   0x800'bcc8     0x4  startup_stm32l476xx.o [1]
+  .text              ro code   0x800'bccc     0x4  startup_stm32l476xx.o [1]
+  .text              ro code   0x800'bcd0     0x4  startup_stm32l476xx.o [1]
+  .text              ro code   0x800'bcd4     0x4  startup_stm32l476xx.o [1]
+  .text              ro code   0x800'bcd8     0x4  startup_stm32l476xx.o [1]
+  .text              ro code   0x800'bcdc     0x4  startup_stm32l476xx.o [1]
+  .text              ro code   0x800'bce0     0x4  startup_stm32l476xx.o [1]
+  .text              ro code   0x800'bce4     0x4  startup_stm32l476xx.o [1]
+  .text              ro code   0x800'bce8     0x4  startup_stm32l476xx.o [1]
+  .text              ro code   0x800'bcec     0x4  startup_stm32l476xx.o [1]
+  .text              ro code   0x800'bcf0     0x4  startup_stm32l476xx.o [1]
+  .text              ro code   0x800'bcf4     0x4  startup_stm32l476xx.o [1]
+  .text              ro code   0x800'bcf8     0x4  startup_stm32l476xx.o [1]
+  .text              ro code   0x800'bcfc     0x4  startup_stm32l476xx.o [1]
+  .text              ro code   0x800'bd00     0x4  startup_stm32l476xx.o [1]
+  .text              ro code   0x800'bd04     0x4  startup_stm32l476xx.o [1]
+  .text              ro code   0x800'bd08     0x4  startup_stm32l476xx.o [1]
+  .text              ro code   0x800'bd0c     0x4  startup_stm32l476xx.o [1]
+  .text              ro code   0x800'bd10     0x4  startup_stm32l476xx.o [1]
+  .text              ro code   0x800'bd14     0x4  startup_stm32l476xx.o [1]
+  .text              ro code   0x800'bd18     0x4  startup_stm32l476xx.o [1]
+  .text              ro code   0x800'bd1c     0x4  startup_stm32l476xx.o [1]
+  .text              ro code   0x800'bd20     0x4  startup_stm32l476xx.o [1]
+  .text              ro code   0x800'bd24     0x4  startup_stm32l476xx.o [1]
+  .text              ro code   0x800'bd28     0x4  startup_stm32l476xx.o [1]
+  .text              ro code   0x800'bd2c     0x4  startup_stm32l476xx.o [1]
+  .text              ro code   0x800'bd30     0x4  startup_stm32l476xx.o [1]
+  .text              ro code   0x800'bd34     0x4  startup_stm32l476xx.o [1]
+  .text              ro code   0x800'bd38     0x4  startup_stm32l476xx.o [1]
+  .text              ro code   0x800'bd3c     0x4  startup_stm32l476xx.o [1]
+  .text              ro code   0x800'bd40     0x4  startup_stm32l476xx.o [1]
+  .text              ro code   0x800'bd44     0x4  startup_stm32l476xx.o [1]
+  .text              ro code   0x800'bd48     0x4  startup_stm32l476xx.o [1]
+  .text              ro code   0x800'bd4c     0x4  startup_stm32l476xx.o [1]
+  .text              ro code   0x800'bd50     0x4  startup_stm32l476xx.o [1]
+  .text              ro code   0x800'bd54     0x4  startup_stm32l476xx.o [1]
+  .text              ro code   0x800'bd58     0x4  startup_stm32l476xx.o [1]
+  .text              ro code   0x800'bd5c     0x4  startup_stm32l476xx.o [1]
+  .text              ro code   0x800'bd60     0x4  startup_stm32l476xx.o [1]
+  .text              ro code   0x800'bd64     0x4  startup_stm32l476xx.o [1]
+  .text              ro code   0x800'bd68     0x4  startup_stm32l476xx.o [1]
+  .text              ro code   0x800'bd6c     0x4  startup_stm32l476xx.o [1]
+  .text              ro code   0x800'bd70     0x4  startup_stm32l476xx.o [1]
+  .text              ro code   0x800'bd74     0x4  startup_stm32l476xx.o [1]
+  .text              ro code   0x800'bd78     0x0  cstart_closeall.o [11]
+  .rodata            const     0x800'bd78     0x0  zero_init3.o [11]
+  .rodata            const     0x800'bd78     0x0  lz77_init_single.o [11]
+  Initializer bytes  const     0x800'bd78    0x97  <for P2-P3-1>
+                             - 0x800'be0f  0xbc87
+
+"P2-P3", part 1 of 3:                       0x198
+  P2-P3-1                     0x2000'0000   0x198  <Init block>
+    .data            inited   0x2000'0000     0x4  stm32l4xx_hal.o [5]
+    .data            inited   0x2000'0004     0x4  stm32l4xx_hal.o [5]
+    .data            inited   0x2000'0008     0x4  stm32l4xx_nucleo.o [3]
+    .data            inited   0x2000'000c     0x4  stm32l4xx_nucleo.o [3]
+    .data            inited   0x2000'0010     0x4  stm32l4xx_nucleo.o [3]
+    .data            inited   0x2000'0014     0x4  system_stm32l4xx.o [4]
+    .data            inited   0x2000'0018    0x48  xfiles.o [9]
+    .data            inited   0x2000'0060    0x48  xfiles.o [9]
+    .data            inited   0x2000'00a8    0x48  xfiles.o [9]
+    .data            inited   0x2000'00f0    0x20  xfiles.o [9]
+    .data            inited   0x2000'0110    0x38  xlocale_c.o [9]
+    .data            inited   0x2000'0148    0x48  xlocale_c.o [9]
+    .data            inited   0x2000'0190     0x8  XShttio.o [9]
+                            - 0x2000'0198   0x198
+
+"P2-P3", part 2 of 3:                       0x250
+  .bss               zero     0x2000'0198    0x80  stm32l4xx_nucleo.o [3]
+  .bss               zero     0x2000'0218    0x80  XShHandles.o [9]
+  .bss               zero     0x2000'0298    0x50  xfiles.o [9]
+  .bss               zero     0x2000'02e8    0x50  xfiles.o [9]
+  .bss               zero     0x2000'0338    0x4c  stm32l4xx_nucleo_bus.o [2]
+  .bss               zero     0x2000'0384    0x24  stm32l4xx_nucleo_crc.o [2]
+  .bss               zero     0x2000'03a8    0x24  stsafea_service.o [6]
+  .bss               zero     0x2000'03cc     0x8  heap0.o [9]
+  .bss               zero     0x2000'03d4     0x4  stm32l4xx_hal.o [5]
+  .bss               zero     0x2000'03d8     0x4  stm32l4xx_nucleo_crc.o [2]
+  .bss               zero     0x2000'03dc     0x4  xfail_s.o [9]
+  .bss               zero     0x2000'03e0     0x4  xgetmemchunk.o [9]
+  .bss               zero     0x2000'03e4     0x1  authentication.o [2]
+  .bss               zero     0x2000'03e5     0x1  stm32l4xx_nucleo.o [3]
+                            - 0x2000'03e6   0x24e
+
+"P2-P3", part 3 of 3:                      0x1600
+  CSTACK                      0x2000'03e8  0x1200  <Block>
+    CSTACK           uninit   0x2000'03e8  0x1200  <Block tail>
+  HEAP                        0x2000'15e8   0x400  <Block>
+    HEAP             uninit   0x2000'15e8   0x400  <Block tail>
+                            - 0x2000'19e8  0x1600
+
+Unused ranges:
+
+         From           To      Size
+         ----           --      ----
+   0x800'be0f   0x80f'ffff  0xf'41f1
+  0x2000'19e8  0x2001'7fff  0x1'6618
+
+
+*******************************************************************************
+*** INIT TABLE
+***
+
+          Address      Size
+          -------      ----
+Zero (__iar_zero_init3)
+    1 destination range, total size 0x24e:
+          0x2000'0198  0x24e
+
+Copy/lz77 (__iar_lz77_init_single3)
+    1 source range, total size 0x97 (37% of destination):
+           0x800'bd78   0x97
+    1 destination range, total size 0x198:
+          0x2000'0000  0x198
+
+
+
+*******************************************************************************
+*** MODULE SUMMARY
+***
+
+    Module                       ro code  ro data  rw data
+    ------                       -------  -------  -------
+command line/config:
+    ------------------------------------------------------
+    Total:
+
+C:\git\STM32CubeExpansion_STSAFE-A\Projects\STM32L476RG-Nucleo\Demonstration\STSAFE_A_using_X_Cube_CryptoLib\Authentication\EWARM\NUCLEO-L476RG_Authentication_Debug\Obj\Application\EWARM: [1]
+    startup_stm32l476xx.o            764
+    ------------------------------------------------------
+    Total:                           764
+
+C:\git\STM32CubeExpansion_STSAFE-A\Projects\STM32L476RG-Nucleo\Demonstration\STSAFE_A_using_X_Cube_CryptoLib\Authentication\EWARM\NUCLEO-L476RG_Authentication_Debug\Obj\Application\User: [2]
+    authentication.o                 988    2'308        1
+    main.o                           388      108
+    stm32l4xx_hal_msp.o              176
+    stm32l4xx_it.o                    12
+    stm32l4xx_nucleo_bus.o         1'560      168       76
+    stm32l4xx_nucleo_crc.o           208                40
+    stsafea_service_interface.o      176
+    ------------------------------------------------------
+    Total:                         3'508    2'584      117
+
+C:\git\STM32CubeExpansion_STSAFE-A\Projects\STM32L476RG-Nucleo\Demonstration\STSAFE_A_using_X_Cube_CryptoLib\Authentication\EWARM\NUCLEO-L476RG_Authentication_Debug\Obj\Drivers\BSP\STM32L4xx-Nucleo: [3]
+    stm32l4xx_nucleo.o               734       11      141
+    ------------------------------------------------------
+    Total:                           734       11      141
+
+C:\git\STM32CubeExpansion_STSAFE-A\Projects\STM32L476RG-Nucleo\Demonstration\STSAFE_A_using_X_Cube_CryptoLib\Authentication\EWARM\NUCLEO-L476RG_Authentication_Debug\Obj\Drivers\CMSIS: [4]
+    system_stm32l4xx.o                96       73        4
+    ------------------------------------------------------
+    Total:                            96       73        4
+
+C:\git\STM32CubeExpansion_STSAFE-A\Projects\STM32L476RG-Nucleo\Demonstration\STSAFE_A_using_X_Cube_CryptoLib\Authentication\EWARM\NUCLEO-L476RG_Authentication_Debug\Obj\Drivers\STM32L4xx_HAL_Driver: [5]
+    stm32l4xx_hal.o                  224        2       12
+    stm32l4xx_hal_cortex.o           386
+    stm32l4xx_hal_crc.o              566
+    stm32l4xx_hal_crc_ex.o           116
+    stm32l4xx_hal_gpio.o           1'028
+    stm32l4xx_hal_i2c.o            1'696
+    stm32l4xx_hal_i2c_ex.o           198
+    stm32l4xx_hal_pwr_ex.o           148
+    stm32l4xx_hal_rcc.o            2'424
+    stm32l4xx_hal_uart.o           1'976
+    ------------------------------------------------------
+    Total:                         8'762        2       12
+
+C:\git\STM32CubeExpansion_STSAFE-A\Projects\STM32L476RG-Nucleo\Demonstration\STSAFE_A_using_X_Cube_CryptoLib\Authentication\EWARM\NUCLEO-L476RG_Authentication_Debug\Obj\Middlewares\STSAFE-A1xx\CoreModules: [6]
+    stsafea_core.o                 1'114
+    stsafea_crypto.o                  10
+    stsafea_service.o                964                36
+    ------------------------------------------------------
+    Total:                         2'088                36
+
+C:\git\STM32CubeExpansion_STSAFE-A\Projects\STM32L476RG-Nucleo\Demonstration\STSAFE_A_using_X_Cube_CryptoLib\Authentication\EWARM\NUCLEO-L476RG_Authentication_Debug\Obj\Middlewares\X509-Parser: [7]
+    x509.o                         1'246       16
+    x509_crypto.o                    860      960
+    x509_subparsing.o              2'492      424
+    ------------------------------------------------------
+    Total:                         4'598    1'400
+
+STM32CryptographicV3.1.1_CM4_IARv8.a: [8]
+    crypto.o                      13'644
+    ------------------------------------------------------
+    Total:                        13'644
+
+dl7M_tlf.a: [9]
+    XShHandles.o                     140               128
+    XShttio.o                          8        3        8
+    abort.o                            6
+    exit.o                             4
+    fflush.o                         172
+    fseek.o                           36
+    heap0.o                          316                 8
+    heaptramp0.o                       4
+    low_level_init.o                   4
+    printf.o                          40
+    putchar.o                         68
+    setbuf.o                          18
+    setvbuf.o                        170
+    vla_alloc.o                       22
+    xcloseall.o                       64
+    xencoding_8859_1.o                30
+    xfail_s.o                         64                 4
+    xfgpos.o                          12
+    xfiles.o                                   92      408
+    xfspos.o                         216
+    xfwprep.o                        180
+    xgetmemchunk.o                    44                 4
+    xlocale_c.o                      124       53      128
+    xmbcurmax.o                       10
+    xprintffull.o                  4'122
+    xprout.o                          22
+    ------------------------------------------------------
+    Total:                         5'896      148      688
+
+m7M_tls.a: [10]
+    DblAddSub.o                      590
+    DblCmpGe.o                        52
+    DblCmpLe.o                        52
+    DblDiv.o                         582
+    DblMul.o                         426
+    DblToS32.o                        54
+    DblToU32.o                        34
+    S32ToDbl.o                        34
+    U32ToDbl.o                        28
+    fpinit_M.o                        34
+    frexp.o                          112
+    ldexp.o                          314
+    ------------------------------------------------------
+    Total:                         2'312
+
+rt7M_tl.a: [11]
+    ABImemclr.o                        6
+    ABImemclr4.o                       6
+    ABImemcpy.o                      166
+    ABImemmove.o                     150
+    ABImemset.o                      102
+    ABImemset48.o                     50
+    I64DivMod.o                      560
+    I64DivZer.o                        2
+    cexit.o                           14
+    cmain.o                           30
+    cstart_closeall.o
+    cstartup_M.o                      28
+    data_init.o                       40
+    lz77_init_single.o               120
+    memchr.o                          88
+    memcmp.o                         104
+    memset.o                          20
+    strchr.o                          22
+    strlen.o                          54
+    zero_init3.o                      56
+    ------------------------------------------------------
+    Total:                         1'618
+
+shb_l.a: [12]
+    dwrite.o                          30
+    exit.o                            20
+    iarttio.o                        124
+    iarwrite.o                        34
+    iarwstd.o                         32
+    lseek.o                           78
+    write.o                           16
+    ------------------------------------------------------
+    Total:                           334
+
+    Gaps                              45        6
+    Linker created                             32    5'632
+----------------------------------------------------------
+    Grand Total:                  44'399    4'256    6'630
+
+
+*******************************************************************************
+*** ENTRY LIST
+***
+
+Entry                       Address   Size  Type      Object
+-----                       -------   ----  ----      ------
+.iar.init_table$$Base    0x800'b994          --   Gb  - Linker created -
+.iar.init_table$$Limit   0x800'b9b4          --   Gb  - Linker created -
+?main                    0x800'bb35         Code  Gb  cmain.o [11]
+AHBPrescTable            0x800'bbc8   0x10  Data  Gb  system_stm32l4xx.o [4]
+APBPrescTable            0x800'bc04    0x8  Data  Gb  system_stm32l4xx.o [4]
+Add_Moduli_Big           0x800'18bd   0xb2  Code  Lc  crypto.o [8]
+Aldata                  0x2000'03cc    0x8  Data  Lc  heap0.o [9]
+BSP_COM_Init             0x800'9ea5   0x58  Code  Gb  stm32l4xx_nucleo.o [3]
+BSP_I2C1_DeInit          0x800'7f83   0x22  Code  Gb  stm32l4xx_nucleo_bus.o [2]
+BSP_I2C1_Init            0x800'7f29   0x5a  Code  Gb  stm32l4xx_nucleo_bus.o [2]
+BSP_I2C1_Recv            0x800'7feb   0x46  Code  Gb  stm32l4xx_nucleo_bus.o [2]
+BSP_I2C1_Send            0x800'7fa5   0x46  Code  Gb  stm32l4xx_nucleo_bus.o [2]
+BSP_LED_Init             0x800'9d19   0x5a  Code  Gb  stm32l4xx_nucleo.o [3]
+BSP_LED_Off              0x800'9d93   0x20  Code  Gb  stm32l4xx_nucleo.o [3]
+BSP_LED_On               0x800'9d73   0x20  Code  Gb  stm32l4xx_nucleo.o [3]
+BSP_LED_Toggle           0x800'9db3   0x1e  Code  Gb  stm32l4xx_nucleo.o [3]
+BSP_PB_GetState          0x800'9e87   0x1e  Code  Gb  stm32l4xx_nucleo.o [3]
+BSP_PB_Init              0x800'9dd1   0xb6  Code  Gb  stm32l4xx_nucleo.o [3]
+BUTTON_IRQn              0x800'2e36    0x2  Data  Gb  stm32l4xx_nucleo.o [3]
+BUTTON_PIN               0x800'2d3a    0x2  Data  Gb  stm32l4xx_nucleo.o [3]
+BUTTON_PORT             0x2000'000c    0x4  Data  Gb  stm32l4xx_nucleo.o [3]
+COM_ActiveLogPort       0x2000'03e5    0x1  Data  Lc  stm32l4xx_nucleo.o [3]
+COM_USART               0x2000'0010    0x4  Data  Lc  stm32l4xx_nucleo.o [3]
+CRC16X25_Init            0x800'acd5   0x72  Code  Gb  stm32l4xx_nucleo_crc.o [2]
+CRC_CR                  0x2000'03d8    0x4  Data  Lc  stm32l4xx_nucleo_crc.o [2]
+CRC_Compute              0x800'ad47   0x4c  Code  Gb  stm32l4xx_nucleo_crc.o [2]
+CRC_Handle_16            0x800'a1f5   0x38  Code  Lc  stm32l4xx_hal_crc.o [5]
+CRC_Handle_8             0x800'a15d   0x98  Code  Lc  stm32l4xx_hal_crc.o [5]
+CSTACK$$Base            0x2000'03e8          --   Gb  - Linker created -
+CSTACK$$Limit           0x2000'15e8          --   Gb  - Linker created -
+CacheMore                0x800'4869   0x28  Code  Lc  xlocale_c.o [9]
+ECCcopyPoint             0x800'1c71   0x64  Code  Gb  crypto.o [8]
+ECCfreePoint             0x800'1bf1   0x2c  Code  Gb  crypto.o [8]
+ECCinitEC                0x800'1991  0x18e  Code  Gb  crypto.o [8]
+ECCinitPoint             0x800'1b31   0xb4  Code  Gb  crypto.o [8]
+ECCsetPointCoordinate    0x800'1c33   0x3e  Code  Gb  crypto.o [8]
+ECCsetPointGenerator     0x800'1cf5   0x70  Code  Gb  crypto.o [8]
+ECCvalidatePubKey        0x800'2101  0x1ca  Code  Gb  crypto.o [8]
+ECDSAinitSign            0x800'1d8b   0x6a  Code  Gb  crypto.o [8]
+ECDSAsetSignature        0x800'1dff   0x30  Code  Gb  crypto.o [8]
+ECDSAverify              0x800'1e2f  0x23c  Code  Gb  crypto.o [8]
+Error_Handler            0x800'a907    0x2  Code  Gb  main.o [2]
+ExtractParseVerifyCertificate
+                         0x800'9883  0x12e  Code  Lc  authentication.o [2]
+ExtractParseVerifyCertificate::CASelfSignedCertificate_SPL2
+                         0x800'a2a4  0x1a4  Data  Lc  authentication.o [2]
+ExtractParseVerifyCertificate{11}{12}::CASelfSignedCertificate_DEMO
+                         0x800'a5ec  0x198  Data  Lc  authentication.o [2]
+ExtractParseVerifyCertificate{8}{9}::CASelfSignedCertificate_SPL1
+                         0x800'a448  0x1a4  Data  Lc  authentication.o [2]
+GPIO_PIN                 0x800'23f2    0x2  Data  Gb  stm32l4xx_nucleo.o [3]
+GPIO_PORT               0x2000'0008    0x4  Data  Gb  stm32l4xx_nucleo.o [3]
+GenerateUnsignedChallenge
+                         0x800'9791   0x48  Code  Lc  authentication.o [2]
+GetCertificateSize       0x800'97d9   0xaa  Code  Lc  authentication.o [2]
+HAL_CRCEx_Polynomial_Set
+                         0x800'a22f   0x74  Code  Gb  stm32l4xx_hal_crc_ex.o [5]
+HAL_CRC_Accumulate       0x800'a089   0x64  Code  Gb  stm32l4xx_hal_crc.o [5]
+HAL_CRC_Calculate        0x800'a0ed   0x70  Code  Gb  stm32l4xx_hal_crc.o [5]
+HAL_CRC_Init             0x800'9ff9   0x8a  Code  Gb  stm32l4xx_hal_crc.o [5]
+HAL_Delay                0x800'849d   0x28  Code  Wk  stm32l4xx_hal.o [5]
+HAL_GPIO_DeInit          0x800'7cd9  0x188  Code  Gb  stm32l4xx_hal_gpio.o [5]
+HAL_GPIO_Init            0x800'7ad5  0x204  Code  Gb  stm32l4xx_hal_gpio.o [5]
+HAL_GPIO_ReadPin         0x800'7e61   0x16  Code  Gb  stm32l4xx_hal_gpio.o [5]
+HAL_GPIO_TogglePin       0x800'7e8f   0x1a  Code  Gb  stm32l4xx_hal_gpio.o [5]
+HAL_GPIO_WritePin        0x800'7e77   0x18  Code  Gb  stm32l4xx_hal_gpio.o [5]
+HAL_GetTick              0x800'6995    0xc  Code  Wk  stm32l4xx_hal.o [5]
+HAL_I2CEx_ConfigAnalogFilter
+                         0x800'8519   0x64  Code  Gb  stm32l4xx_hal_i2c_ex.o [5]
+HAL_I2CEx_ConfigDigitalFilter
+                         0x800'857d   0x62  Code  Gb  stm32l4xx_hal_i2c_ex.o [5]
+HAL_I2C_DeInit           0x800'743d   0x42  Code  Gb  stm32l4xx_hal_i2c.o [5]
+HAL_I2C_GetError         0x800'778f    0x4  Code  Gb  stm32l4xx_hal_i2c.o [5]
+HAL_I2C_GetState         0x800'7789    0x6  Code  Gb  stm32l4xx_hal_i2c.o [5]
+HAL_I2C_Init             0x800'7371   0xcc  Code  Gb  stm32l4xx_hal_i2c.o [5]
+HAL_I2C_Master_Receive   0x800'75fd  0x17e  Code  Gb  stm32l4xx_hal_i2c.o [5]
+HAL_I2C_Master_Transmit
+                         0x800'747f  0x17e  Code  Gb  stm32l4xx_hal_i2c.o [5]
+HAL_I2C_MspDeInit        0x800'7a8d   0x22  Code  Gb  stm32l4xx_hal_msp.o [2]
+HAL_I2C_MspInit          0x800'7a3f   0x4e  Code  Gb  stm32l4xx_hal_msp.o [2]
+HAL_IncTick              0x800'bb89   0x18  Code  Wk  stm32l4xx_hal.o [5]
+HAL_Init                 0x800'a909   0x2e  Code  Gb  stm32l4xx_hal.o [5]
+HAL_InitTick             0x800'6935   0x60  Code  Wk  stm32l4xx_hal.o [5]
+HAL_MspInit              0x800'7a11   0x2e  Code  Gb  stm32l4xx_hal_msp.o [2]
+HAL_NVIC_EnableIRQ       0x800'6b55    0xe  Code  Gb  stm32l4xx_hal_cortex.o [5]
+HAL_NVIC_SetPriority     0x800'6b2b   0x2a  Code  Gb  stm32l4xx_hal_cortex.o [5]
+HAL_NVIC_SetPriorityGrouping
+                         0x800'6b1f    0xc  Code  Gb  stm32l4xx_hal_cortex.o [5]
+HAL_PWREx_ControlVoltageScaling
+                         0x800'69ad   0x76  Code  Gb  stm32l4xx_hal_pwr_ex.o [5]
+HAL_PWREx_GetVoltageRange
+                         0x800'69a1    0xc  Code  Gb  stm32l4xx_hal_pwr_ex.o [5]
+HAL_RCC_ClockConfig      0x800'6607  0x14c  Code  Gb  stm32l4xx_hal_rcc.o [5]
+HAL_RCC_GetHCLKFreq      0x800'6827    0x6  Code  Gb  stm32l4xx_hal_rcc.o [5]
+HAL_RCC_GetPCLK1Freq     0x800'682d   0x1a  Code  Gb  stm32l4xx_hal_rcc.o [5]
+HAL_RCC_GetPCLK2Freq     0x800'6847   0x1a  Code  Gb  stm32l4xx_hal_rcc.o [5]
+HAL_RCC_GetSysClockFreq
+                         0x800'6753   0xd4  Code  Gb  stm32l4xx_hal_rcc.o [5]
+HAL_RCC_OscConfig        0x800'5fbd  0x64a  Code  Gb  stm32l4xx_hal_rcc.o [5]
+HAL_SYSTICK_CLKSourceConfig
+                         0x800'6b6f   0x1c  Code  Gb  stm32l4xx_hal_cortex.o [5]
+HAL_SYSTICK_Config       0x800'6b63    0xc  Code  Gb  stm32l4xx_hal_cortex.o [5]
+HAL_SYSTICK_IRQHandler   0x800'6b8b    0x8  Code  Gb  stm32l4xx_hal_cortex.o [5]
+HAL_UART_Init            0x800'6bb9   0x7a  Code  Gb  stm32l4xx_hal_uart.o [5]
+HAL_UART_Transmit        0x800'6c33   0xda  Code  Gb  stm32l4xx_hal_uart.o [5]
+HEAP$$Base              0x2000'15e8          --   Gb  - Linker created -
+HEAP$$Limit             0x2000'19e8          --   Gb  - Linker created -
+HW_IO_Init               0x800'7ed9   0x50  Code  Gb  stm32l4xx_nucleo_bus.o [2]
+HwCtx                   0x2000'03a8   0x24  Data  Lc  stsafea_service.o [6]
+I2C1_MspDeInit           0x800'80b9   0x2a  Code  Lc  stm32l4xx_nucleo_bus.o [2]
+I2C1_MspInit             0x800'8031   0x88  Code  Lc  stm32l4xx_nucleo_bus.o [2]
+I2C_Flush_TXDR           0x800'7793   0x24  Code  Lc  stm32l4xx_hal_i2c.o [5]
+I2C_GetTiming            0x800'80e3  0x396  Code  Lc  stm32l4xx_nucleo_bus.o [2]
+I2C_IsAcknowledgeFailed
+                         0x800'7951   0x8a  Code  Lc  stm32l4xx_hal_i2c.o [5]
+I2C_Recv                 0x800'967b   0x32  Code  Gb  stsafea_service_interface.o [2]
+I2C_Send                 0x800'9649   0x32  Code  Gb  stsafea_service_interface.o [2]
+I2C_TransferConfig       0x800'79db   0x2e  Code  Lc  stm32l4xx_hal_i2c.o [5]
+I2C_WaitOnFlagUntilTimeout
+                         0x800'77b7   0x5e  Code  Lc  stm32l4xx_hal_i2c.o [5]
+I2C_WaitOnRXNEFlagUntilTimeout
+                         0x800'78bf   0x92  Code  Lc  stm32l4xx_hal_i2c.o [5]
+I2C_WaitOnSTOPFlagUntilTimeout
+                         0x800'786d   0x52  Code  Lc  stm32l4xx_hal_i2c.o [5]
+I2C_WaitOnTXISFlagUntilTimeout
+                         0x800'7815   0x58  Code  Lc  stm32l4xx_hal_i2c.o [5]
+K256                     0x800'0948  0x100  Data  Gb  crypto.o [8]
+MSIRangeTable            0x800'b58c   0x30  Data  Gb  system_stm32l4xx.o [4]
+NVIC_EncodePriority      0x800'6aaf   0x40  Code  Lc  stm32l4xx_hal_cortex.o [5]
+P_256_Gx                 0x800'baf4   0x20  Data  Gb  x509_crypto.o [7]
+P_256_Gy                 0x800'bb14   0x20  Data  Gb  x509_crypto.o [7]
+P_256_a                  0x800'ba74   0x20  Data  Gb  x509_crypto.o [7]
+P_256_b                  0x800'ba94   0x20  Data  Gb  x509_crypto.o [7]
+P_256_n                  0x800'bad4   0x20  Data  Gb  x509_crypto.o [7]
+P_256_p                  0x800'bab4   0x20  Data  Gb  x509_crypto.o [7]
+P_384_Gx                 0x800'b79c   0x30  Data  Gb  x509_crypto.o [7]
+P_384_Gy                 0x800'b7cc   0x30  Data  Gb  x509_crypto.o [7]
+P_384_a                  0x800'b6dc   0x30  Data  Gb  x509_crypto.o [7]
+P_384_b                  0x800'b70c   0x30  Data  Gb  x509_crypto.o [7]
+P_384_n                  0x800'b76c   0x30  Data  Gb  x509_crypto.o [7]
+P_384_p                  0x800'b73c   0x30  Data  Gb  x509_crypto.o [7]
+PeripheralAuthentication
+                         0x800'99b1   0xea  Code  Lc  authentication.o [2]
+RCC_SetFlashLatencyFromMSIRange
+                         0x800'6871   0x8a  Code  Lc  stm32l4xx_hal_rcc.o [5]
+Region$$Table$$Base      0x800'b994          --   Gb  - Linker created -
+Region$$Table$$Limit     0x800'b9b4          --   Gb  - Linker created -
+SHA1Final                0x800'05dd   0x54  Code  Gb  crypto.o [8]
+SHA1Init                 0x800'0203   0x22  Code  Gb  crypto.o [8]
+SHA1Transform            0x800'0225  0x372  Code  Lc  crypto.o [8]
+SHA1Update               0x800'0599   0x44  Code  Gb  crypto.o [8]
+SHA1_Append              0x800'01a1   0x20  Code  Gb  crypto.o [8]
+SHA1_Finish              0x800'01cd   0x36  Code  Gb  crypto.o [8]
+SHA1_Init                0x800'0189   0x12  Code  Gb  crypto.o [8]
+SHA224Final              0x800'0b25   0x8a  Code  Gb  crypto.o [8]
+SHA224Init               0x800'0ae7   0x30  Code  Gb  crypto.o [8]
+SHA224_Append            0x800'064d   0x20  Code  Gb  crypto.o [8]
+SHA224_Finish            0x800'066d   0x36  Code  Gb  crypto.o [8]
+SHA224_Init              0x800'063b   0x12  Code  Gb  crypto.o [8]
+SHA256Final              0x800'0d0d   0x4a  Code  Gb  crypto.o [8]
+SHA256Init               0x800'0cc3   0x2e  Code  Gb  crypto.o [8]
+SHA256Transform          0x800'06a5  0x298  Code  Lc  crypto.o [8]
+SHA256Update             0x800'0a49   0x44  Code  Gb  crypto.o [8]
+SHA256_Append            0x800'0c43   0x24  Code  Gb  crypto.o [8]
+SHA256_Finish            0x800'0c67   0x36  Code  Gb  crypto.o [8]
+SHA256_Init              0x800'0c25   0x14  Code  Gb  crypto.o [8]
+SHA384Final              0x800'15e5   0x4a  Code  Gb  crypto.o [8]
+SHA384Init               0x800'159d   0x42  Code  Gb  crypto.o [8]
+SHA384_Append            0x800'0ded   0x20  Code  Gb  crypto.o [8]
+SHA384_Finish            0x800'0e0d   0x36  Code  Gb  crypto.o [8]
+SHA384_Init              0x800'0dd9   0x14  Code  Gb  crypto.o [8]
+SHA512Final              0x800'1765   0x48  Code  Gb  crypto.o [8]
+SHA512Init               0x800'16a1   0x50  Code  Gb  crypto.o [8]
+SHA512Transform          0x800'0e43  0x3fa  Code  Lc  crypto.o [8]
+SHA512Update             0x800'150d   0x90  Code  Gb  crypto.o [8]
+SHA512_Append            0x800'164b   0x20  Code  Gb  crypto.o [8]
+SHA512_Finish            0x800'166b   0x36  Code  Gb  crypto.o [8]
+SHA512_Init              0x800'1637   0x14  Code  Gb  crypto.o [8]
+StSafeA_AssignLVBuffer   0x800'91f1   0x3e  Code  Lc  stsafea_core.o [6]
+StSafeA_AssignLVResponse
+                         0x800'91b9   0x38  Code  Lc  stsafea_core.o [6]
+StSafeA_BuildCommandHeaderCMAC
+                         0x800'925f   0x18  Code  Lc  stsafea_core.o [6]
+StSafeA_Crc16            0x800'95ed   0x4a  Code  Lc  stsafea_service.o [6]
+StSafeA_Delay            0x800'9401   0x14  Code  Gb  stsafea_service.o [6]
+StSafeA_GenerateRandom   0x800'8e7f   0x86  Code  Gb  stsafea_core.o [6]
+StSafeA_GenerateSignature
+                         0x800'8ff3  0x168  Code  Gb  stsafea_core.o [6]
+StSafeA_HW_Init          0x800'9279   0x6e  Code  Gb  stsafea_service.o [6]
+StSafeA_HW_Probe         0x800'96ad   0x2c  Code  Gb  stsafea_service_interface.o [2]
+StSafeA_HostKeys_Init    0x800'963d    0x4  Code  Wk  stsafea_crypto.o [6]
+StSafeA_Init             0x800'8e1d   0x62  Code  Gb  stsafea_core.o [6]
+StSafeA_MAC_SHA_PrePostProcess
+                         0x800'9641    0x6  Code  Gb  stsafea_crypto.o [6]
+StSafeA_Read             0x800'8f05   0xee  Code  Gb  stsafea_core.o [6]
+StSafeA_Receive          0x800'9347   0xba  Code  Gb  stsafea_service.o [6]
+StSafeA_ReceiveBytes     0x800'94b9  0x134  Code  Lc  stsafea_service.o [6]
+StSafeA_ReceiveResponse
+                         0x800'9187   0x32  Code  Lc  stsafea_core.o [6]
+StSafeA_SendBytes        0x800'9415   0xa4  Code  Lc  stsafea_service.o [6]
+StSafeA_SetLVData        0x800'922f   0x30  Code  Lc  stsafea_core.o [6]
+StSafeA_Transmit         0x800'92e7   0x60  Code  Gb  stsafea_service.o [6]
+StSafeA_TransmitCommand
+                         0x800'915b   0x2c  Code  Lc  stsafea_core.o [6]
+SysTick_Config           0x800'6aef   0x30  Code  Lc  stm32l4xx_hal_cortex.o [5]
+SysTick_Handler          0x800'bbf9    0xc  Code  Gb  stm32l4xx_it.o [2]
+SystemClock_Config       0x800'a871   0x96  Code  Gb  main.o [2]
+SystemCoreClock         0x2000'0014    0x4  Data  Gb  system_stm32l4xx.o [4]
+SystemInit               0x800'b139   0x42  Code  Gb  system_stm32l4xx.o [4]
+UART2_MspInit            0x800'9f21   0x78  Code  Lc  stm32l4xx_nucleo.o [3]
+UART_AdvFeatureConfig    0x800'717d   0xda  Code  Gb  stm32l4xx_hal_uart.o [5]
+UART_CheckIdleState      0x800'7257   0x68  Code  Gb  stm32l4xx_hal_uart.o [5]
+UART_SetConfig           0x800'6d0d  0x440  Code  Gb  stm32l4xx_hal_uart.o [5]
+UART_WaitOnFlagUntilTimeout
+                         0x800'72bf   0xb0  Code  Gb  stm32l4xx_hal_uart.o [5]
+_Close_all               0x800'b481   0x40  Code  Gb  xcloseall.o [9]
+_Encoding_8859_1_Mbrlen
+                         0x800'23e1    0x2  Code  Gb  xencoding_8859_1.o [9]
+_Encoding_8859_1_Wctomb
+                         0x800'23cf   0x12  Code  Gb  xencoding_8859_1.o [9]
+_Files                  0x2000'00f0   0x20  Data  Gb  xfiles.o [9]
+_Fspos                   0x800'a9f9   0xd8  Code  Gb  xfspos.o [9]
+_Fwprep                  0x800'ae59   0xb4  Code  Gb  xfwprep.o [9]
+_LitobFull               0x800'46a7  0x10c  Code  Lc  xprintffull.o [9]
+_Locale_lconv           0x2000'0110   0x38  Data  Lc  xlocale_c.o [9]
+_Nnl                     0x800'ab7d    0xc  Code  Gb  xfgpos.o [9]
+_PrintfFull              0x800'3849  0xc28  Code  Gb  xprintffull.o [9]
+_Prout                   0x800'bba1   0x16  Code  Gb  xprout.o [9]
+_PutcharsFull            0x800'4809   0x2e  Code  Lc  xprintffull.o [9]
+_PutstrFull              0x800'45e7   0xc0  Code  Lc  xprintffull.o [9]
+_PuttxtFull              0x800'44db  0x10c  Code  Lc  xprintffull.o [9]
+__NVIC_EnableIRQ         0x800'6a65   0x1e  Code  Lc  stm32l4xx_hal_cortex.o [5]
+__NVIC_GetPriorityGrouping
+                         0x800'6a57    0xc  Code  Lc  stm32l4xx_hal_cortex.o [5]
+__NVIC_SetPriority       0x800'6a83   0x2c  Code  Lc  stm32l4xx_hal_cortex.o [5]
+__NVIC_SetPriorityGrouping
+                         0x800'6a35   0x22  Code  Lc  stm32l4xx_hal_cortex.o [5]
+__aeabi_cdcmple          0x800'4a39         Code  Gb  DblCmpLe.o [10]
+__aeabi_cdrcmple         0x800'4a6d         Code  Gb  DblCmpGe.o [10]
+__aeabi_d2iz             0x800'4bdd         Code  Gb  DblToS32.o [10]
+__aeabi_d2uiz            0x800'50d1         Code  Gb  DblToU32.o [10]
+__aeabi_ddiv             0x800'4e89         Code  Gb  DblDiv.o [10]
+__aeabi_dmul             0x800'5111         Code  Gb  DblMul.o [10]
+__aeabi_dsub             0x800'4da5         Code  Gb  DblAddSub.o [10]
+__aeabi_i2d              0x800'4c15         Code  Gb  S32ToDbl.o [10]
+__aeabi_ldiv0            0x800'54fd         Code  Gb  I64DivZer.o [11]
+__aeabi_memclr           0x800'23f5         Code  Gb  ABImemclr.o [11]
+__aeabi_memclr4          0x800'23ed         Code  Gb  ABImemclr4.o [11]
+__aeabi_memcpy           0x800'2329         Code  Gb  ABImemcpy.o [11]
+__aeabi_memcpy4          0x800'2349         Code  Gb  ABImemcpy.o [11]
+__aeabi_memcpy8          0x800'2349         Code  Gb  ABImemcpy.o [11]
+__aeabi_memmove          0x800'96f9         Code  Gb  ABImemmove.o [11]
+__aeabi_memmove4         0x800'96f9         Code  Gb  ABImemmove.o [11]
+__aeabi_memmove8         0x800'96f9         Code  Gb  ABImemmove.o [11]
+__aeabi_memset           0x800'2e6d         Code  Gb  ABImemset.o [11]
+__aeabi_ui2d             0x800'50f5         Code  Gb  U32ToDbl.o [10]
+__aeabi_uldivmod         0x800'52c5         Code  Gb  I64DivMod.o [11]
+__basic_free             0x800'9c59   0x16  Code  Gb  heap0.o [9]
+__basic_free_intern      0x800'9c6f   0x74  Code  Lc  heap0.o [9]
+__basic_malloc           0x800'9bad   0x18  Code  Gb  heap0.o [9]
+__basic_malloc_intern    0x800'9bc5   0x94  Code  Lc  heap0.o [9]
+__cexit_closeall         0x800'bb5f         Code  Gb  cexit.o [11]
+__cmain                  0x800'bb35         Code  Gb  cmain.o [11]
+__cstart_closeall        0x800'bd78         Data  Gb  cstart_closeall.o [11]
+__data_GetMemChunk       0x800'9ced   0x2c  Code  Gb  xgetmemchunk.o [9]
+__data_GetMemChunk::start
+                        0x2000'03e0    0x4  Data  Lc  xgetmemchunk.o [9]
+__dwrite                 0x800'ac75   0x1e  Code  Gb  dwrite.o [12]
+__exit                   0x800'5501   0x14  Code  Gb  exit.o [12]
+__iar_Fail_s             0x800'48f9   0x1c  Code  Gb  xfail_s.o [9]
+__iar_Mbcurmax           0x800'52bb    0xa  Code  Gb  xmbcurmax.o [9]
+__iar_Memchr             0x800'4971         Code  Gb  memchr.o [11]
+__iar_Memset             0x800'2e6d         Code  Gb  ABImemset.o [11]
+__iar_Memset4_word       0x800'2e39         Code  Gb  ABImemset48.o [11]
+__iar_Memset8_word       0x800'2e39         Code  Gb  ABImemset48.o [11]
+__iar_Memset_word        0x800'2e75         Code  Gb  ABImemset.o [11]
+__iar_Stderr            0x2000'00a8   0x48  Data  Gb  xfiles.o [9]
+__iar_Stdin             0x2000'0018   0x48  Data  Gb  xfiles.o [9]
+__iar_Stdout            0x2000'0060   0x48  Data  Gb  xfiles.o [9]
+__iar_Strchr             0x800'48e1         Code  Gb  strchr.o [11]
+__iar_close_ttio         0x800'5515   0x2c  Code  Gb  iarttio.o [12]
+__iar_data_init3         0x800'b901   0x28  Code  Gb  data_init.o [11]
+__iar_frexp              0x800'49d5         Code  Gb  frexp.o [10]
+__iar_frexpl             0x800'49d5         Code  Gb  frexp.o [10]
+__iar_get_ttio           0x800'5541   0x4c  Code  Gb  iarttio.o [12]
+__iar_globLocale        0x2000'0148   0x48  Data  Lc  xlocale_c.o [9]
+__iar_global_Locale      0x800'4865    0x4  Code  Gb  xlocale_c.o [9]
+__iar_init_vfp           0x800'b971         Code  Gb  fpinit_M.o [10]
+__iar_ldexp64            0x800'4aa1         Code  Gb  ldexp.o [10]
+__iar_lookup_ttioh       0x800'5591    0x8  Code  Gb  XShttio.o [9]
+__iar_lz77_init_single3
+                         0x800'b055   0x78  Code  Gb  lz77_init_single.o [11]
+__iar_program_start      0x800'bb6d         Code  Gb  cstartup_M.o [11]
+__iar_scalbln64          0x800'4aa1         Code  Gb  ldexp.o [10]
+__iar_scalbn64           0x800'4aa1         Code  Gb  ldexp.o [10]
+__iar_sh_Move            0x800'abe9   0x46  Code  Gb  XShHandles.o [9]
+__iar_sh_Pos             0x800'ac2f   0x40  Code  Gb  XShHandles.o [9]
+__iar_sh_stdout          0x800'ac93   0x20  Code  Gb  iarwstd.o [12]
+__iar_sh_write           0x800'acb3   0x22  Code  Gb  iarwrite.o [12]
+__iar_softfp___iar_frexp64
+                         0x800'49c9         Code  Gb  frexp.o [10]
+__iar_softfp_frexp       0x800'49c9         Code  Gb  frexp.o [10]
+__iar_softfp_frexpl      0x800'49c9         Code  Gb  frexp.o [10]
+__iar_ttio_handles      0x2000'0190    0x8  Data  Lc  XShttio.o [9]
+__iar_vla_alloc2         0x800'9b95   0x12  Code  Gb  vla_alloc.o [9]
+__iar_vla_dealloc2       0x800'9ba7    0x4  Code  Gb  vla_alloc.o [9]
+__iar_zero_init3         0x800'b4c1   0x38  Code  Gb  zero_init3.o [11]
+__low_level_init         0x800'bb53    0x4  Code  Gb  low_level_init.o [9]
+__lseek                  0x800'ab89   0x4e  Code  Gb  lseek.o [12]
+__vector_table           0x800'0000         Data  Gb  startup_stm32l476xx.o [1]
+__write                  0x800'abd7   0x10  Code  Gb  write.o [12]
+_call_main               0x800'bb41         Code  Gb  cmain.o [11]
+_exit                    0x800'bb5d         Code  Gb  cexit.o [11]
+_gLocale_mblen           0x800'48cd    0x4  Code  Gb  xlocale_c.o [9]
+_gLocale_mblenInt        0x800'4891   0x2c  Code  Gb  xlocale_c.o [9]
+_gLocale_wctomb          0x800'48d1    0x4  Code  Gb  xlocale_c.o [9]
+_gLocale_wctombInt       0x800'48c9    0x4  Code  Gb  xlocale_c.o [9]
+abort                    0x800'54f5    0x6  Code  Gb  abort.o [9]
+authentication           0x800'9a9b   0x82  Code  Gb  authentication.o [2]
+brainpoolP256r1_Gx       0x800'ba34   0x20  Data  Gb  x509_crypto.o [7]
+brainpoolP256r1_Gy       0x800'ba54   0x20  Data  Gb  x509_crypto.o [7]
+brainpoolP256r1_a        0x800'b9b4   0x20  Data  Gb  x509_crypto.o [7]
+brainpoolP256r1_b        0x800'b9d4   0x20  Data  Gb  x509_crypto.o [7]
+brainpoolP256r1_n        0x800'ba14   0x20  Data  Gb  x509_crypto.o [7]
+brainpoolP256r1_p        0x800'b9f4   0x20  Data  Gb  x509_crypto.o [7]
+brainpoolP384r1_Gx       0x800'b67c   0x30  Data  Gb  x509_crypto.o [7]
+brainpoolP384r1_Gy       0x800'b6ac   0x30  Data  Gb  x509_crypto.o [7]
+brainpoolP384r1_a        0x800'b5bc   0x30  Data  Gb  x509_crypto.o [7]
+brainpoolP384r1_b        0x800'b5ec   0x30  Data  Gb  x509_crypto.o [7]
+brainpoolP384r1_n        0x800'b64c   0x30  Data  Gb  x509_crypto.o [7]
+brainpoolP384r1_p        0x800'b61c   0x30  Data  Gb  x509_crypto.o [7]
+caseInsensitiveCmp       0x800'5a09   0x60  Code  Gb  x509_subparsing.o [7]
+countAttributes          0x800'5ae5   0x7c  Code  Gb  x509_subparsing.o [7]
+dateCompare              0x800'5cc5   0xa8  Code  Gb  x509_subparsing.o [7]
+ebuf                    0x2000'0298   0x50  Data  Lc  xfiles.o [9]
+exit                     0x800'bb57    0x4  Code  Gb  exit.o [9]
+fflush                   0x800'ab45   0x34  Code  Gb  fflush.o [9]
+fflushOne                0x800'aad1   0x74  Code  Lc  fflush.o [9]
+fputc                    0x800'9efd   0x24  Code  Gb  stm32l4xx_nucleo.o [3]
+free                     0x800'9ce9    0x4  Code  Gb  heaptramp0.o [9]
+fseek                    0x800'af0d   0x24  Code  Gb  fseek.o [9]
+getSmallInteger          0x800'570d   0x48  Code  Gb  x509_subparsing.o [7]
+hbus_crc                0x2000'0384   0x24  Data  Gb  stm32l4xx_nucleo_crc.o [2]
+hbus_i2c1               0x2000'0338   0x4c  Data  Gb  stm32l4xx_nucleo_bus.o [2]
+hcom_uart               0x2000'0198   0x80  Data  Gb  stm32l4xx_nucleo.o [3]
+i2c_specs                0x800'afdc   0x78  Data  Lc  stm32l4xx_nucleo_bus.o [2]
+i2c_user_setup           0x800'b55c   0x30  Data  Lc  stm32l4xx_nucleo_bus.o [2]
+identifyASN1TLV          0x800'5599   0xb0  Code  Gb  x509_subparsing.o [7]
+identifyAttribute        0x800'5947   0x54  Code  Gb  x509_subparsing.o [7]
+identifyExtension        0x800'59bd   0x4c  Code  Gb  x509_subparsing.o [7]
+idx                     0x2000'03e4    0x1  Data  Lc  authentication.o [2]
+initIntCert              0x800'85e1   0x52  Code  Gb  x509.o [7]
+isCA                     0x800'8925   0x22  Code  Gb  x509.o [7]
+isParent                 0x800'8947  0x178  Code  Gb  x509.o [7]
+isValidCert              0x800'8857   0xce  Code  Gb  x509.o [7]
+ldexp                    0x800'4aa1         Code  Gb  ldexp.o [10]
+ldexpl                   0x800'4aa1         Code  Gb  ldexp.o [10]
+localeconv               0x800'48d5    0x4  Code  Gb  xlocale_c.o [9]
+main                     0x800'a785   0xd6  Code  Gb  main.o [2]
+memchr                   0x800'4971         Code  Gb  memchr.o [11]
+memcmp                   0x800'5f55         Code  Gb  memcmp.o [11]
+memset                   0x800'7ac1   0x14  Code  Gb  memset.o [11]
+obuf                    0x2000'02e8   0x50  Data  Lc  xfiles.o [9]
+parseAttribute           0x800'5a69   0x7c  Code  Gb  x509_subparsing.o [7]
+parseCert                0x800'87c3   0x94  Code  Gb  x509.o [7]
+parseECCPublicKey        0x800'581d  0x12a  Code  Gb  x509_subparsing.o [7]
+parseECDSAsignature      0x800'569f   0x6e  Code  Gb  x509_subparsing.o [7]
+parseExtension           0x800'5d6d  0x1e8  Code  Gb  x509_subparsing.o [7]
+parseExtensions          0x800'8633   0x5c  Code  Lc  x509.o [7]
+parseInteger             0x800'5649   0x56  Code  Gb  x509_subparsing.o [7]
+parseRDN                 0x800'599b   0x22  Code  Gb  x509_subparsing.o [7]
+parseSignatureAlgorithm
+                         0x800'5755   0x94  Code  Gb  x509_subparsing.o [7]
+parseValidity            0x800'5b61  0x14c  Code  Gb  x509_subparsing.o [7]
+parseX509version         0x800'57e9   0x34  Code  Gb  x509_subparsing.o [7]
+parsetbsCertificate      0x800'8695  0x12e  Code  Lc  x509.o [7]
+printf                   0x800'9b6d   0x28  Code  Gb  printf.o [9]
+putchar                  0x800'b3bd   0x44  Code  Gb  putchar.o [9]
+sFileInfo               0x2000'0218   0x80  Data  Lc  XShHandles.o [9]
+scalbln                  0x800'4aa1         Code  Gb  ldexp.o [10]
+scalblnl                 0x800'4aa1         Code  Gb  ldexp.o [10]
+scalbn                   0x800'4aa1         Code  Gb  ldexp.o [10]
+scalbnl                  0x800'4aa1         Code  Gb  ldexp.o [10]
+scale                    0x800'47b3   0x46  Code  Lc  xprintffull.o [9]
+sec_hand                0x2000'03dc    0x4  Data  Lc  xfail_s.o [9]
+setbuf                   0x800'a93d   0x12  Code  Gb  setbuf.o [9]
+setvbuf                  0x800'a94f   0xaa  Code  Gb  setvbuf.o [9]
+sha512_K                 0x800'1268  0x280  Data  Lc  crypto.o [8]
+strchr                   0x800'48e1         Code  Gb  strchr.o [11]
+strlen                   0x800'4939         Code  Gb  strlen.o [11]
+uwTick                  0x2000'03d4    0x4  Data  Gb  stm32l4xx_hal.o [5]
+uwTickFreq              0x2000'0004    0x4  Data  Gb  stm32l4xx_hal.o [5]
+uwTickPrio              0x2000'0000    0x4  Data  Gb  stm32l4xx_hal.o [5]
+verifyCertSignature      0x800'8ac1  0x10e  Code  Gb  x509_crypto.o [7]
+verifySignature          0x800'8bcf  0x1ee  Code  Gb  x509_crypto.o [7]
+
+
+[1] = C:\git\STM32CubeExpansion_STSAFE-A\Projects\STM32L476RG-Nucleo\Demonstration\STSAFE_A_using_X_Cube_CryptoLib\Authentication\EWARM\NUCLEO-L476RG_Authentication_Debug\Obj\Application\EWARM
+[2] = C:\git\STM32CubeExpansion_STSAFE-A\Projects\STM32L476RG-Nucleo\Demonstration\STSAFE_A_using_X_Cube_CryptoLib\Authentication\EWARM\NUCLEO-L476RG_Authentication_Debug\Obj\Application\User
+[3] = C:\git\STM32CubeExpansion_STSAFE-A\Projects\STM32L476RG-Nucleo\Demonstration\STSAFE_A_using_X_Cube_CryptoLib\Authentication\EWARM\NUCLEO-L476RG_Authentication_Debug\Obj\Drivers\BSP\STM32L4xx-Nucleo
+[4] = C:\git\STM32CubeExpansion_STSAFE-A\Projects\STM32L476RG-Nucleo\Demonstration\STSAFE_A_using_X_Cube_CryptoLib\Authentication\EWARM\NUCLEO-L476RG_Authentication_Debug\Obj\Drivers\CMSIS
+[5] = C:\git\STM32CubeExpansion_STSAFE-A\Projects\STM32L476RG-Nucleo\Demonstration\STSAFE_A_using_X_Cube_CryptoLib\Authentication\EWARM\NUCLEO-L476RG_Authentication_Debug\Obj\Drivers\STM32L4xx_HAL_Driver
+[6] = C:\git\STM32CubeExpansion_STSAFE-A\Projects\STM32L476RG-Nucleo\Demonstration\STSAFE_A_using_X_Cube_CryptoLib\Authentication\EWARM\NUCLEO-L476RG_Authentication_Debug\Obj\Middlewares\STSAFE-A1xx\CoreModules
+[7] = C:\git\STM32CubeExpansion_STSAFE-A\Projects\STM32L476RG-Nucleo\Demonstration\STSAFE_A_using_X_Cube_CryptoLib\Authentication\EWARM\NUCLEO-L476RG_Authentication_Debug\Obj\Middlewares\X509-Parser
+[8] = STM32CryptographicV3.1.1_CM4_IARv8.a
+[9] = dl7M_tlf.a
+[10] = m7M_tls.a
+[11] = rt7M_tl.a
+[12] = shb_l.a
+
+  44'399 bytes of readonly  code memory
+   4'256 bytes of readonly  data memory
+   6'630 bytes of readwrite data memory
+
+Errors: none
+Warnings: none

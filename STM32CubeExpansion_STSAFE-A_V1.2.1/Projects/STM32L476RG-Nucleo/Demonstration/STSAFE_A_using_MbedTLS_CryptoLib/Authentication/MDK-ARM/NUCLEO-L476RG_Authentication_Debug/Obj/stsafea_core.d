@@ -1,0 +1,10 @@
+.\nucleo-l476rg_authentication_debug\obj\stsafea_core.o: ../../../../../../Middlewares/ST/STSAFE_Axx0/CoreModules/Src/stsafea_core.c
+.\nucleo-l476rg_authentication_debug\obj\stsafea_core.o: ../../../../../../Middlewares/ST/STSAFE_Axx0/CoreModules/Inc/stsafea_core.h
+.\nucleo-l476rg_authentication_debug\obj\stsafea_core.o: ../../../../../../Middlewares/ST/STSAFE_Axx0/CoreModules/Inc/stsafeaxxx.h
+.\nucleo-l476rg_authentication_debug\obj\stsafea_core.o: ../../../../../../Middlewares/ST/STSAFE_Axx0/CoreModules/Inc/stsafea110.h
+.\nucleo-l476rg_authentication_debug\obj\stsafea_core.o: ../Inc/stsafea_conf.h
+.\nucleo-l476rg_authentication_debug\obj\stsafea_core.o: E:\KEIL\ARM\ARMCC\Bin\..\include\stdint.h
+.\nucleo-l476rg_authentication_debug\obj\stsafea_core.o: ../../../../../../Middlewares/ST/STSAFE_Axx0/CoreModules/Inc/stsafea_types.h
+.\nucleo-l476rg_authentication_debug\obj\stsafea_core.o: ../../../../../../Middlewares/ST/STSAFE_Axx0/CoreModules/Inc/stsafea_crypto.h
+.\nucleo-l476rg_authentication_debug\obj\stsafea_core.o: ../../../../../../Middlewares/ST/STSAFE_Axx0/CoreModules/Inc/stsafea_service.h
+.\nucleo-l476rg_authentication_debug\obj\stsafea_core.o: E:\KEIL\ARM\ARMCC\Bin\..\include\string.h

@@ -1,0 +1,14 @@
+.\nucleo-l476rg_key_pair_generation_debug\obj\bignum.o: ../../../../../../Middlewares/Third_Party/MbedTLS/library/bignum.c
+.\nucleo-l476rg_key_pair_generation_debug\obj\bignum.o: ../../../../../../Middlewares/Third_Party/MbedTLS/library/common.h
+.\nucleo-l476rg_key_pair_generation_debug\obj\bignum.o: ../Inc/config_mbedtls.h
+.\nucleo-l476rg_key_pair_generation_debug\obj\bignum.o: ../../../../../../Middlewares/Third_Party/MbedTLS/include/mbedtls/check_config.h
+.\nucleo-l476rg_key_pair_generation_debug\obj\bignum.o: E:\KEIL\ARM\ARMCC\Bin\..\include\limits.h
+.\nucleo-l476rg_key_pair_generation_debug\obj\bignum.o: ../../../../../../Middlewares/Third_Party/MbedTLS/include/mbedtls/bignum.h
+.\nucleo-l476rg_key_pair_generation_debug\obj\bignum.o: E:\KEIL\ARM\ARMCC\Bin\..\include\stddef.h
+.\nucleo-l476rg_key_pair_generation_debug\obj\bignum.o: E:\KEIL\ARM\ARMCC\Bin\..\include\stdint.h
+.\nucleo-l476rg_key_pair_generation_debug\obj\bignum.o: ../../../../../../Middlewares/Third_Party/MbedTLS/include/mbedtls/bn_mul.h
+.\nucleo-l476rg_key_pair_generation_debug\obj\bignum.o: ../../../../../../Middlewares/Third_Party/MbedTLS/include/mbedtls/platform_util.h
+.\nucleo-l476rg_key_pair_generation_debug\obj\bignum.o: ../../../../../../Middlewares/Third_Party/MbedTLS/include/mbedtls/error.h
+.\nucleo-l476rg_key_pair_generation_debug\obj\bignum.o: E:\KEIL\ARM\ARMCC\Bin\..\include\string.h
+.\nucleo-l476rg_key_pair_generation_debug\obj\bignum.o: E:\KEIL\ARM\ARMCC\Bin\..\include\stdio.h
+.\nucleo-l476rg_key_pair_generation_debug\obj\bignum.o: E:\KEIL\ARM\ARMCC\Bin\..\include\stdlib.h

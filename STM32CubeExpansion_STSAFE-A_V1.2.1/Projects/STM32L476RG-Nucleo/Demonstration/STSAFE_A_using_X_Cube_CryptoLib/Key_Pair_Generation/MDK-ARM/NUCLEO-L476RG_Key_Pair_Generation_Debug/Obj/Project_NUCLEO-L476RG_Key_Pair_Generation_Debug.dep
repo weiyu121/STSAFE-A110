@@ -1,0 +1,937 @@
+Dependencies for Project 'Project', Target 'NUCLEO-L476RG_Key_Pair_Generation_Debug': (DO NOT MODIFY !)
+CompilerVersion: 5060960::V5.06 update 7 (build 960)::.\ARMCC
+F (startup_stm32l476xx.s)(0x6182A7E3)(--cpu Cortex-M4.fp.sp -g --apcs=interwork --pd "__MICROLIB SETA 1"-I.\RTE\_NUCLEO-L476RG_Key_Pair_Generation_Debug-IE:\KEIL\Packs\ARM\CMSIS\5.8.0\CMSIS\Core\Include-IE:\KEIL\Packs\Keil\STM32L4xx_DFP\2.6.0\Drivers\CMSIS\Device\ST\STM32L4xx\Include--pd "__UVISION_VERSION SETA 536" --pd "_RTE_ SETA 1" --pd "STM32L476xx SETA 1" --pd "_RTE_ SETA 1"--list .\nucleo-l476rg_key_pair_generation_debug\list\startup_stm32l476xx.lst --xref -o .\nucleo-l476rg_key_pair_generation_debug\obj\startup_stm32l476xx.o --depend .\nucleo-l476rg_key_pair_generation_debug\obj\startup_stm32l476xx.d)
+F (../Src/key_pair.c)(0x6182A7E3)(--c99 -c --cpu Cortex-M4.fp.sp -D__MICROLIB -g -O0 --apcs=interwork --split_sections -I ../../../../../../Drivers/STM32L4xx_HAL_Driver/Inc -I ../../../../../../Drivers/CMSIS/Include -I ../../../../../../Drivers/CMSIS/Device/ST/STM32L4xx/Include -I ../../../../../../Drivers/BSP/STM32L4xx_Nucleo -I ../../../../../../Middlewares/ST/STM32_Cryptographic/STM32L4/Inc -I ../../../../../../Middlewares/ST/STSAFE_Axx0/CoreModules/Inc -I ../Inc-I.\RTE\_NUCLEO-L476RG_Key_Pair_Generation_Debug-IE:\KEIL\Packs\ARM\CMSIS\5.8.0\CMSIS\Core\Include-IE:\KEIL\Packs\Keil\STM32L4xx_DFP\2.6.0\Drivers\CMSIS\Device\ST\STM32L4xx\Include-D__UVISION_VERSION="536" -D_RTE_ -DSTM32L476xx -D_RTE_ -DUSE_HAL_DRIVER -DSTM32L476xx -DSTSAFE_A110-o .\nucleo-l476rg_key_pair_generation_debug\obj\key_pair.o --omf_browse .\nucleo-l476rg_key_pair_generation_debug\obj\key_pair.crf --depend .\nucleo-l476rg_key_pair_generation_debug\obj\key_pair.d)
+I (E:\KEIL\ARM\ARMCC\include\stdlib.h)(0x60252374)
+I (E:\KEIL\ARM\ARMCC\include\string.h)(0x6025237E)
+I (../../../../../../Drivers/BSP/STM32L4xx_Nucleo/stm32l4xx_nucleo.h)(0x6182A7DA)
+I (../../../../../../Drivers/STM32L4xx_HAL_Driver/Inc/stm32l4xx_hal.h)(0x6182A7E0)
+I (../Inc/stm32l4xx_hal_conf.h)(0x6182A7E3)
+I (../../../../../../Drivers/STM32L4xx_HAL_Driver/Inc/stm32l4xx_hal_rcc.h)(0x6182A7E0)
+I (../../../../../../Drivers/STM32L4xx_HAL_Driver/Inc/stm32l4xx_hal_def.h)(0x6182A7E0)
+I (../../../../../../Drivers/CMSIS/Device/ST/STM32L4xx/Include/stm32l4xx.h)(0x6182A7DB)
+I (../../../../../../Drivers/CMSIS/Device/ST/STM32L4xx/Include/stm32l476xx.h)(0x6182A7DB)
+I (../../../../../../Drivers/CMSIS/Include/core_cm4.h)(0x6182A7DC)
+I (E:\KEIL\ARM\ARMCC\include\stdint.h)(0x6025237E)
+I (../../../../../../Drivers/CMSIS/Include/cmsis_version.h)(0x6182A7DC)
+I (../../../../../../Drivers/CMSIS/Include/cmsis_compiler.h)(0x6182A7DC)
+I (../../../../../../Drivers/CMSIS/Include/cmsis_armcc.h)(0x6182A7DC)
+I (../../../../../../Drivers/CMSIS/Include/mpu_armv7.h)(0x6182A7DC)
+I (../../../../../../Drivers/CMSIS/Device/ST/STM32L4xx/Include/system_stm32l4xx.h)(0x6182A7DB)
+I (../../../../../../Drivers/STM32L4xx_HAL_Driver/Inc/Legacy/stm32_hal_legacy.h)(0x6182A7E0)
+I (E:\KEIL\ARM\ARMCC\include\stddef.h)(0x6025237E)
+I (../../../../../../Drivers/STM32L4xx_HAL_Driver/Inc/stm32l4xx_hal_rcc_ex.h)(0x6182A7E0)
+I (../../../../../../Drivers/STM32L4xx_HAL_Driver/Inc/stm32l4xx_hal_exti.h)(0x6182A7E0)
+I (../../../../../../Drivers/STM32L4xx_HAL_Driver/Inc/stm32l4xx_hal_gpio.h)(0x6182A7E0)
+I (../../../../../../Drivers/STM32L4xx_HAL_Driver/Inc/stm32l4xx_hal_gpio_ex.h)(0x6182A7E0)
+I (../../../../../../Drivers/STM32L4xx_HAL_Driver/Inc/stm32l4xx_hal_dma.h)(0x6182A7E0)
+I (../../../../../../Drivers/STM32L4xx_HAL_Driver/Inc/stm32l4xx_hal_dma_ex.h)(0x6182A7E0)
+I (../../../../../../Drivers/STM32L4xx_HAL_Driver/Inc/stm32l4xx_hal_cortex.h)(0x6182A7E0)
+I (../../../../../../Drivers/STM32L4xx_HAL_Driver/Inc/stm32l4xx_hal_crc.h)(0x6182A7E0)
+I (../../../../../../Drivers/STM32L4xx_HAL_Driver/Inc/stm32l4xx_hal_crc_ex.h)(0x6182A7E0)
+I (../../../../../../Drivers/STM32L4xx_HAL_Driver/Inc/stm32l4xx_hal_flash.h)(0x6182A7E0)
+I (../../../../../../Drivers/STM32L4xx_HAL_Driver/Inc/stm32l4xx_hal_flash_ex.h)(0x6182A7E0)
+I (../../../../../../Drivers/STM32L4xx_HAL_Driver/Inc/stm32l4xx_hal_flash_ramfunc.h)(0x6182A7E0)
+I (../../../../../../Drivers/STM32L4xx_HAL_Driver/Inc/stm32l4xx_hal_i2c.h)(0x6182A7E0)
+I (../../../../../../Drivers/STM32L4xx_HAL_Driver/Inc/stm32l4xx_hal_i2c_ex.h)(0x6182A7E0)
+I (../../../../../../Drivers/STM32L4xx_HAL_Driver/Inc/stm32l4xx_hal_pwr.h)(0x6182A7E0)
+I (../../../../../../Drivers/STM32L4xx_HAL_Driver/Inc/stm32l4xx_hal_pwr_ex.h)(0x6182A7E0)
+I (../../../../../../Drivers/STM32L4xx_HAL_Driver/Inc/stm32l4xx_hal_uart.h)(0x6182A7E0)
+I (../../../../../../Drivers/STM32L4xx_HAL_Driver/Inc/stm32l4xx_hal_uart_ex.h)(0x6182A7E0)
+I (../Inc/stm32l4xx_nucleo_conf.h)(0x6182A7E3)
+I (../../../../../../Drivers/BSP/STM32L4xx_Nucleo/stm32l4xx_nucleo_errno.h)(0x6182A7DA)
+I (E:\KEIL\ARM\ARMCC\include\stdio.h)(0x60252374)
+I (../Inc/stsafea_interface_conf.h)(0x6182A7E3)
+I (../../../../../../Middlewares/ST/STSAFE_Axx0/CoreModules/Inc/stsafea_crypto.h)(0x64269911)
+I (../../../../../../Middlewares/ST/STSAFE_Axx0/CoreModules/Inc/stsafeaxxx.h)(0x64269911)
+I (../../../../../../Middlewares/ST/STSAFE_Axx0/CoreModules/Inc/stsafea110.h)(0x64269911)
+I (../Inc/stsafea_conf.h)(0x6512F46F)
+I (../../../../../../Middlewares/ST/STSAFE_Axx0/CoreModules/Inc/stsafea_types.h)(0x64269911)
+I (../../../../../../Middlewares/ST/STSAFE_Axx0/CoreModules/Inc/stsafea_core.h)(0x651C1EAA)
+F (../Src/main.c)(0x6182A7E3)(--c99 -c --cpu Cortex-M4.fp.sp -D__MICROLIB -g -O0 --apcs=interwork --split_sections -I ../../../../../../Drivers/STM32L4xx_HAL_Driver/Inc -I ../../../../../../Drivers/CMSIS/Include -I ../../../../../../Drivers/CMSIS/Device/ST/STM32L4xx/Include -I ../../../../../../Drivers/BSP/STM32L4xx_Nucleo -I ../../../../../../Middlewares/ST/STM32_Cryptographic/STM32L4/Inc -I ../../../../../../Middlewares/ST/STSAFE_Axx0/CoreModules/Inc -I ../Inc-I.\RTE\_NUCLEO-L476RG_Key_Pair_Generation_Debug-IE:\KEIL\Packs\ARM\CMSIS\5.8.0\CMSIS\Core\Include-IE:\KEIL\Packs\Keil\STM32L4xx_DFP\2.6.0\Drivers\CMSIS\Device\ST\STM32L4xx\Include-D__UVISION_VERSION="536" -D_RTE_ -DSTM32L476xx -D_RTE_ -DUSE_HAL_DRIVER -DSTM32L476xx -DSTSAFE_A110-o .\nucleo-l476rg_key_pair_generation_debug\obj\main.o --omf_browse .\nucleo-l476rg_key_pair_generation_debug\obj\main.crf --depend .\nucleo-l476rg_key_pair_generation_debug\obj\main.d)
+I (E:\KEIL\ARM\ARMCC\include\stdlib.h)(0x60252374)
+I (../../../../../../Drivers/BSP/STM32L4xx_Nucleo/stm32l4xx_nucleo.h)(0x6182A7DA)
+I (../../../../../../Drivers/STM32L4xx_HAL_Driver/Inc/stm32l4xx_hal.h)(0x6182A7E0)
+I (../Inc/stm32l4xx_hal_conf.h)(0x6182A7E3)
+I (../../../../../../Drivers/STM32L4xx_HAL_Driver/Inc/stm32l4xx_hal_rcc.h)(0x6182A7E0)
+I (../../../../../../Drivers/STM32L4xx_HAL_Driver/Inc/stm32l4xx_hal_def.h)(0x6182A7E0)
+I (../../../../../../Drivers/CMSIS/Device/ST/STM32L4xx/Include/stm32l4xx.h)(0x6182A7DB)
+I (../../../../../../Drivers/CMSIS/Device/ST/STM32L4xx/Include/stm32l476xx.h)(0x6182A7DB)
+I (../../../../../../Drivers/CMSIS/Include/core_cm4.h)(0x6182A7DC)
+I (E:\KEIL\ARM\ARMCC\include\stdint.h)(0x6025237E)
+I (../../../../../../Drivers/CMSIS/Include/cmsis_version.h)(0x6182A7DC)
+I (../../../../../../Drivers/CMSIS/Include/cmsis_compiler.h)(0x6182A7DC)
+I (../../../../../../Drivers/CMSIS/Include/cmsis_armcc.h)(0x6182A7DC)
+I (../../../../../../Drivers/CMSIS/Include/mpu_armv7.h)(0x6182A7DC)
+I (../../../../../../Drivers/CMSIS/Device/ST/STM32L4xx/Include/system_stm32l4xx.h)(0x6182A7DB)
+I (../../../../../../Drivers/STM32L4xx_HAL_Driver/Inc/Legacy/stm32_hal_legacy.h)(0x6182A7E0)
+I (E:\KEIL\ARM\ARMCC\include\stddef.h)(0x6025237E)
+I (../../../../../../Drivers/STM32L4xx_HAL_Driver/Inc/stm32l4xx_hal_rcc_ex.h)(0x6182A7E0)
+I (../../../../../../Drivers/STM32L4xx_HAL_Driver/Inc/stm32l4xx_hal_exti.h)(0x6182A7E0)
+I (../../../../../../Drivers/STM32L4xx_HAL_Driver/Inc/stm32l4xx_hal_gpio.h)(0x6182A7E0)
+I (../../../../../../Drivers/STM32L4xx_HAL_Driver/Inc/stm32l4xx_hal_gpio_ex.h)(0x6182A7E0)
+I (../../../../../../Drivers/STM32L4xx_HAL_Driver/Inc/stm32l4xx_hal_dma.h)(0x6182A7E0)
+I (../../../../../../Drivers/STM32L4xx_HAL_Driver/Inc/stm32l4xx_hal_dma_ex.h)(0x6182A7E0)
+I (../../../../../../Drivers/STM32L4xx_HAL_Driver/Inc/stm32l4xx_hal_cortex.h)(0x6182A7E0)
+I (../../../../../../Drivers/STM32L4xx_HAL_Driver/Inc/stm32l4xx_hal_crc.h)(0x6182A7E0)
+I (../../../../../../Drivers/STM32L4xx_HAL_Driver/Inc/stm32l4xx_hal_crc_ex.h)(0x6182A7E0)
+I (../../../../../../Drivers/STM32L4xx_HAL_Driver/Inc/stm32l4xx_hal_flash.h)(0x6182A7E0)
+I (../../../../../../Drivers/STM32L4xx_HAL_Driver/Inc/stm32l4xx_hal_flash_ex.h)(0x6182A7E0)
+I (../../../../../../Drivers/STM32L4xx_HAL_Driver/Inc/stm32l4xx_hal_flash_ramfunc.h)(0x6182A7E0)
+I (../../../../../../Drivers/STM32L4xx_HAL_Driver/Inc/stm32l4xx_hal_i2c.h)(0x6182A7E0)
+I (../../../../../../Drivers/STM32L4xx_HAL_Driver/Inc/stm32l4xx_hal_i2c_ex.h)(0x6182A7E0)
+I (../../../../../../Drivers/STM32L4xx_HAL_Driver/Inc/stm32l4xx_hal_pwr.h)(0x6182A7E0)
+I (../../../../../../Drivers/STM32L4xx_HAL_Driver/Inc/stm32l4xx_hal_pwr_ex.h)(0x6182A7E0)
+I (../../../../../../Drivers/STM32L4xx_HAL_Driver/Inc/stm32l4xx_hal_uart.h)(0x6182A7E0)
+I (../../../../../../Drivers/STM32L4xx_HAL_Driver/Inc/stm32l4xx_hal_uart_ex.h)(0x6182A7E0)
+I (../Inc/stm32l4xx_nucleo_conf.h)(0x6182A7E3)
+I (../../../../../../Drivers/BSP/STM32L4xx_Nucleo/stm32l4xx_nucleo_errno.h)(0x6182A7DA)
+I (E:\KEIL\ARM\ARMCC\include\stdio.h)(0x60252374)
+I (../Inc/key_pair.h)(0x6182A7E3)
+I (../../../../../../Middlewares/ST/STSAFE_Axx0/CoreModules/Inc/stsafea_core.h)(0x651C1EAA)
+I (../../../../../../Middlewares/ST/STSAFE_Axx0/CoreModules/Inc/stsafeaxxx.h)(0x64269911)
+I (../../../../../../Middlewares/ST/STSAFE_Axx0/CoreModules/Inc/stsafea110.h)(0x64269911)
+I (../Inc/stsafea_conf.h)(0x6512F46F)
+I (../../../../../../Middlewares/ST/STSAFE_Axx0/CoreModules/Inc/stsafea_types.h)(0x64269911)
+F (../Src/stm32l4xx_hal_msp.c)(0x6182A7E3)(--c99 -c --cpu Cortex-M4.fp.sp -D__MICROLIB -g -O0 --apcs=interwork --split_sections -I ../../../../../../Drivers/STM32L4xx_HAL_Driver/Inc -I ../../../../../../Drivers/CMSIS/Include -I ../../../../../../Drivers/CMSIS/Device/ST/STM32L4xx/Include -I ../../../../../../Drivers/BSP/STM32L4xx_Nucleo -I ../../../../../../Middlewares/ST/STM32_Cryptographic/STM32L4/Inc -I ../../../../../../Middlewares/ST/STSAFE_Axx0/CoreModules/Inc -I ../Inc-I.\RTE\_NUCLEO-L476RG_Key_Pair_Generation_Debug-IE:\KEIL\Packs\ARM\CMSIS\5.8.0\CMSIS\Core\Include-IE:\KEIL\Packs\Keil\STM32L4xx_DFP\2.6.0\Drivers\CMSIS\Device\ST\STM32L4xx\Include-D__UVISION_VERSION="536" -D_RTE_ -DSTM32L476xx -D_RTE_ -DUSE_HAL_DRIVER -DSTM32L476xx -DSTSAFE_A110-o .\nucleo-l476rg_key_pair_generation_debug\obj\stm32l4xx_hal_msp.o --omf_browse .\nucleo-l476rg_key_pair_generation_debug\obj\stm32l4xx_hal_msp.crf --depend .\nucleo-l476rg_key_pair_generation_debug\obj\stm32l4xx_hal_msp.d)
+I (../../../../../../Drivers/STM32L4xx_HAL_Driver/Inc/stm32l4xx_hal.h)(0x6182A7E0)
+I (../Inc/stm32l4xx_hal_conf.h)(0x6182A7E3)
+I (../../../../../../Drivers/STM32L4xx_HAL_Driver/Inc/stm32l4xx_hal_rcc.h)(0x6182A7E0)
+I (../../../../../../Drivers/STM32L4xx_HAL_Driver/Inc/stm32l4xx_hal_def.h)(0x6182A7E0)
+I (../../../../../../Drivers/CMSIS/Device/ST/STM32L4xx/Include/stm32l4xx.h)(0x6182A7DB)
+I (../../../../../../Drivers/CMSIS/Device/ST/STM32L4xx/Include/stm32l476xx.h)(0x6182A7DB)
+I (../../../../../../Drivers/CMSIS/Include/core_cm4.h)(0x6182A7DC)
+I (E:\KEIL\ARM\ARMCC\include\stdint.h)(0x6025237E)
+I (../../../../../../Drivers/CMSIS/Include/cmsis_version.h)(0x6182A7DC)
+I (../../../../../../Drivers/CMSIS/Include/cmsis_compiler.h)(0x6182A7DC)
+I (../../../../../../Drivers/CMSIS/Include/cmsis_armcc.h)(0x6182A7DC)
+I (../../../../../../Drivers/CMSIS/Include/mpu_armv7.h)(0x6182A7DC)
+I (../../../../../../Drivers/CMSIS/Device/ST/STM32L4xx/Include/system_stm32l4xx.h)(0x6182A7DB)
+I (../../../../../../Drivers/STM32L4xx_HAL_Driver/Inc/Legacy/stm32_hal_legacy.h)(0x6182A7E0)
+I (E:\KEIL\ARM\ARMCC\include\stddef.h)(0x6025237E)
+I (../../../../../../Drivers/STM32L4xx_HAL_Driver/Inc/stm32l4xx_hal_rcc_ex.h)(0x6182A7E0)
+I (../../../../../../Drivers/STM32L4xx_HAL_Driver/Inc/stm32l4xx_hal_exti.h)(0x6182A7E0)
+I (../../../../../../Drivers/STM32L4xx_HAL_Driver/Inc/stm32l4xx_hal_gpio.h)(0x6182A7E0)
+I (../../../../../../Drivers/STM32L4xx_HAL_Driver/Inc/stm32l4xx_hal_gpio_ex.h)(0x6182A7E0)
+I (../../../../../../Drivers/STM32L4xx_HAL_Driver/Inc/stm32l4xx_hal_dma.h)(0x6182A7E0)
+I (../../../../../../Drivers/STM32L4xx_HAL_Driver/Inc/stm32l4xx_hal_dma_ex.h)(0x6182A7E0)
+I (../../../../../../Drivers/STM32L4xx_HAL_Driver/Inc/stm32l4xx_hal_cortex.h)(0x6182A7E0)
+I (../../../../../../Drivers/STM32L4xx_HAL_Driver/Inc/stm32l4xx_hal_crc.h)(0x6182A7E0)
+I (../../../../../../Drivers/STM32L4xx_HAL_Driver/Inc/stm32l4xx_hal_crc_ex.h)(0x6182A7E0)
+I (../../../../../../Drivers/STM32L4xx_HAL_Driver/Inc/stm32l4xx_hal_flash.h)(0x6182A7E0)
+I (../../../../../../Drivers/STM32L4xx_HAL_Driver/Inc/stm32l4xx_hal_flash_ex.h)(0x6182A7E0)
+I (../../../../../../Drivers/STM32L4xx_HAL_Driver/Inc/stm32l4xx_hal_flash_ramfunc.h)(0x6182A7E0)
+I (../../../../../../Drivers/STM32L4xx_HAL_Driver/Inc/stm32l4xx_hal_i2c.h)(0x6182A7E0)
+I (../../../../../../Drivers/STM32L4xx_HAL_Driver/Inc/stm32l4xx_hal_i2c_ex.h)(0x6182A7E0)
+I (../../../../../../Drivers/STM32L4xx_HAL_Driver/Inc/stm32l4xx_hal_pwr.h)(0x6182A7E0)
+I (../../../../../../Drivers/STM32L4xx_HAL_Driver/Inc/stm32l4xx_hal_pwr_ex.h)(0x6182A7E0)
+I (../../../../../../Drivers/STM32L4xx_HAL_Driver/Inc/stm32l4xx_hal_uart.h)(0x6182A7E0)
+I (../../../../../../Drivers/STM32L4xx_HAL_Driver/Inc/stm32l4xx_hal_uart_ex.h)(0x6182A7E0)
+F (../Src/stm32l4xx_it.c)(0x6182A7E3)(--c99 -c --cpu Cortex-M4.fp.sp -D__MICROLIB -g -O0 --apcs=interwork --split_sections -I ../../../../../../Drivers/STM32L4xx_HAL_Driver/Inc -I ../../../../../../Drivers/CMSIS/Include -I ../../../../../../Drivers/CMSIS/Device/ST/STM32L4xx/Include -I ../../../../../../Drivers/BSP/STM32L4xx_Nucleo -I ../../../../../../Middlewares/ST/STM32_Cryptographic/STM32L4/Inc -I ../../../../../../Middlewares/ST/STSAFE_Axx0/CoreModules/Inc -I ../Inc-I.\RTE\_NUCLEO-L476RG_Key_Pair_Generation_Debug-IE:\KEIL\Packs\ARM\CMSIS\5.8.0\CMSIS\Core\Include-IE:\KEIL\Packs\Keil\STM32L4xx_DFP\2.6.0\Drivers\CMSIS\Device\ST\STM32L4xx\Include-D__UVISION_VERSION="536" -D_RTE_ -DSTM32L476xx -D_RTE_ -DUSE_HAL_DRIVER -DSTM32L476xx -DSTSAFE_A110-o .\nucleo-l476rg_key_pair_generation_debug\obj\stm32l4xx_it.o --omf_browse .\nucleo-l476rg_key_pair_generation_debug\obj\stm32l4xx_it.crf --depend .\nucleo-l476rg_key_pair_generation_debug\obj\stm32l4xx_it.d)
+I (../../../../../../Drivers/STM32L4xx_HAL_Driver/Inc/stm32l4xx_hal.h)(0x6182A7E0)
+I (../Inc/stm32l4xx_hal_conf.h)(0x6182A7E3)
+I (../../../../../../Drivers/STM32L4xx_HAL_Driver/Inc/stm32l4xx_hal_rcc.h)(0x6182A7E0)
+I (../../../../../../Drivers/STM32L4xx_HAL_Driver/Inc/stm32l4xx_hal_def.h)(0x6182A7E0)
+I (../../../../../../Drivers/CMSIS/Device/ST/STM32L4xx/Include/stm32l4xx.h)(0x6182A7DB)
+I (../../../../../../Drivers/CMSIS/Device/ST/STM32L4xx/Include/stm32l476xx.h)(0x6182A7DB)
+I (../../../../../../Drivers/CMSIS/Include/core_cm4.h)(0x6182A7DC)
+I (E:\KEIL\ARM\ARMCC\include\stdint.h)(0x6025237E)
+I (../../../../../../Drivers/CMSIS/Include/cmsis_version.h)(0x6182A7DC)
+I (../../../../../../Drivers/CMSIS/Include/cmsis_compiler.h)(0x6182A7DC)
+I (../../../../../../Drivers/CMSIS/Include/cmsis_armcc.h)(0x6182A7DC)
+I (../../../../../../Drivers/CMSIS/Include/mpu_armv7.h)(0x6182A7DC)
+I (../../../../../../Drivers/CMSIS/Device/ST/STM32L4xx/Include/system_stm32l4xx.h)(0x6182A7DB)
+I (../../../../../../Drivers/STM32L4xx_HAL_Driver/Inc/Legacy/stm32_hal_legacy.h)(0x6182A7E0)
+I (E:\KEIL\ARM\ARMCC\include\stddef.h)(0x6025237E)
+I (../../../../../../Drivers/STM32L4xx_HAL_Driver/Inc/stm32l4xx_hal_rcc_ex.h)(0x6182A7E0)
+I (../../../../../../Drivers/STM32L4xx_HAL_Driver/Inc/stm32l4xx_hal_exti.h)(0x6182A7E0)
+I (../../../../../../Drivers/STM32L4xx_HAL_Driver/Inc/stm32l4xx_hal_gpio.h)(0x6182A7E0)
+I (../../../../../../Drivers/STM32L4xx_HAL_Driver/Inc/stm32l4xx_hal_gpio_ex.h)(0x6182A7E0)
+I (../../../../../../Drivers/STM32L4xx_HAL_Driver/Inc/stm32l4xx_hal_dma.h)(0x6182A7E0)
+I (../../../../../../Drivers/STM32L4xx_HAL_Driver/Inc/stm32l4xx_hal_dma_ex.h)(0x6182A7E0)
+I (../../../../../../Drivers/STM32L4xx_HAL_Driver/Inc/stm32l4xx_hal_cortex.h)(0x6182A7E0)
+I (../../../../../../Drivers/STM32L4xx_HAL_Driver/Inc/stm32l4xx_hal_crc.h)(0x6182A7E0)
+I (../../../../../../Drivers/STM32L4xx_HAL_Driver/Inc/stm32l4xx_hal_crc_ex.h)(0x6182A7E0)
+I (../../../../../../Drivers/STM32L4xx_HAL_Driver/Inc/stm32l4xx_hal_flash.h)(0x6182A7E0)
+I (../../../../../../Drivers/STM32L4xx_HAL_Driver/Inc/stm32l4xx_hal_flash_ex.h)(0x6182A7E0)
+I (../../../../../../Drivers/STM32L4xx_HAL_Driver/Inc/stm32l4xx_hal_flash_ramfunc.h)(0x6182A7E0)
+I (../../../../../../Drivers/STM32L4xx_HAL_Driver/Inc/stm32l4xx_hal_i2c.h)(0x6182A7E0)
+I (../../../../../../Drivers/STM32L4xx_HAL_Driver/Inc/stm32l4xx_hal_i2c_ex.h)(0x6182A7E0)
+I (../../../../../../Drivers/STM32L4xx_HAL_Driver/Inc/stm32l4xx_hal_pwr.h)(0x6182A7E0)
+I (../../../../../../Drivers/STM32L4xx_HAL_Driver/Inc/stm32l4xx_hal_pwr_ex.h)(0x6182A7E0)
+I (../../../../../../Drivers/STM32L4xx_HAL_Driver/Inc/stm32l4xx_hal_uart.h)(0x6182A7E0)
+I (../../../../../../Drivers/STM32L4xx_HAL_Driver/Inc/stm32l4xx_hal_uart_ex.h)(0x6182A7E0)
+I (../Inc/stm32l4xx_it.h)(0x6182A7E3)
+F (../Src/stm32l4xx_nucleo_bus.c)(0x6182A7E3)(--c99 -c --cpu Cortex-M4.fp.sp -D__MICROLIB -g -O0 --apcs=interwork --split_sections -I ../../../../../../Drivers/STM32L4xx_HAL_Driver/Inc -I ../../../../../../Drivers/CMSIS/Include -I ../../../../../../Drivers/CMSIS/Device/ST/STM32L4xx/Include -I ../../../../../../Drivers/BSP/STM32L4xx_Nucleo -I ../../../../../../Middlewares/ST/STM32_Cryptographic/STM32L4/Inc -I ../../../../../../Middlewares/ST/STSAFE_Axx0/CoreModules/Inc -I ../Inc-I.\RTE\_NUCLEO-L476RG_Key_Pair_Generation_Debug-IE:\KEIL\Packs\ARM\CMSIS\5.8.0\CMSIS\Core\Include-IE:\KEIL\Packs\Keil\STM32L4xx_DFP\2.6.0\Drivers\CMSIS\Device\ST\STM32L4xx\Include-D__UVISION_VERSION="536" -D_RTE_ -DSTM32L476xx -D_RTE_ -DUSE_HAL_DRIVER -DSTM32L476xx -DSTSAFE_A110-o .\nucleo-l476rg_key_pair_generation_debug\obj\stm32l4xx_nucleo_bus.o --omf_browse .\nucleo-l476rg_key_pair_generation_debug\obj\stm32l4xx_nucleo_bus.crf --depend .\nucleo-l476rg_key_pair_generation_debug\obj\stm32l4xx_nucleo_bus.d)
+I (../../../../../../Drivers/BSP/STM32L4xx_Nucleo/stm32l4xx_nucleo_errno.h)(0x6182A7DA)
+I (../Inc/stm32l4xx_nucleo_bus.h)(0x6182A7E3)
+I (../Inc/stm32l4xx_nucleo_conf.h)(0x6182A7E3)
+I (../../../../../../Drivers/STM32L4xx_HAL_Driver/Inc/stm32l4xx_hal.h)(0x6182A7E0)
+I (../Inc/stm32l4xx_hal_conf.h)(0x6182A7E3)
+I (../../../../../../Drivers/STM32L4xx_HAL_Driver/Inc/stm32l4xx_hal_rcc.h)(0x6182A7E0)
+I (../../../../../../Drivers/STM32L4xx_HAL_Driver/Inc/stm32l4xx_hal_def.h)(0x6182A7E0)
+I (../../../../../../Drivers/CMSIS/Device/ST/STM32L4xx/Include/stm32l4xx.h)(0x6182A7DB)
+I (../../../../../../Drivers/CMSIS/Device/ST/STM32L4xx/Include/stm32l476xx.h)(0x6182A7DB)
+I (../../../../../../Drivers/CMSIS/Include/core_cm4.h)(0x6182A7DC)
+I (E:\KEIL\ARM\ARMCC\include\stdint.h)(0x6025237E)
+I (../../../../../../Drivers/CMSIS/Include/cmsis_version.h)(0x6182A7DC)
+I (../../../../../../Drivers/CMSIS/Include/cmsis_compiler.h)(0x6182A7DC)
+I (../../../../../../Drivers/CMSIS/Include/cmsis_armcc.h)(0x6182A7DC)
+I (../../../../../../Drivers/CMSIS/Include/mpu_armv7.h)(0x6182A7DC)
+I (../../../../../../Drivers/CMSIS/Device/ST/STM32L4xx/Include/system_stm32l4xx.h)(0x6182A7DB)
+I (../../../../../../Drivers/STM32L4xx_HAL_Driver/Inc/Legacy/stm32_hal_legacy.h)(0x6182A7E0)
+I (E:\KEIL\ARM\ARMCC\include\stddef.h)(0x6025237E)
+I (../../../../../../Drivers/STM32L4xx_HAL_Driver/Inc/stm32l4xx_hal_rcc_ex.h)(0x6182A7E0)
+I (../../../../../../Drivers/STM32L4xx_HAL_Driver/Inc/stm32l4xx_hal_exti.h)(0x6182A7E0)
+I (../../../../../../Drivers/STM32L4xx_HAL_Driver/Inc/stm32l4xx_hal_gpio.h)(0x6182A7E0)
+I (../../../../../../Drivers/STM32L4xx_HAL_Driver/Inc/stm32l4xx_hal_gpio_ex.h)(0x6182A7E0)
+I (../../../../../../Drivers/STM32L4xx_HAL_Driver/Inc/stm32l4xx_hal_dma.h)(0x6182A7E0)
+I (../../../../../../Drivers/STM32L4xx_HAL_Driver/Inc/stm32l4xx_hal_dma_ex.h)(0x6182A7E0)
+I (../../../../../../Drivers/STM32L4xx_HAL_Driver/Inc/stm32l4xx_hal_cortex.h)(0x6182A7E0)
+I (../../../../../../Drivers/STM32L4xx_HAL_Driver/Inc/stm32l4xx_hal_crc.h)(0x6182A7E0)
+I (../../../../../../Drivers/STM32L4xx_HAL_Driver/Inc/stm32l4xx_hal_crc_ex.h)(0x6182A7E0)
+I (../../../../../../Drivers/STM32L4xx_HAL_Driver/Inc/stm32l4xx_hal_flash.h)(0x6182A7E0)
+I (../../../../../../Drivers/STM32L4xx_HAL_Driver/Inc/stm32l4xx_hal_flash_ex.h)(0x6182A7E0)
+I (../../../../../../Drivers/STM32L4xx_HAL_Driver/Inc/stm32l4xx_hal_flash_ramfunc.h)(0x6182A7E0)
+I (../../../../../../Drivers/STM32L4xx_HAL_Driver/Inc/stm32l4xx_hal_i2c.h)(0x6182A7E0)
+I (../../../../../../Drivers/STM32L4xx_HAL_Driver/Inc/stm32l4xx_hal_i2c_ex.h)(0x6182A7E0)
+I (../../../../../../Drivers/STM32L4xx_HAL_Driver/Inc/stm32l4xx_hal_pwr.h)(0x6182A7E0)
+I (../../../../../../Drivers/STM32L4xx_HAL_Driver/Inc/stm32l4xx_hal_pwr_ex.h)(0x6182A7E0)
+I (../../../../../../Drivers/STM32L4xx_HAL_Driver/Inc/stm32l4xx_hal_uart.h)(0x6182A7E0)
+I (../../../../../../Drivers/STM32L4xx_HAL_Driver/Inc/stm32l4xx_hal_uart_ex.h)(0x6182A7E0)
+I (../../../../../../Drivers/BSP/STM32L4xx_Nucleo/stm32l4xx_nucleo.h)(0x6182A7DA)
+I (E:\KEIL\ARM\ARMCC\include\stdio.h)(0x60252374)
+F (..\Src\stm32l4xx_nucleo_crc.c)(0x6182A7E3)(--c99 -c --cpu Cortex-M4.fp.sp -D__MICROLIB -g -O0 --apcs=interwork --split_sections -I ../../../../../../Drivers/STM32L4xx_HAL_Driver/Inc -I ../../../../../../Drivers/CMSIS/Include -I ../../../../../../Drivers/CMSIS/Device/ST/STM32L4xx/Include -I ../../../../../../Drivers/BSP/STM32L4xx_Nucleo -I ../../../../../../Middlewares/ST/STM32_Cryptographic/STM32L4/Inc -I ../../../../../../Middlewares/ST/STSAFE_Axx0/CoreModules/Inc -I ../Inc-I.\RTE\_NUCLEO-L476RG_Key_Pair_Generation_Debug-IE:\KEIL\Packs\ARM\CMSIS\5.8.0\CMSIS\Core\Include-IE:\KEIL\Packs\Keil\STM32L4xx_DFP\2.6.0\Drivers\CMSIS\Device\ST\STM32L4xx\Include-D__UVISION_VERSION="536" -D_RTE_ -DSTM32L476xx -D_RTE_ -DUSE_HAL_DRIVER -DSTM32L476xx -DSTSAFE_A110-o .\nucleo-l476rg_key_pair_generation_debug\obj\stm32l4xx_nucleo_crc.o --omf_browse .\nucleo-l476rg_key_pair_generation_debug\obj\stm32l4xx_nucleo_crc.crf --depend .\nucleo-l476rg_key_pair_generation_debug\obj\stm32l4xx_nucleo_crc.d)
+I (../../../../../../Drivers/BSP/STM32L4xx_Nucleo/stm32l4xx_nucleo_errno.h)(0x6182A7DA)
+I (../Inc/stm32l4xx_nucleo_crc.h)(0x6182A7E3)
+I (../Inc/stm32l4xx_nucleo_conf.h)(0x6182A7E3)
+I (../../../../../../Drivers/STM32L4xx_HAL_Driver/Inc/stm32l4xx_hal.h)(0x6182A7E0)
+I (../Inc/stm32l4xx_hal_conf.h)(0x6182A7E3)
+I (../../../../../../Drivers/STM32L4xx_HAL_Driver/Inc/stm32l4xx_hal_rcc.h)(0x6182A7E0)
+I (../../../../../../Drivers/STM32L4xx_HAL_Driver/Inc/stm32l4xx_hal_def.h)(0x6182A7E0)
+I (../../../../../../Drivers/CMSIS/Device/ST/STM32L4xx/Include/stm32l4xx.h)(0x6182A7DB)
+I (../../../../../../Drivers/CMSIS/Device/ST/STM32L4xx/Include/stm32l476xx.h)(0x6182A7DB)
+I (../../../../../../Drivers/CMSIS/Include/core_cm4.h)(0x6182A7DC)
+I (E:\KEIL\ARM\ARMCC\include\stdint.h)(0x6025237E)
+I (../../../../../../Drivers/CMSIS/Include/cmsis_version.h)(0x6182A7DC)
+I (../../../../../../Drivers/CMSIS/Include/cmsis_compiler.h)(0x6182A7DC)
+I (../../../../../../Drivers/CMSIS/Include/cmsis_armcc.h)(0x6182A7DC)
+I (../../../../../../Drivers/CMSIS/Include/mpu_armv7.h)(0x6182A7DC)
+I (../../../../../../Drivers/CMSIS/Device/ST/STM32L4xx/Include/system_stm32l4xx.h)(0x6182A7DB)
+I (../../../../../../Drivers/STM32L4xx_HAL_Driver/Inc/Legacy/stm32_hal_legacy.h)(0x6182A7E0)
+I (E:\KEIL\ARM\ARMCC\include\stddef.h)(0x6025237E)
+I (../../../../../../Drivers/STM32L4xx_HAL_Driver/Inc/stm32l4xx_hal_rcc_ex.h)(0x6182A7E0)
+I (../../../../../../Drivers/STM32L4xx_HAL_Driver/Inc/stm32l4xx_hal_exti.h)(0x6182A7E0)
+I (../../../../../../Drivers/STM32L4xx_HAL_Driver/Inc/stm32l4xx_hal_gpio.h)(0x6182A7E0)
+I (../../../../../../Drivers/STM32L4xx_HAL_Driver/Inc/stm32l4xx_hal_gpio_ex.h)(0x6182A7E0)
+I (../../../../../../Drivers/STM32L4xx_HAL_Driver/Inc/stm32l4xx_hal_dma.h)(0x6182A7E0)
+I (../../../../../../Drivers/STM32L4xx_HAL_Driver/Inc/stm32l4xx_hal_dma_ex.h)(0x6182A7E0)
+I (../../../../../../Drivers/STM32L4xx_HAL_Driver/Inc/stm32l4xx_hal_cortex.h)(0x6182A7E0)
+I (../../../../../../Drivers/STM32L4xx_HAL_Driver/Inc/stm32l4xx_hal_crc.h)(0x6182A7E0)
+I (../../../../../../Drivers/STM32L4xx_HAL_Driver/Inc/stm32l4xx_hal_crc_ex.h)(0x6182A7E0)
+I (../../../../../../Drivers/STM32L4xx_HAL_Driver/Inc/stm32l4xx_hal_flash.h)(0x6182A7E0)
+I (../../../../../../Drivers/STM32L4xx_HAL_Driver/Inc/stm32l4xx_hal_flash_ex.h)(0x6182A7E0)
+I (../../../../../../Drivers/STM32L4xx_HAL_Driver/Inc/stm32l4xx_hal_flash_ramfunc.h)(0x6182A7E0)
+I (../../../../../../Drivers/STM32L4xx_HAL_Driver/Inc/stm32l4xx_hal_i2c.h)(0x6182A7E0)
+I (../../../../../../Drivers/STM32L4xx_HAL_Driver/Inc/stm32l4xx_hal_i2c_ex.h)(0x6182A7E0)
+I (../../../../../../Drivers/STM32L4xx_HAL_Driver/Inc/stm32l4xx_hal_pwr.h)(0x6182A7E0)
+I (../../../../../../Drivers/STM32L4xx_HAL_Driver/Inc/stm32l4xx_hal_pwr_ex.h)(0x6182A7E0)
+I (../../../../../../Drivers/STM32L4xx_HAL_Driver/Inc/stm32l4xx_hal_uart.h)(0x6182A7E0)
+I (../../../../../../Drivers/STM32L4xx_HAL_Driver/Inc/stm32l4xx_hal_uart_ex.h)(0x6182A7E0)
+F (../Src/stsafea_crypto_interface.c)(0x6182A7E3)(--c99 -c --cpu Cortex-M4.fp.sp -D__MICROLIB -g -O0 --apcs=interwork --split_sections -I ../../../../../../Drivers/STM32L4xx_HAL_Driver/Inc -I ../../../../../../Drivers/CMSIS/Include -I ../../../../../../Drivers/CMSIS/Device/ST/STM32L4xx/Include -I ../../../../../../Drivers/BSP/STM32L4xx_Nucleo -I ../../../../../../Middlewares/ST/STM32_Cryptographic/STM32L4/Inc -I ../../../../../../Middlewares/ST/STSAFE_Axx0/CoreModules/Inc -I ../Inc-I.\RTE\_NUCLEO-L476RG_Key_Pair_Generation_Debug-IE:\KEIL\Packs\ARM\CMSIS\5.8.0\CMSIS\Core\Include-IE:\KEIL\Packs\Keil\STM32L4xx_DFP\2.6.0\Drivers\CMSIS\Device\ST\STM32L4xx\Include-D__UVISION_VERSION="536" -D_RTE_ -DSTM32L476xx -D_RTE_ -DUSE_HAL_DRIVER -DSTM32L476xx -DSTSAFE_A110-o .\nucleo-l476rg_key_pair_generation_debug\obj\stsafea_crypto_interface.o --omf_browse .\nucleo-l476rg_key_pair_generation_debug\obj\stsafea_crypto_interface.crf --depend .\nucleo-l476rg_key_pair_generation_debug\obj\stsafea_crypto_interface.d)
+I (E:\KEIL\ARM\ARMCC\include\stdlib.h)(0x60252374)
+I (E:\KEIL\ARM\ARMCC\include\string.h)(0x6025237E)
+I (../../../../../../Middlewares/ST/STSAFE_Axx0/CoreModules/Inc/stsafea_crypto.h)(0x64269911)
+I (../../../../../../Middlewares/ST/STSAFE_Axx0/CoreModules/Inc/stsafeaxxx.h)(0x64269911)
+I (../../../../../../Middlewares/ST/STSAFE_Axx0/CoreModules/Inc/stsafea110.h)(0x64269911)
+I (../Inc/stsafea_conf.h)(0x6512F46F)
+I (E:\KEIL\ARM\ARMCC\include\stdint.h)(0x6025237E)
+I (../../../../../../Middlewares/ST/STSAFE_Axx0/CoreModules/Inc/stsafea_types.h)(0x64269911)
+I (../Inc/stsafea_interface_conf.h)(0x6182A7E3)
+I (../../../../../../Drivers/CMSIS/Device/ST/STM32L4xx/Include/stm32l4xx.h)(0x6182A7DB)
+I (../../../../../../Drivers/CMSIS/Device/ST/STM32L4xx/Include/stm32l476xx.h)(0x6182A7DB)
+I (../../../../../../Drivers/CMSIS/Include/core_cm4.h)(0x6182A7DC)
+I (../../../../../../Drivers/CMSIS/Include/cmsis_version.h)(0x6182A7DC)
+I (../../../../../../Drivers/CMSIS/Include/cmsis_compiler.h)(0x6182A7DC)
+I (../../../../../../Drivers/CMSIS/Include/cmsis_armcc.h)(0x6182A7DC)
+I (../../../../../../Drivers/CMSIS/Include/mpu_armv7.h)(0x6182A7DC)
+I (../../../../../../Drivers/CMSIS/Device/ST/STM32L4xx/Include/system_stm32l4xx.h)(0x6182A7DB)
+I (../../../../../../Drivers/STM32L4xx_HAL_Driver/Inc/stm32l4xx_hal.h)(0x6182A7E0)
+I (../Inc/stm32l4xx_hal_conf.h)(0x6182A7E3)
+I (../../../../../../Drivers/STM32L4xx_HAL_Driver/Inc/stm32l4xx_hal_rcc.h)(0x6182A7E0)
+I (../../../../../../Drivers/STM32L4xx_HAL_Driver/Inc/stm32l4xx_hal_def.h)(0x6182A7E0)
+I (../../../../../../Drivers/STM32L4xx_HAL_Driver/Inc/Legacy/stm32_hal_legacy.h)(0x6182A7E0)
+I (E:\KEIL\ARM\ARMCC\include\stddef.h)(0x6025237E)
+I (../../../../../../Drivers/STM32L4xx_HAL_Driver/Inc/stm32l4xx_hal_rcc_ex.h)(0x6182A7E0)
+I (../../../../../../Drivers/STM32L4xx_HAL_Driver/Inc/stm32l4xx_hal_exti.h)(0x6182A7E0)
+I (../../../../../../Drivers/STM32L4xx_HAL_Driver/Inc/stm32l4xx_hal_gpio.h)(0x6182A7E0)
+I (../../../../../../Drivers/STM32L4xx_HAL_Driver/Inc/stm32l4xx_hal_gpio_ex.h)(0x6182A7E0)
+I (../../../../../../Drivers/STM32L4xx_HAL_Driver/Inc/stm32l4xx_hal_dma.h)(0x6182A7E0)
+I (../../../../../../Drivers/STM32L4xx_HAL_Driver/Inc/stm32l4xx_hal_dma_ex.h)(0x6182A7E0)
+I (../../../../../../Drivers/STM32L4xx_HAL_Driver/Inc/stm32l4xx_hal_cortex.h)(0x6182A7E0)
+I (../../../../../../Drivers/STM32L4xx_HAL_Driver/Inc/stm32l4xx_hal_crc.h)(0x6182A7E0)
+I (../../../../../../Drivers/STM32L4xx_HAL_Driver/Inc/stm32l4xx_hal_crc_ex.h)(0x6182A7E0)
+I (../../../../../../Drivers/STM32L4xx_HAL_Driver/Inc/stm32l4xx_hal_flash.h)(0x6182A7E0)
+I (../../../../../../Drivers/STM32L4xx_HAL_Driver/Inc/stm32l4xx_hal_flash_ex.h)(0x6182A7E0)
+I (../../../../../../Drivers/STM32L4xx_HAL_Driver/Inc/stm32l4xx_hal_flash_ramfunc.h)(0x6182A7E0)
+I (../../../../../../Drivers/STM32L4xx_HAL_Driver/Inc/stm32l4xx_hal_i2c.h)(0x6182A7E0)
+I (../../../../../../Drivers/STM32L4xx_HAL_Driver/Inc/stm32l4xx_hal_i2c_ex.h)(0x6182A7E0)
+I (../../../../../../Drivers/STM32L4xx_HAL_Driver/Inc/stm32l4xx_hal_pwr.h)(0x6182A7E0)
+I (../../../../../../Drivers/STM32L4xx_HAL_Driver/Inc/stm32l4xx_hal_pwr_ex.h)(0x6182A7E0)
+I (../../../../../../Drivers/STM32L4xx_HAL_Driver/Inc/stm32l4xx_hal_uart.h)(0x6182A7E0)
+I (../../../../../../Drivers/STM32L4xx_HAL_Driver/Inc/stm32l4xx_hal_uart_ex.h)(0x6182A7E0)
+F (../Src/stsafea_service_interface.c)(0x6182A7E3)(--c99 -c --cpu Cortex-M4.fp.sp -D__MICROLIB -g -O0 --apcs=interwork --split_sections -I ../../../../../../Drivers/STM32L4xx_HAL_Driver/Inc -I ../../../../../../Drivers/CMSIS/Include -I ../../../../../../Drivers/CMSIS/Device/ST/STM32L4xx/Include -I ../../../../../../Drivers/BSP/STM32L4xx_Nucleo -I ../../../../../../Middlewares/ST/STM32_Cryptographic/STM32L4/Inc -I ../../../../../../Middlewares/ST/STSAFE_Axx0/CoreModules/Inc -I ../Inc-I.\RTE\_NUCLEO-L476RG_Key_Pair_Generation_Debug-IE:\KEIL\Packs\ARM\CMSIS\5.8.0\CMSIS\Core\Include-IE:\KEIL\Packs\Keil\STM32L4xx_DFP\2.6.0\Drivers\CMSIS\Device\ST\STM32L4xx\Include-D__UVISION_VERSION="536" -D_RTE_ -DSTM32L476xx -D_RTE_ -DUSE_HAL_DRIVER -DSTM32L476xx -DSTSAFE_A110-o .\nucleo-l476rg_key_pair_generation_debug\obj\stsafea_service_interface.o --omf_browse .\nucleo-l476rg_key_pair_generation_debug\obj\stsafea_service_interface.crf --depend .\nucleo-l476rg_key_pair_generation_debug\obj\stsafea_service_interface.d)
+I (../../../../../../Middlewares/ST/STSAFE_Axx0/CoreModules/Inc/stsafea_service.h)(0x64269911)
+I (../../../../../../Middlewares/ST/STSAFE_Axx0/CoreModules/Inc/stsafeaxxx.h)(0x64269911)
+I (../../../../../../Middlewares/ST/STSAFE_Axx0/CoreModules/Inc/stsafea110.h)(0x64269911)
+I (../Inc/stsafea_conf.h)(0x6512F46F)
+I (E:\KEIL\ARM\ARMCC\include\stdint.h)(0x6025237E)
+I (../../../../../../Middlewares/ST/STSAFE_Axx0/CoreModules/Inc/stsafea_types.h)(0x64269911)
+I (../Inc/stsafea_interface_conf.h)(0x6182A7E3)
+I (../Inc/stm32l4xx_nucleo_bus.h)(0x6182A7E3)
+I (../Inc/stm32l4xx_nucleo_conf.h)(0x6182A7E3)
+I (../../../../../../Drivers/STM32L4xx_HAL_Driver/Inc/stm32l4xx_hal.h)(0x6182A7E0)
+I (../Inc/stm32l4xx_hal_conf.h)(0x6182A7E3)
+I (../../../../../../Drivers/STM32L4xx_HAL_Driver/Inc/stm32l4xx_hal_rcc.h)(0x6182A7E0)
+I (../../../../../../Drivers/STM32L4xx_HAL_Driver/Inc/stm32l4xx_hal_def.h)(0x6182A7E0)
+I (../../../../../../Drivers/CMSIS/Device/ST/STM32L4xx/Include/stm32l4xx.h)(0x6182A7DB)
+I (../../../../../../Drivers/CMSIS/Device/ST/STM32L4xx/Include/stm32l476xx.h)(0x6182A7DB)
+I (../../../../../../Drivers/CMSIS/Include/core_cm4.h)(0x6182A7DC)
+I (../../../../../../Drivers/CMSIS/Include/cmsis_version.h)(0x6182A7DC)
+I (../../../../../../Drivers/CMSIS/Include/cmsis_compiler.h)(0x6182A7DC)
+I (../../../../../../Drivers/CMSIS/Include/cmsis_armcc.h)(0x6182A7DC)
+I (../../../../../../Drivers/CMSIS/Include/mpu_armv7.h)(0x6182A7DC)
+I (../../../../../../Drivers/CMSIS/Device/ST/STM32L4xx/Include/system_stm32l4xx.h)(0x6182A7DB)
+I (../../../../../../Drivers/STM32L4xx_HAL_Driver/Inc/Legacy/stm32_hal_legacy.h)(0x6182A7E0)
+I (E:\KEIL\ARM\ARMCC\include\stddef.h)(0x6025237E)
+I (../../../../../../Drivers/STM32L4xx_HAL_Driver/Inc/stm32l4xx_hal_rcc_ex.h)(0x6182A7E0)
+I (../../../../../../Drivers/STM32L4xx_HAL_Driver/Inc/stm32l4xx_hal_exti.h)(0x6182A7E0)
+I (../../../../../../Drivers/STM32L4xx_HAL_Driver/Inc/stm32l4xx_hal_gpio.h)(0x6182A7E0)
+I (../../../../../../Drivers/STM32L4xx_HAL_Driver/Inc/stm32l4xx_hal_gpio_ex.h)(0x6182A7E0)
+I (../../../../../../Drivers/STM32L4xx_HAL_Driver/Inc/stm32l4xx_hal_dma.h)(0x6182A7E0)
+I (../../../../../../Drivers/STM32L4xx_HAL_Driver/Inc/stm32l4xx_hal_dma_ex.h)(0x6182A7E0)
+I (../../../../../../Drivers/STM32L4xx_HAL_Driver/Inc/stm32l4xx_hal_cortex.h)(0x6182A7E0)
+I (../../../../../../Drivers/STM32L4xx_HAL_Driver/Inc/stm32l4xx_hal_crc.h)(0x6182A7E0)
+I (../../../../../../Drivers/STM32L4xx_HAL_Driver/Inc/stm32l4xx_hal_crc_ex.h)(0x6182A7E0)
+I (../../../../../../Drivers/STM32L4xx_HAL_Driver/Inc/stm32l4xx_hal_flash.h)(0x6182A7E0)
+I (../../../../../../Drivers/STM32L4xx_HAL_Driver/Inc/stm32l4xx_hal_flash_ex.h)(0x6182A7E0)
+I (../../../../../../Drivers/STM32L4xx_HAL_Driver/Inc/stm32l4xx_hal_flash_ramfunc.h)(0x6182A7E0)
+I (../../../../../../Drivers/STM32L4xx_HAL_Driver/Inc/stm32l4xx_hal_i2c.h)(0x6182A7E0)
+I (../../../../../../Drivers/STM32L4xx_HAL_Driver/Inc/stm32l4xx_hal_i2c_ex.h)(0x6182A7E0)
+I (../../../../../../Drivers/STM32L4xx_HAL_Driver/Inc/stm32l4xx_hal_pwr.h)(0x6182A7E0)
+I (../../../../../../Drivers/STM32L4xx_HAL_Driver/Inc/stm32l4xx_hal_pwr_ex.h)(0x6182A7E0)
+I (../../../../../../Drivers/STM32L4xx_HAL_Driver/Inc/stm32l4xx_hal_uart.h)(0x6182A7E0)
+I (../../../../../../Drivers/STM32L4xx_HAL_Driver/Inc/stm32l4xx_hal_uart_ex.h)(0x6182A7E0)
+I (../../../../../../Drivers/BSP/STM32L4xx_Nucleo/stm32l4xx_nucleo.h)(0x6182A7DA)
+I (../../../../../../Drivers/BSP/STM32L4xx_Nucleo/stm32l4xx_nucleo_errno.h)(0x6182A7DA)
+I (E:\KEIL\ARM\ARMCC\include\stdio.h)(0x60252374)
+I (../Inc/stm32l4xx_nucleo_crc.h)(0x6182A7E3)
+F (../../../../../../Drivers/BSP/STM32L4xx_Nucleo/stm32l4xx_nucleo.c)(0x6182A7DA)(--c99 -c --cpu Cortex-M4.fp.sp -D__MICROLIB -g -O0 --apcs=interwork --split_sections -I ../../../../../../Drivers/STM32L4xx_HAL_Driver/Inc -I ../../../../../../Drivers/CMSIS/Include -I ../../../../../../Drivers/CMSIS/Device/ST/STM32L4xx/Include -I ../../../../../../Drivers/BSP/STM32L4xx_Nucleo -I ../../../../../../Middlewares/ST/STM32_Cryptographic/STM32L4/Inc -I ../../../../../../Middlewares/ST/STSAFE_Axx0/CoreModules/Inc -I ../Inc-I.\RTE\_NUCLEO-L476RG_Key_Pair_Generation_Debug-IE:\KEIL\Packs\ARM\CMSIS\5.8.0\CMSIS\Core\Include-IE:\KEIL\Packs\Keil\STM32L4xx_DFP\2.6.0\Drivers\CMSIS\Device\ST\STM32L4xx\Include-D__UVISION_VERSION="536" -D_RTE_ -DSTM32L476xx -D_RTE_ -DUSE_HAL_DRIVER -DSTM32L476xx -DSTSAFE_A110-o .\nucleo-l476rg_key_pair_generation_debug\obj\stm32l4xx_nucleo.o --omf_browse .\nucleo-l476rg_key_pair_generation_debug\obj\stm32l4xx_nucleo.crf --depend .\nucleo-l476rg_key_pair_generation_debug\obj\stm32l4xx_nucleo.d)
+I (../../../../../../Drivers/BSP/STM32L4xx_Nucleo/stm32l4xx_nucleo.h)(0x6182A7DA)
+I (../../../../../../Drivers/STM32L4xx_HAL_Driver/Inc/stm32l4xx_hal.h)(0x6182A7E0)
+I (../Inc/stm32l4xx_hal_conf.h)(0x6182A7E3)
+I (../../../../../../Drivers/STM32L4xx_HAL_Driver/Inc/stm32l4xx_hal_rcc.h)(0x6182A7E0)
+I (../../../../../../Drivers/STM32L4xx_HAL_Driver/Inc/stm32l4xx_hal_def.h)(0x6182A7E0)
+I (../../../../../../Drivers/CMSIS/Device/ST/STM32L4xx/Include/stm32l4xx.h)(0x6182A7DB)
+I (../../../../../../Drivers/CMSIS/Device/ST/STM32L4xx/Include/stm32l476xx.h)(0x6182A7DB)
+I (../../../../../../Drivers/CMSIS/Include/core_cm4.h)(0x6182A7DC)
+I (E:\KEIL\ARM\ARMCC\include\stdint.h)(0x6025237E)
+I (../../../../../../Drivers/CMSIS/Include/cmsis_version.h)(0x6182A7DC)
+I (../../../../../../Drivers/CMSIS/Include/cmsis_compiler.h)(0x6182A7DC)
+I (../../../../../../Drivers/CMSIS/Include/cmsis_armcc.h)(0x6182A7DC)
+I (../../../../../../Drivers/CMSIS/Include/mpu_armv7.h)(0x6182A7DC)
+I (../../../../../../Drivers/CMSIS/Device/ST/STM32L4xx/Include/system_stm32l4xx.h)(0x6182A7DB)
+I (../../../../../../Drivers/STM32L4xx_HAL_Driver/Inc/Legacy/stm32_hal_legacy.h)(0x6182A7E0)
+I (E:\KEIL\ARM\ARMCC\include\stddef.h)(0x6025237E)
+I (../../../../../../Drivers/STM32L4xx_HAL_Driver/Inc/stm32l4xx_hal_rcc_ex.h)(0x6182A7E0)
+I (../../../../../../Drivers/STM32L4xx_HAL_Driver/Inc/stm32l4xx_hal_exti.h)(0x6182A7E0)
+I (../../../../../../Drivers/STM32L4xx_HAL_Driver/Inc/stm32l4xx_hal_gpio.h)(0x6182A7E0)
+I (../../../../../../Drivers/STM32L4xx_HAL_Driver/Inc/stm32l4xx_hal_gpio_ex.h)(0x6182A7E0)
+I (../../../../../../Drivers/STM32L4xx_HAL_Driver/Inc/stm32l4xx_hal_dma.h)(0x6182A7E0)
+I (../../../../../../Drivers/STM32L4xx_HAL_Driver/Inc/stm32l4xx_hal_dma_ex.h)(0x6182A7E0)
+I (../../../../../../Drivers/STM32L4xx_HAL_Driver/Inc/stm32l4xx_hal_cortex.h)(0x6182A7E0)
+I (../../../../../../Drivers/STM32L4xx_HAL_Driver/Inc/stm32l4xx_hal_crc.h)(0x6182A7E0)
+I (../../../../../../Drivers/STM32L4xx_HAL_Driver/Inc/stm32l4xx_hal_crc_ex.h)(0x6182A7E0)
+I (../../../../../../Drivers/STM32L4xx_HAL_Driver/Inc/stm32l4xx_hal_flash.h)(0x6182A7E0)
+I (../../../../../../Drivers/STM32L4xx_HAL_Driver/Inc/stm32l4xx_hal_flash_ex.h)(0x6182A7E0)
+I (../../../../../../Drivers/STM32L4xx_HAL_Driver/Inc/stm32l4xx_hal_flash_ramfunc.h)(0x6182A7E0)
+I (../../../../../../Drivers/STM32L4xx_HAL_Driver/Inc/stm32l4xx_hal_i2c.h)(0x6182A7E0)
+I (../../../../../../Drivers/STM32L4xx_HAL_Driver/Inc/stm32l4xx_hal_i2c_ex.h)(0x6182A7E0)
+I (../../../../../../Drivers/STM32L4xx_HAL_Driver/Inc/stm32l4xx_hal_pwr.h)(0x6182A7E0)
+I (../../../../../../Drivers/STM32L4xx_HAL_Driver/Inc/stm32l4xx_hal_pwr_ex.h)(0x6182A7E0)
+I (../../../../../../Drivers/STM32L4xx_HAL_Driver/Inc/stm32l4xx_hal_uart.h)(0x6182A7E0)
+I (../../../../../../Drivers/STM32L4xx_HAL_Driver/Inc/stm32l4xx_hal_uart_ex.h)(0x6182A7E0)
+I (../Inc/stm32l4xx_nucleo_conf.h)(0x6182A7E3)
+I (../../../../../../Drivers/BSP/STM32L4xx_Nucleo/stm32l4xx_nucleo_errno.h)(0x6182A7DA)
+I (E:\KEIL\ARM\ARMCC\include\stdio.h)(0x60252374)
+F (../Src/system_stm32l4xx.c)(0x6182A7E3)(--c99 -c --cpu Cortex-M4.fp.sp -D__MICROLIB -g -O0 --apcs=interwork --split_sections -I ../../../../../../Drivers/STM32L4xx_HAL_Driver/Inc -I ../../../../../../Drivers/CMSIS/Include -I ../../../../../../Drivers/CMSIS/Device/ST/STM32L4xx/Include -I ../../../../../../Drivers/BSP/STM32L4xx_Nucleo -I ../../../../../../Middlewares/ST/STM32_Cryptographic/STM32L4/Inc -I ../../../../../../Middlewares/ST/STSAFE_Axx0/CoreModules/Inc -I ../Inc-I.\RTE\_NUCLEO-L476RG_Key_Pair_Generation_Debug-IE:\KEIL\Packs\ARM\CMSIS\5.8.0\CMSIS\Core\Include-IE:\KEIL\Packs\Keil\STM32L4xx_DFP\2.6.0\Drivers\CMSIS\Device\ST\STM32L4xx\Include-D__UVISION_VERSION="536" -D_RTE_ -DSTM32L476xx -D_RTE_ -DUSE_HAL_DRIVER -DSTM32L476xx -DSTSAFE_A110-o .\nucleo-l476rg_key_pair_generation_debug\obj\system_stm32l4xx.o --omf_browse .\nucleo-l476rg_key_pair_generation_debug\obj\system_stm32l4xx.crf --depend .\nucleo-l476rg_key_pair_generation_debug\obj\system_stm32l4xx.d)
+I (../../../../../../Drivers/CMSIS/Device/ST/STM32L4xx/Include/stm32l4xx.h)(0x6182A7DB)
+I (../../../../../../Drivers/CMSIS/Device/ST/STM32L4xx/Include/stm32l476xx.h)(0x6182A7DB)
+I (../../../../../../Drivers/CMSIS/Include/core_cm4.h)(0x6182A7DC)
+I (E:\KEIL\ARM\ARMCC\include\stdint.h)(0x6025237E)
+I (../../../../../../Drivers/CMSIS/Include/cmsis_version.h)(0x6182A7DC)
+I (../../../../../../Drivers/CMSIS/Include/cmsis_compiler.h)(0x6182A7DC)
+I (../../../../../../Drivers/CMSIS/Include/cmsis_armcc.h)(0x6182A7DC)
+I (../../../../../../Drivers/CMSIS/Include/mpu_armv7.h)(0x6182A7DC)
+I (../../../../../../Drivers/CMSIS/Device/ST/STM32L4xx/Include/system_stm32l4xx.h)(0x6182A7DB)
+I (../../../../../../Drivers/STM32L4xx_HAL_Driver/Inc/stm32l4xx_hal.h)(0x6182A7E0)
+I (../Inc/stm32l4xx_hal_conf.h)(0x6182A7E3)
+I (../../../../../../Drivers/STM32L4xx_HAL_Driver/Inc/stm32l4xx_hal_rcc.h)(0x6182A7E0)
+I (../../../../../../Drivers/STM32L4xx_HAL_Driver/Inc/stm32l4xx_hal_def.h)(0x6182A7E0)
+I (../../../../../../Drivers/STM32L4xx_HAL_Driver/Inc/Legacy/stm32_hal_legacy.h)(0x6182A7E0)
+I (E:\KEIL\ARM\ARMCC\include\stddef.h)(0x6025237E)
+I (../../../../../../Drivers/STM32L4xx_HAL_Driver/Inc/stm32l4xx_hal_rcc_ex.h)(0x6182A7E0)
+I (../../../../../../Drivers/STM32L4xx_HAL_Driver/Inc/stm32l4xx_hal_exti.h)(0x6182A7E0)
+I (../../../../../../Drivers/STM32L4xx_HAL_Driver/Inc/stm32l4xx_hal_gpio.h)(0x6182A7E0)
+I (../../../../../../Drivers/STM32L4xx_HAL_Driver/Inc/stm32l4xx_hal_gpio_ex.h)(0x6182A7E0)
+I (../../../../../../Drivers/STM32L4xx_HAL_Driver/Inc/stm32l4xx_hal_dma.h)(0x6182A7E0)
+I (../../../../../../Drivers/STM32L4xx_HAL_Driver/Inc/stm32l4xx_hal_dma_ex.h)(0x6182A7E0)
+I (../../../../../../Drivers/STM32L4xx_HAL_Driver/Inc/stm32l4xx_hal_cortex.h)(0x6182A7E0)
+I (../../../../../../Drivers/STM32L4xx_HAL_Driver/Inc/stm32l4xx_hal_crc.h)(0x6182A7E0)
+I (../../../../../../Drivers/STM32L4xx_HAL_Driver/Inc/stm32l4xx_hal_crc_ex.h)(0x6182A7E0)
+I (../../../../../../Drivers/STM32L4xx_HAL_Driver/Inc/stm32l4xx_hal_flash.h)(0x6182A7E0)
+I (../../../../../../Drivers/STM32L4xx_HAL_Driver/Inc/stm32l4xx_hal_flash_ex.h)(0x6182A7E0)
+I (../../../../../../Drivers/STM32L4xx_HAL_Driver/Inc/stm32l4xx_hal_flash_ramfunc.h)(0x6182A7E0)
+I (../../../../../../Drivers/STM32L4xx_HAL_Driver/Inc/stm32l4xx_hal_i2c.h)(0x6182A7E0)
+I (../../../../../../Drivers/STM32L4xx_HAL_Driver/Inc/stm32l4xx_hal_i2c_ex.h)(0x6182A7E0)
+I (../../../../../../Drivers/STM32L4xx_HAL_Driver/Inc/stm32l4xx_hal_pwr.h)(0x6182A7E0)
+I (../../../../../../Drivers/STM32L4xx_HAL_Driver/Inc/stm32l4xx_hal_pwr_ex.h)(0x6182A7E0)
+I (../../../../../../Drivers/STM32L4xx_HAL_Driver/Inc/stm32l4xx_hal_uart.h)(0x6182A7E0)
+I (../../../../../../Drivers/STM32L4xx_HAL_Driver/Inc/stm32l4xx_hal_uart_ex.h)(0x6182A7E0)
+F (../../../../../../Drivers/STM32L4xx_HAL_Driver/Src/stm32l4xx_hal.c)(0x6182A7E0)(--c99 -c --cpu Cortex-M4.fp.sp -D__MICROLIB -g -O0 --apcs=interwork --split_sections -I ../../../../../../Drivers/STM32L4xx_HAL_Driver/Inc -I ../../../../../../Drivers/CMSIS/Include -I ../../../../../../Drivers/CMSIS/Device/ST/STM32L4xx/Include -I ../../../../../../Drivers/BSP/STM32L4xx_Nucleo -I ../../../../../../Middlewares/ST/STM32_Cryptographic/STM32L4/Inc -I ../../../../../../Middlewares/ST/STSAFE_Axx0/CoreModules/Inc -I ../Inc-I.\RTE\_NUCLEO-L476RG_Key_Pair_Generation_Debug-IE:\KEIL\Packs\ARM\CMSIS\5.8.0\CMSIS\Core\Include-IE:\KEIL\Packs\Keil\STM32L4xx_DFP\2.6.0\Drivers\CMSIS\Device\ST\STM32L4xx\Include-D__UVISION_VERSION="536" -D_RTE_ -DSTM32L476xx -D_RTE_ -DUSE_HAL_DRIVER -DSTM32L476xx -DSTSAFE_A110-o .\nucleo-l476rg_key_pair_generation_debug\obj\stm32l4xx_hal.o --omf_browse .\nucleo-l476rg_key_pair_generation_debug\obj\stm32l4xx_hal.crf --depend .\nucleo-l476rg_key_pair_generation_debug\obj\stm32l4xx_hal.d)
+I (../../../../../../Drivers/STM32L4xx_HAL_Driver/Inc/stm32l4xx_hal.h)(0x6182A7E0)
+I (../Inc/stm32l4xx_hal_conf.h)(0x6182A7E3)
+I (../../../../../../Drivers/STM32L4xx_HAL_Driver/Inc/stm32l4xx_hal_rcc.h)(0x6182A7E0)
+I (../../../../../../Drivers/STM32L4xx_HAL_Driver/Inc/stm32l4xx_hal_def.h)(0x6182A7E0)
+I (../../../../../../Drivers/CMSIS/Device/ST/STM32L4xx/Include/stm32l4xx.h)(0x6182A7DB)
+I (../../../../../../Drivers/CMSIS/Device/ST/STM32L4xx/Include/stm32l476xx.h)(0x6182A7DB)
+I (../../../../../../Drivers/CMSIS/Include/core_cm4.h)(0x6182A7DC)
+I (E:\KEIL\ARM\ARMCC\include\stdint.h)(0x6025237E)
+I (../../../../../../Drivers/CMSIS/Include/cmsis_version.h)(0x6182A7DC)
+I (../../../../../../Drivers/CMSIS/Include/cmsis_compiler.h)(0x6182A7DC)
+I (../../../../../../Drivers/CMSIS/Include/cmsis_armcc.h)(0x6182A7DC)
+I (../../../../../../Drivers/CMSIS/Include/mpu_armv7.h)(0x6182A7DC)
+I (../../../../../../Drivers/CMSIS/Device/ST/STM32L4xx/Include/system_stm32l4xx.h)(0x6182A7DB)
+I (../../../../../../Drivers/STM32L4xx_HAL_Driver/Inc/Legacy/stm32_hal_legacy.h)(0x6182A7E0)
+I (E:\KEIL\ARM\ARMCC\include\stddef.h)(0x6025237E)
+I (../../../../../../Drivers/STM32L4xx_HAL_Driver/Inc/stm32l4xx_hal_rcc_ex.h)(0x6182A7E0)
+I (../../../../../../Drivers/STM32L4xx_HAL_Driver/Inc/stm32l4xx_hal_exti.h)(0x6182A7E0)
+I (../../../../../../Drivers/STM32L4xx_HAL_Driver/Inc/stm32l4xx_hal_gpio.h)(0x6182A7E0)
+I (../../../../../../Drivers/STM32L4xx_HAL_Driver/Inc/stm32l4xx_hal_gpio_ex.h)(0x6182A7E0)
+I (../../../../../../Drivers/STM32L4xx_HAL_Driver/Inc/stm32l4xx_hal_dma.h)(0x6182A7E0)
+I (../../../../../../Drivers/STM32L4xx_HAL_Driver/Inc/stm32l4xx_hal_dma_ex.h)(0x6182A7E0)
+I (../../../../../../Drivers/STM32L4xx_HAL_Driver/Inc/stm32l4xx_hal_cortex.h)(0x6182A7E0)
+I (../../../../../../Drivers/STM32L4xx_HAL_Driver/Inc/stm32l4xx_hal_crc.h)(0x6182A7E0)
+I (../../../../../../Drivers/STM32L4xx_HAL_Driver/Inc/stm32l4xx_hal_crc_ex.h)(0x6182A7E0)
+I (../../../../../../Drivers/STM32L4xx_HAL_Driver/Inc/stm32l4xx_hal_flash.h)(0x6182A7E0)
+I (../../../../../../Drivers/STM32L4xx_HAL_Driver/Inc/stm32l4xx_hal_flash_ex.h)(0x6182A7E0)
+I (../../../../../../Drivers/STM32L4xx_HAL_Driver/Inc/stm32l4xx_hal_flash_ramfunc.h)(0x6182A7E0)
+I (../../../../../../Drivers/STM32L4xx_HAL_Driver/Inc/stm32l4xx_hal_i2c.h)(0x6182A7E0)
+I (../../../../../../Drivers/STM32L4xx_HAL_Driver/Inc/stm32l4xx_hal_i2c_ex.h)(0x6182A7E0)
+I (../../../../../../Drivers/STM32L4xx_HAL_Driver/Inc/stm32l4xx_hal_pwr.h)(0x6182A7E0)
+I (../../../../../../Drivers/STM32L4xx_HAL_Driver/Inc/stm32l4xx_hal_pwr_ex.h)(0x6182A7E0)
+I (../../../../../../Drivers/STM32L4xx_HAL_Driver/Inc/stm32l4xx_hal_uart.h)(0x6182A7E0)
+I (../../../../../../Drivers/STM32L4xx_HAL_Driver/Inc/stm32l4xx_hal_uart_ex.h)(0x6182A7E0)
+F (../../../../../../Drivers/STM32L4xx_HAL_Driver/Src/stm32l4xx_hal_cortex.c)(0x6182A7E0)(--c99 -c --cpu Cortex-M4.fp.sp -D__MICROLIB -g -O0 --apcs=interwork --split_sections -I ../../../../../../Drivers/STM32L4xx_HAL_Driver/Inc -I ../../../../../../Drivers/CMSIS/Include -I ../../../../../../Drivers/CMSIS/Device/ST/STM32L4xx/Include -I ../../../../../../Drivers/BSP/STM32L4xx_Nucleo -I ../../../../../../Middlewares/ST/STM32_Cryptographic/STM32L4/Inc -I ../../../../../../Middlewares/ST/STSAFE_Axx0/CoreModules/Inc -I ../Inc-I.\RTE\_NUCLEO-L476RG_Key_Pair_Generation_Debug-IE:\KEIL\Packs\ARM\CMSIS\5.8.0\CMSIS\Core\Include-IE:\KEIL\Packs\Keil\STM32L4xx_DFP\2.6.0\Drivers\CMSIS\Device\ST\STM32L4xx\Include-D__UVISION_VERSION="536" -D_RTE_ -DSTM32L476xx -D_RTE_ -DUSE_HAL_DRIVER -DSTM32L476xx -DSTSAFE_A110-o .\nucleo-l476rg_key_pair_generation_debug\obj\stm32l4xx_hal_cortex.o --omf_browse .\nucleo-l476rg_key_pair_generation_debug\obj\stm32l4xx_hal_cortex.crf --depend .\nucleo-l476rg_key_pair_generation_debug\obj\stm32l4xx_hal_cortex.d)
+I (../../../../../../Drivers/STM32L4xx_HAL_Driver/Inc/stm32l4xx_hal.h)(0x6182A7E0)
+I (../Inc/stm32l4xx_hal_conf.h)(0x6182A7E3)
+I (../../../../../../Drivers/STM32L4xx_HAL_Driver/Inc/stm32l4xx_hal_rcc.h)(0x6182A7E0)
+I (../../../../../../Drivers/STM32L4xx_HAL_Driver/Inc/stm32l4xx_hal_def.h)(0x6182A7E0)
+I (../../../../../../Drivers/CMSIS/Device/ST/STM32L4xx/Include/stm32l4xx.h)(0x6182A7DB)
+I (../../../../../../Drivers/CMSIS/Device/ST/STM32L4xx/Include/stm32l476xx.h)(0x6182A7DB)
+I (../../../../../../Drivers/CMSIS/Include/core_cm4.h)(0x6182A7DC)
+I (E:\KEIL\ARM\ARMCC\include\stdint.h)(0x6025237E)
+I (../../../../../../Drivers/CMSIS/Include/cmsis_version.h)(0x6182A7DC)
+I (../../../../../../Drivers/CMSIS/Include/cmsis_compiler.h)(0x6182A7DC)
+I (../../../../../../Drivers/CMSIS/Include/cmsis_armcc.h)(0x6182A7DC)
+I (../../../../../../Drivers/CMSIS/Include/mpu_armv7.h)(0x6182A7DC)
+I (../../../../../../Drivers/CMSIS/Device/ST/STM32L4xx/Include/system_stm32l4xx.h)(0x6182A7DB)
+I (../../../../../../Drivers/STM32L4xx_HAL_Driver/Inc/Legacy/stm32_hal_legacy.h)(0x6182A7E0)
+I (E:\KEIL\ARM\ARMCC\include\stddef.h)(0x6025237E)
+I (../../../../../../Drivers/STM32L4xx_HAL_Driver/Inc/stm32l4xx_hal_rcc_ex.h)(0x6182A7E0)
+I (../../../../../../Drivers/STM32L4xx_HAL_Driver/Inc/stm32l4xx_hal_exti.h)(0x6182A7E0)
+I (../../../../../../Drivers/STM32L4xx_HAL_Driver/Inc/stm32l4xx_hal_gpio.h)(0x6182A7E0)
+I (../../../../../../Drivers/STM32L4xx_HAL_Driver/Inc/stm32l4xx_hal_gpio_ex.h)(0x6182A7E0)
+I (../../../../../../Drivers/STM32L4xx_HAL_Driver/Inc/stm32l4xx_hal_dma.h)(0x6182A7E0)
+I (../../../../../../Drivers/STM32L4xx_HAL_Driver/Inc/stm32l4xx_hal_dma_ex.h)(0x6182A7E0)
+I (../../../../../../Drivers/STM32L4xx_HAL_Driver/Inc/stm32l4xx_hal_cortex.h)(0x6182A7E0)
+I (../../../../../../Drivers/STM32L4xx_HAL_Driver/Inc/stm32l4xx_hal_crc.h)(0x6182A7E0)
+I (../../../../../../Drivers/STM32L4xx_HAL_Driver/Inc/stm32l4xx_hal_crc_ex.h)(0x6182A7E0)
+I (../../../../../../Drivers/STM32L4xx_HAL_Driver/Inc/stm32l4xx_hal_flash.h)(0x6182A7E0)
+I (../../../../../../Drivers/STM32L4xx_HAL_Driver/Inc/stm32l4xx_hal_flash_ex.h)(0x6182A7E0)
+I (../../../../../../Drivers/STM32L4xx_HAL_Driver/Inc/stm32l4xx_hal_flash_ramfunc.h)(0x6182A7E0)
+I (../../../../../../Drivers/STM32L4xx_HAL_Driver/Inc/stm32l4xx_hal_i2c.h)(0x6182A7E0)
+I (../../../../../../Drivers/STM32L4xx_HAL_Driver/Inc/stm32l4xx_hal_i2c_ex.h)(0x6182A7E0)
+I (../../../../../../Drivers/STM32L4xx_HAL_Driver/Inc/stm32l4xx_hal_pwr.h)(0x6182A7E0)
+I (../../../../../../Drivers/STM32L4xx_HAL_Driver/Inc/stm32l4xx_hal_pwr_ex.h)(0x6182A7E0)
+I (../../../../../../Drivers/STM32L4xx_HAL_Driver/Inc/stm32l4xx_hal_uart.h)(0x6182A7E0)
+I (../../../../../../Drivers/STM32L4xx_HAL_Driver/Inc/stm32l4xx_hal_uart_ex.h)(0x6182A7E0)
+F (..\..\..\..\..\..\Drivers\STM32L4xx_HAL_Driver\Src\stm32l4xx_hal_crc.c)(0x6182A7E0)(--c99 -c --cpu Cortex-M4.fp.sp -D__MICROLIB -g -O0 --apcs=interwork --split_sections -I ../../../../../../Drivers/STM32L4xx_HAL_Driver/Inc -I ../../../../../../Drivers/CMSIS/Include -I ../../../../../../Drivers/CMSIS/Device/ST/STM32L4xx/Include -I ../../../../../../Drivers/BSP/STM32L4xx_Nucleo -I ../../../../../../Middlewares/ST/STM32_Cryptographic/STM32L4/Inc -I ../../../../../../Middlewares/ST/STSAFE_Axx0/CoreModules/Inc -I ../Inc-I.\RTE\_NUCLEO-L476RG_Key_Pair_Generation_Debug-IE:\KEIL\Packs\ARM\CMSIS\5.8.0\CMSIS\Core\Include-IE:\KEIL\Packs\Keil\STM32L4xx_DFP\2.6.0\Drivers\CMSIS\Device\ST\STM32L4xx\Include-D__UVISION_VERSION="536" -D_RTE_ -DSTM32L476xx -D_RTE_ -DUSE_HAL_DRIVER -DSTM32L476xx -DSTSAFE_A110-o .\nucleo-l476rg_key_pair_generation_debug\obj\stm32l4xx_hal_crc.o --omf_browse .\nucleo-l476rg_key_pair_generation_debug\obj\stm32l4xx_hal_crc.crf --depend .\nucleo-l476rg_key_pair_generation_debug\obj\stm32l4xx_hal_crc.d)
+I (../../../../../../Drivers/STM32L4xx_HAL_Driver/Inc/stm32l4xx_hal.h)(0x6182A7E0)
+I (../Inc/stm32l4xx_hal_conf.h)(0x6182A7E3)
+I (../../../../../../Drivers/STM32L4xx_HAL_Driver/Inc/stm32l4xx_hal_rcc.h)(0x6182A7E0)
+I (../../../../../../Drivers/STM32L4xx_HAL_Driver/Inc/stm32l4xx_hal_def.h)(0x6182A7E0)
+I (../../../../../../Drivers/CMSIS/Device/ST/STM32L4xx/Include/stm32l4xx.h)(0x6182A7DB)
+I (../../../../../../Drivers/CMSIS/Device/ST/STM32L4xx/Include/stm32l476xx.h)(0x6182A7DB)
+I (../../../../../../Drivers/CMSIS/Include/core_cm4.h)(0x6182A7DC)
+I (E:\KEIL\ARM\ARMCC\include\stdint.h)(0x6025237E)
+I (../../../../../../Drivers/CMSIS/Include/cmsis_version.h)(0x6182A7DC)
+I (../../../../../../Drivers/CMSIS/Include/cmsis_compiler.h)(0x6182A7DC)
+I (../../../../../../Drivers/CMSIS/Include/cmsis_armcc.h)(0x6182A7DC)
+I (../../../../../../Drivers/CMSIS/Include/mpu_armv7.h)(0x6182A7DC)
+I (../../../../../../Drivers/CMSIS/Device/ST/STM32L4xx/Include/system_stm32l4xx.h)(0x6182A7DB)
+I (../../../../../../Drivers/STM32L4xx_HAL_Driver/Inc/Legacy/stm32_hal_legacy.h)(0x6182A7E0)
+I (E:\KEIL\ARM\ARMCC\include\stddef.h)(0x6025237E)
+I (../../../../../../Drivers/STM32L4xx_HAL_Driver/Inc/stm32l4xx_hal_rcc_ex.h)(0x6182A7E0)
+I (../../../../../../Drivers/STM32L4xx_HAL_Driver/Inc/stm32l4xx_hal_exti.h)(0x6182A7E0)
+I (../../../../../../Drivers/STM32L4xx_HAL_Driver/Inc/stm32l4xx_hal_gpio.h)(0x6182A7E0)
+I (../../../../../../Drivers/STM32L4xx_HAL_Driver/Inc/stm32l4xx_hal_gpio_ex.h)(0x6182A7E0)
+I (../../../../../../Drivers/STM32L4xx_HAL_Driver/Inc/stm32l4xx_hal_dma.h)(0x6182A7E0)
+I (../../../../../../Drivers/STM32L4xx_HAL_Driver/Inc/stm32l4xx_hal_dma_ex.h)(0x6182A7E0)
+I (../../../../../../Drivers/STM32L4xx_HAL_Driver/Inc/stm32l4xx_hal_cortex.h)(0x6182A7E0)
+I (../../../../../../Drivers/STM32L4xx_HAL_Driver/Inc/stm32l4xx_hal_crc.h)(0x6182A7E0)
+I (../../../../../../Drivers/STM32L4xx_HAL_Driver/Inc/stm32l4xx_hal_crc_ex.h)(0x6182A7E0)
+I (../../../../../../Drivers/STM32L4xx_HAL_Driver/Inc/stm32l4xx_hal_flash.h)(0x6182A7E0)
+I (../../../../../../Drivers/STM32L4xx_HAL_Driver/Inc/stm32l4xx_hal_flash_ex.h)(0x6182A7E0)
+I (../../../../../../Drivers/STM32L4xx_HAL_Driver/Inc/stm32l4xx_hal_flash_ramfunc.h)(0x6182A7E0)
+I (../../../../../../Drivers/STM32L4xx_HAL_Driver/Inc/stm32l4xx_hal_i2c.h)(0x6182A7E0)
+I (../../../../../../Drivers/STM32L4xx_HAL_Driver/Inc/stm32l4xx_hal_i2c_ex.h)(0x6182A7E0)
+I (../../../../../../Drivers/STM32L4xx_HAL_Driver/Inc/stm32l4xx_hal_pwr.h)(0x6182A7E0)
+I (../../../../../../Drivers/STM32L4xx_HAL_Driver/Inc/stm32l4xx_hal_pwr_ex.h)(0x6182A7E0)
+I (../../../../../../Drivers/STM32L4xx_HAL_Driver/Inc/stm32l4xx_hal_uart.h)(0x6182A7E0)
+I (../../../../../../Drivers/STM32L4xx_HAL_Driver/Inc/stm32l4xx_hal_uart_ex.h)(0x6182A7E0)
+F (..\..\..\..\..\..\Drivers\STM32L4xx_HAL_Driver\Src\stm32l4xx_hal_crc_ex.c)(0x6182A7E0)(--c99 -c --cpu Cortex-M4.fp.sp -D__MICROLIB -g -O0 --apcs=interwork --split_sections -I ../../../../../../Drivers/STM32L4xx_HAL_Driver/Inc -I ../../../../../../Drivers/CMSIS/Include -I ../../../../../../Drivers/CMSIS/Device/ST/STM32L4xx/Include -I ../../../../../../Drivers/BSP/STM32L4xx_Nucleo -I ../../../../../../Middlewares/ST/STM32_Cryptographic/STM32L4/Inc -I ../../../../../../Middlewares/ST/STSAFE_Axx0/CoreModules/Inc -I ../Inc-I.\RTE\_NUCLEO-L476RG_Key_Pair_Generation_Debug-IE:\KEIL\Packs\ARM\CMSIS\5.8.0\CMSIS\Core\Include-IE:\KEIL\Packs\Keil\STM32L4xx_DFP\2.6.0\Drivers\CMSIS\Device\ST\STM32L4xx\Include-D__UVISION_VERSION="536" -D_RTE_ -DSTM32L476xx -D_RTE_ -DUSE_HAL_DRIVER -DSTM32L476xx -DSTSAFE_A110-o .\nucleo-l476rg_key_pair_generation_debug\obj\stm32l4xx_hal_crc_ex.o --omf_browse .\nucleo-l476rg_key_pair_generation_debug\obj\stm32l4xx_hal_crc_ex.crf --depend .\nucleo-l476rg_key_pair_generation_debug\obj\stm32l4xx_hal_crc_ex.d)
+I (../../../../../../Drivers/STM32L4xx_HAL_Driver/Inc/stm32l4xx_hal.h)(0x6182A7E0)
+I (../Inc/stm32l4xx_hal_conf.h)(0x6182A7E3)
+I (../../../../../../Drivers/STM32L4xx_HAL_Driver/Inc/stm32l4xx_hal_rcc.h)(0x6182A7E0)
+I (../../../../../../Drivers/STM32L4xx_HAL_Driver/Inc/stm32l4xx_hal_def.h)(0x6182A7E0)
+I (../../../../../../Drivers/CMSIS/Device/ST/STM32L4xx/Include/stm32l4xx.h)(0x6182A7DB)
+I (../../../../../../Drivers/CMSIS/Device/ST/STM32L4xx/Include/stm32l476xx.h)(0x6182A7DB)
+I (../../../../../../Drivers/CMSIS/Include/core_cm4.h)(0x6182A7DC)
+I (E:\KEIL\ARM\ARMCC\include\stdint.h)(0x6025237E)
+I (../../../../../../Drivers/CMSIS/Include/cmsis_version.h)(0x6182A7DC)
+I (../../../../../../Drivers/CMSIS/Include/cmsis_compiler.h)(0x6182A7DC)
+I (../../../../../../Drivers/CMSIS/Include/cmsis_armcc.h)(0x6182A7DC)
+I (../../../../../../Drivers/CMSIS/Include/mpu_armv7.h)(0x6182A7DC)
+I (../../../../../../Drivers/CMSIS/Device/ST/STM32L4xx/Include/system_stm32l4xx.h)(0x6182A7DB)
+I (../../../../../../Drivers/STM32L4xx_HAL_Driver/Inc/Legacy/stm32_hal_legacy.h)(0x6182A7E0)
+I (E:\KEIL\ARM\ARMCC\include\stddef.h)(0x6025237E)
+I (../../../../../../Drivers/STM32L4xx_HAL_Driver/Inc/stm32l4xx_hal_rcc_ex.h)(0x6182A7E0)
+I (../../../../../../Drivers/STM32L4xx_HAL_Driver/Inc/stm32l4xx_hal_exti.h)(0x6182A7E0)
+I (../../../../../../Drivers/STM32L4xx_HAL_Driver/Inc/stm32l4xx_hal_gpio.h)(0x6182A7E0)
+I (../../../../../../Drivers/STM32L4xx_HAL_Driver/Inc/stm32l4xx_hal_gpio_ex.h)(0x6182A7E0)
+I (../../../../../../Drivers/STM32L4xx_HAL_Driver/Inc/stm32l4xx_hal_dma.h)(0x6182A7E0)
+I (../../../../../../Drivers/STM32L4xx_HAL_Driver/Inc/stm32l4xx_hal_dma_ex.h)(0x6182A7E0)
+I (../../../../../../Drivers/STM32L4xx_HAL_Driver/Inc/stm32l4xx_hal_cortex.h)(0x6182A7E0)
+I (../../../../../../Drivers/STM32L4xx_HAL_Driver/Inc/stm32l4xx_hal_crc.h)(0x6182A7E0)
+I (../../../../../../Drivers/STM32L4xx_HAL_Driver/Inc/stm32l4xx_hal_crc_ex.h)(0x6182A7E0)
+I (../../../../../../Drivers/STM32L4xx_HAL_Driver/Inc/stm32l4xx_hal_flash.h)(0x6182A7E0)
+I (../../../../../../Drivers/STM32L4xx_HAL_Driver/Inc/stm32l4xx_hal_flash_ex.h)(0x6182A7E0)
+I (../../../../../../Drivers/STM32L4xx_HAL_Driver/Inc/stm32l4xx_hal_flash_ramfunc.h)(0x6182A7E0)
+I (../../../../../../Drivers/STM32L4xx_HAL_Driver/Inc/stm32l4xx_hal_i2c.h)(0x6182A7E0)
+I (../../../../../../Drivers/STM32L4xx_HAL_Driver/Inc/stm32l4xx_hal_i2c_ex.h)(0x6182A7E0)
+I (../../../../../../Drivers/STM32L4xx_HAL_Driver/Inc/stm32l4xx_hal_pwr.h)(0x6182A7E0)
+I (../../../../../../Drivers/STM32L4xx_HAL_Driver/Inc/stm32l4xx_hal_pwr_ex.h)(0x6182A7E0)
+I (../../../../../../Drivers/STM32L4xx_HAL_Driver/Inc/stm32l4xx_hal_uart.h)(0x6182A7E0)
+I (../../../../../../Drivers/STM32L4xx_HAL_Driver/Inc/stm32l4xx_hal_uart_ex.h)(0x6182A7E0)
+F (../../../../../../Drivers/STM32L4xx_HAL_Driver/Src/stm32l4xx_hal_dma.c)(0x6182A7E0)(--c99 -c --cpu Cortex-M4.fp.sp -D__MICROLIB -g -O0 --apcs=interwork --split_sections -I ../../../../../../Drivers/STM32L4xx_HAL_Driver/Inc -I ../../../../../../Drivers/CMSIS/Include -I ../../../../../../Drivers/CMSIS/Device/ST/STM32L4xx/Include -I ../../../../../../Drivers/BSP/STM32L4xx_Nucleo -I ../../../../../../Middlewares/ST/STM32_Cryptographic/STM32L4/Inc -I ../../../../../../Middlewares/ST/STSAFE_Axx0/CoreModules/Inc -I ../Inc-I.\RTE\_NUCLEO-L476RG_Key_Pair_Generation_Debug-IE:\KEIL\Packs\ARM\CMSIS\5.8.0\CMSIS\Core\Include-IE:\KEIL\Packs\Keil\STM32L4xx_DFP\2.6.0\Drivers\CMSIS\Device\ST\STM32L4xx\Include-D__UVISION_VERSION="536" -D_RTE_ -DSTM32L476xx -D_RTE_ -DUSE_HAL_DRIVER -DSTM32L476xx -DSTSAFE_A110-o .\nucleo-l476rg_key_pair_generation_debug\obj\stm32l4xx_hal_dma.o --omf_browse .\nucleo-l476rg_key_pair_generation_debug\obj\stm32l4xx_hal_dma.crf --depend .\nucleo-l476rg_key_pair_generation_debug\obj\stm32l4xx_hal_dma.d)
+I (../../../../../../Drivers/STM32L4xx_HAL_Driver/Inc/stm32l4xx_hal.h)(0x6182A7E0)
+I (../Inc/stm32l4xx_hal_conf.h)(0x6182A7E3)
+I (../../../../../../Drivers/STM32L4xx_HAL_Driver/Inc/stm32l4xx_hal_rcc.h)(0x6182A7E0)
+I (../../../../../../Drivers/STM32L4xx_HAL_Driver/Inc/stm32l4xx_hal_def.h)(0x6182A7E0)
+I (../../../../../../Drivers/CMSIS/Device/ST/STM32L4xx/Include/stm32l4xx.h)(0x6182A7DB)
+I (../../../../../../Drivers/CMSIS/Device/ST/STM32L4xx/Include/stm32l476xx.h)(0x6182A7DB)
+I (../../../../../../Drivers/CMSIS/Include/core_cm4.h)(0x6182A7DC)
+I (E:\KEIL\ARM\ARMCC\include\stdint.h)(0x6025237E)
+I (../../../../../../Drivers/CMSIS/Include/cmsis_version.h)(0x6182A7DC)
+I (../../../../../../Drivers/CMSIS/Include/cmsis_compiler.h)(0x6182A7DC)
+I (../../../../../../Drivers/CMSIS/Include/cmsis_armcc.h)(0x6182A7DC)
+I (../../../../../../Drivers/CMSIS/Include/mpu_armv7.h)(0x6182A7DC)
+I (../../../../../../Drivers/CMSIS/Device/ST/STM32L4xx/Include/system_stm32l4xx.h)(0x6182A7DB)
+I (../../../../../../Drivers/STM32L4xx_HAL_Driver/Inc/Legacy/stm32_hal_legacy.h)(0x6182A7E0)
+I (E:\KEIL\ARM\ARMCC\include\stddef.h)(0x6025237E)
+I (../../../../../../Drivers/STM32L4xx_HAL_Driver/Inc/stm32l4xx_hal_rcc_ex.h)(0x6182A7E0)
+I (../../../../../../Drivers/STM32L4xx_HAL_Driver/Inc/stm32l4xx_hal_exti.h)(0x6182A7E0)
+I (../../../../../../Drivers/STM32L4xx_HAL_Driver/Inc/stm32l4xx_hal_gpio.h)(0x6182A7E0)
+I (../../../../../../Drivers/STM32L4xx_HAL_Driver/Inc/stm32l4xx_hal_gpio_ex.h)(0x6182A7E0)
+I (../../../../../../Drivers/STM32L4xx_HAL_Driver/Inc/stm32l4xx_hal_dma.h)(0x6182A7E0)
+I (../../../../../../Drivers/STM32L4xx_HAL_Driver/Inc/stm32l4xx_hal_dma_ex.h)(0x6182A7E0)
+I (../../../../../../Drivers/STM32L4xx_HAL_Driver/Inc/stm32l4xx_hal_cortex.h)(0x6182A7E0)
+I (../../../../../../Drivers/STM32L4xx_HAL_Driver/Inc/stm32l4xx_hal_crc.h)(0x6182A7E0)
+I (../../../../../../Drivers/STM32L4xx_HAL_Driver/Inc/stm32l4xx_hal_crc_ex.h)(0x6182A7E0)
+I (../../../../../../Drivers/STM32L4xx_HAL_Driver/Inc/stm32l4xx_hal_flash.h)(0x6182A7E0)
+I (../../../../../../Drivers/STM32L4xx_HAL_Driver/Inc/stm32l4xx_hal_flash_ex.h)(0x6182A7E0)
+I (../../../../../../Drivers/STM32L4xx_HAL_Driver/Inc/stm32l4xx_hal_flash_ramfunc.h)(0x6182A7E0)
+I (../../../../../../Drivers/STM32L4xx_HAL_Driver/Inc/stm32l4xx_hal_i2c.h)(0x6182A7E0)
+I (../../../../../../Drivers/STM32L4xx_HAL_Driver/Inc/stm32l4xx_hal_i2c_ex.h)(0x6182A7E0)
+I (../../../../../../Drivers/STM32L4xx_HAL_Driver/Inc/stm32l4xx_hal_pwr.h)(0x6182A7E0)
+I (../../../../../../Drivers/STM32L4xx_HAL_Driver/Inc/stm32l4xx_hal_pwr_ex.h)(0x6182A7E0)
+I (../../../../../../Drivers/STM32L4xx_HAL_Driver/Inc/stm32l4xx_hal_uart.h)(0x6182A7E0)
+I (../../../../../../Drivers/STM32L4xx_HAL_Driver/Inc/stm32l4xx_hal_uart_ex.h)(0x6182A7E0)
+F (../../../../../../Drivers/STM32L4xx_HAL_Driver/Src/stm32l4xx_hal_exti.c)(0x6182A7E0)(--c99 -c --cpu Cortex-M4.fp.sp -D__MICROLIB -g -O0 --apcs=interwork --split_sections -I ../../../../../../Drivers/STM32L4xx_HAL_Driver/Inc -I ../../../../../../Drivers/CMSIS/Include -I ../../../../../../Drivers/CMSIS/Device/ST/STM32L4xx/Include -I ../../../../../../Drivers/BSP/STM32L4xx_Nucleo -I ../../../../../../Middlewares/ST/STM32_Cryptographic/STM32L4/Inc -I ../../../../../../Middlewares/ST/STSAFE_Axx0/CoreModules/Inc -I ../Inc-I.\RTE\_NUCLEO-L476RG_Key_Pair_Generation_Debug-IE:\KEIL\Packs\ARM\CMSIS\5.8.0\CMSIS\Core\Include-IE:\KEIL\Packs\Keil\STM32L4xx_DFP\2.6.0\Drivers\CMSIS\Device\ST\STM32L4xx\Include-D__UVISION_VERSION="536" -D_RTE_ -DSTM32L476xx -D_RTE_ -DUSE_HAL_DRIVER -DSTM32L476xx -DSTSAFE_A110-o .\nucleo-l476rg_key_pair_generation_debug\obj\stm32l4xx_hal_exti.o --omf_browse .\nucleo-l476rg_key_pair_generation_debug\obj\stm32l4xx_hal_exti.crf --depend .\nucleo-l476rg_key_pair_generation_debug\obj\stm32l4xx_hal_exti.d)
+I (../../../../../../Drivers/STM32L4xx_HAL_Driver/Inc/stm32l4xx_hal.h)(0x6182A7E0)
+I (../Inc/stm32l4xx_hal_conf.h)(0x6182A7E3)
+I (../../../../../../Drivers/STM32L4xx_HAL_Driver/Inc/stm32l4xx_hal_rcc.h)(0x6182A7E0)
+I (../../../../../../Drivers/STM32L4xx_HAL_Driver/Inc/stm32l4xx_hal_def.h)(0x6182A7E0)
+I (../../../../../../Drivers/CMSIS/Device/ST/STM32L4xx/Include/stm32l4xx.h)(0x6182A7DB)
+I (../../../../../../Drivers/CMSIS/Device/ST/STM32L4xx/Include/stm32l476xx.h)(0x6182A7DB)
+I (../../../../../../Drivers/CMSIS/Include/core_cm4.h)(0x6182A7DC)
+I (E:\KEIL\ARM\ARMCC\include\stdint.h)(0x6025237E)
+I (../../../../../../Drivers/CMSIS/Include/cmsis_version.h)(0x6182A7DC)
+I (../../../../../../Drivers/CMSIS/Include/cmsis_compiler.h)(0x6182A7DC)
+I (../../../../../../Drivers/CMSIS/Include/cmsis_armcc.h)(0x6182A7DC)
+I (../../../../../../Drivers/CMSIS/Include/mpu_armv7.h)(0x6182A7DC)
+I (../../../../../../Drivers/CMSIS/Device/ST/STM32L4xx/Include/system_stm32l4xx.h)(0x6182A7DB)
+I (../../../../../../Drivers/STM32L4xx_HAL_Driver/Inc/Legacy/stm32_hal_legacy.h)(0x6182A7E0)
+I (E:\KEIL\ARM\ARMCC\include\stddef.h)(0x6025237E)
+I (../../../../../../Drivers/STM32L4xx_HAL_Driver/Inc/stm32l4xx_hal_rcc_ex.h)(0x6182A7E0)
+I (../../../../../../Drivers/STM32L4xx_HAL_Driver/Inc/stm32l4xx_hal_exti.h)(0x6182A7E0)
+I (../../../../../../Drivers/STM32L4xx_HAL_Driver/Inc/stm32l4xx_hal_gpio.h)(0x6182A7E0)
+I (../../../../../../Drivers/STM32L4xx_HAL_Driver/Inc/stm32l4xx_hal_gpio_ex.h)(0x6182A7E0)
+I (../../../../../../Drivers/STM32L4xx_HAL_Driver/Inc/stm32l4xx_hal_dma.h)(0x6182A7E0)
+I (../../../../../../Drivers/STM32L4xx_HAL_Driver/Inc/stm32l4xx_hal_dma_ex.h)(0x6182A7E0)
+I (../../../../../../Drivers/STM32L4xx_HAL_Driver/Inc/stm32l4xx_hal_cortex.h)(0x6182A7E0)
+I (../../../../../../Drivers/STM32L4xx_HAL_Driver/Inc/stm32l4xx_hal_crc.h)(0x6182A7E0)
+I (../../../../../../Drivers/STM32L4xx_HAL_Driver/Inc/stm32l4xx_hal_crc_ex.h)(0x6182A7E0)
+I (../../../../../../Drivers/STM32L4xx_HAL_Driver/Inc/stm32l4xx_hal_flash.h)(0x6182A7E0)
+I (../../../../../../Drivers/STM32L4xx_HAL_Driver/Inc/stm32l4xx_hal_flash_ex.h)(0x6182A7E0)
+I (../../../../../../Drivers/STM32L4xx_HAL_Driver/Inc/stm32l4xx_hal_flash_ramfunc.h)(0x6182A7E0)
+I (../../../../../../Drivers/STM32L4xx_HAL_Driver/Inc/stm32l4xx_hal_i2c.h)(0x6182A7E0)
+I (../../../../../../Drivers/STM32L4xx_HAL_Driver/Inc/stm32l4xx_hal_i2c_ex.h)(0x6182A7E0)
+I (../../../../../../Drivers/STM32L4xx_HAL_Driver/Inc/stm32l4xx_hal_pwr.h)(0x6182A7E0)
+I (../../../../../../Drivers/STM32L4xx_HAL_Driver/Inc/stm32l4xx_hal_pwr_ex.h)(0x6182A7E0)
+I (../../../../../../Drivers/STM32L4xx_HAL_Driver/Inc/stm32l4xx_hal_uart.h)(0x6182A7E0)
+I (../../../../../../Drivers/STM32L4xx_HAL_Driver/Inc/stm32l4xx_hal_uart_ex.h)(0x6182A7E0)
+F (../../../../../../Drivers/STM32L4xx_HAL_Driver/Src/stm32l4xx_hal_gpio.c)(0x6182A7E0)(--c99 -c --cpu Cortex-M4.fp.sp -D__MICROLIB -g -O0 --apcs=interwork --split_sections -I ../../../../../../Drivers/STM32L4xx_HAL_Driver/Inc -I ../../../../../../Drivers/CMSIS/Include -I ../../../../../../Drivers/CMSIS/Device/ST/STM32L4xx/Include -I ../../../../../../Drivers/BSP/STM32L4xx_Nucleo -I ../../../../../../Middlewares/ST/STM32_Cryptographic/STM32L4/Inc -I ../../../../../../Middlewares/ST/STSAFE_Axx0/CoreModules/Inc -I ../Inc-I.\RTE\_NUCLEO-L476RG_Key_Pair_Generation_Debug-IE:\KEIL\Packs\ARM\CMSIS\5.8.0\CMSIS\Core\Include-IE:\KEIL\Packs\Keil\STM32L4xx_DFP\2.6.0\Drivers\CMSIS\Device\ST\STM32L4xx\Include-D__UVISION_VERSION="536" -D_RTE_ -DSTM32L476xx -D_RTE_ -DUSE_HAL_DRIVER -DSTM32L476xx -DSTSAFE_A110-o .\nucleo-l476rg_key_pair_generation_debug\obj\stm32l4xx_hal_gpio.o --omf_browse .\nucleo-l476rg_key_pair_generation_debug\obj\stm32l4xx_hal_gpio.crf --depend .\nucleo-l476rg_key_pair_generation_debug\obj\stm32l4xx_hal_gpio.d)
+I (../../../../../../Drivers/STM32L4xx_HAL_Driver/Inc/stm32l4xx_hal.h)(0x6182A7E0)
+I (../Inc/stm32l4xx_hal_conf.h)(0x6182A7E3)
+I (../../../../../../Drivers/STM32L4xx_HAL_Driver/Inc/stm32l4xx_hal_rcc.h)(0x6182A7E0)
+I (../../../../../../Drivers/STM32L4xx_HAL_Driver/Inc/stm32l4xx_hal_def.h)(0x6182A7E0)
+I (../../../../../../Drivers/CMSIS/Device/ST/STM32L4xx/Include/stm32l4xx.h)(0x6182A7DB)
+I (../../../../../../Drivers/CMSIS/Device/ST/STM32L4xx/Include/stm32l476xx.h)(0x6182A7DB)
+I (../../../../../../Drivers/CMSIS/Include/core_cm4.h)(0x6182A7DC)
+I (E:\KEIL\ARM\ARMCC\include\stdint.h)(0x6025237E)
+I (../../../../../../Drivers/CMSIS/Include/cmsis_version.h)(0x6182A7DC)
+I (../../../../../../Drivers/CMSIS/Include/cmsis_compiler.h)(0x6182A7DC)
+I (../../../../../../Drivers/CMSIS/Include/cmsis_armcc.h)(0x6182A7DC)
+I (../../../../../../Drivers/CMSIS/Include/mpu_armv7.h)(0x6182A7DC)
+I (../../../../../../Drivers/CMSIS/Device/ST/STM32L4xx/Include/system_stm32l4xx.h)(0x6182A7DB)
+I (../../../../../../Drivers/STM32L4xx_HAL_Driver/Inc/Legacy/stm32_hal_legacy.h)(0x6182A7E0)
+I (E:\KEIL\ARM\ARMCC\include\stddef.h)(0x6025237E)
+I (../../../../../../Drivers/STM32L4xx_HAL_Driver/Inc/stm32l4xx_hal_rcc_ex.h)(0x6182A7E0)
+I (../../../../../../Drivers/STM32L4xx_HAL_Driver/Inc/stm32l4xx_hal_exti.h)(0x6182A7E0)
+I (../../../../../../Drivers/STM32L4xx_HAL_Driver/Inc/stm32l4xx_hal_gpio.h)(0x6182A7E0)
+I (../../../../../../Drivers/STM32L4xx_HAL_Driver/Inc/stm32l4xx_hal_gpio_ex.h)(0x6182A7E0)
+I (../../../../../../Drivers/STM32L4xx_HAL_Driver/Inc/stm32l4xx_hal_dma.h)(0x6182A7E0)
+I (../../../../../../Drivers/STM32L4xx_HAL_Driver/Inc/stm32l4xx_hal_dma_ex.h)(0x6182A7E0)
+I (../../../../../../Drivers/STM32L4xx_HAL_Driver/Inc/stm32l4xx_hal_cortex.h)(0x6182A7E0)
+I (../../../../../../Drivers/STM32L4xx_HAL_Driver/Inc/stm32l4xx_hal_crc.h)(0x6182A7E0)
+I (../../../../../../Drivers/STM32L4xx_HAL_Driver/Inc/stm32l4xx_hal_crc_ex.h)(0x6182A7E0)
+I (../../../../../../Drivers/STM32L4xx_HAL_Driver/Inc/stm32l4xx_hal_flash.h)(0x6182A7E0)
+I (../../../../../../Drivers/STM32L4xx_HAL_Driver/Inc/stm32l4xx_hal_flash_ex.h)(0x6182A7E0)
+I (../../../../../../Drivers/STM32L4xx_HAL_Driver/Inc/stm32l4xx_hal_flash_ramfunc.h)(0x6182A7E0)
+I (../../../../../../Drivers/STM32L4xx_HAL_Driver/Inc/stm32l4xx_hal_i2c.h)(0x6182A7E0)
+I (../../../../../../Drivers/STM32L4xx_HAL_Driver/Inc/stm32l4xx_hal_i2c_ex.h)(0x6182A7E0)
+I (../../../../../../Drivers/STM32L4xx_HAL_Driver/Inc/stm32l4xx_hal_pwr.h)(0x6182A7E0)
+I (../../../../../../Drivers/STM32L4xx_HAL_Driver/Inc/stm32l4xx_hal_pwr_ex.h)(0x6182A7E0)
+I (../../../../../../Drivers/STM32L4xx_HAL_Driver/Inc/stm32l4xx_hal_uart.h)(0x6182A7E0)
+I (../../../../../../Drivers/STM32L4xx_HAL_Driver/Inc/stm32l4xx_hal_uart_ex.h)(0x6182A7E0)
+F (../../../../../../Drivers/STM32L4xx_HAL_Driver/Src/stm32l4xx_hal_i2c.c)(0x6182A7E0)(--c99 -c --cpu Cortex-M4.fp.sp -D__MICROLIB -g -O0 --apcs=interwork --split_sections -I ../../../../../../Drivers/STM32L4xx_HAL_Driver/Inc -I ../../../../../../Drivers/CMSIS/Include -I ../../../../../../Drivers/CMSIS/Device/ST/STM32L4xx/Include -I ../../../../../../Drivers/BSP/STM32L4xx_Nucleo -I ../../../../../../Middlewares/ST/STM32_Cryptographic/STM32L4/Inc -I ../../../../../../Middlewares/ST/STSAFE_Axx0/CoreModules/Inc -I ../Inc-I.\RTE\_NUCLEO-L476RG_Key_Pair_Generation_Debug-IE:\KEIL\Packs\ARM\CMSIS\5.8.0\CMSIS\Core\Include-IE:\KEIL\Packs\Keil\STM32L4xx_DFP\2.6.0\Drivers\CMSIS\Device\ST\STM32L4xx\Include-D__UVISION_VERSION="536" -D_RTE_ -DSTM32L476xx -D_RTE_ -DUSE_HAL_DRIVER -DSTM32L476xx -DSTSAFE_A110-o .\nucleo-l476rg_key_pair_generation_debug\obj\stm32l4xx_hal_i2c.o --omf_browse .\nucleo-l476rg_key_pair_generation_debug\obj\stm32l4xx_hal_i2c.crf --depend .\nucleo-l476rg_key_pair_generation_debug\obj\stm32l4xx_hal_i2c.d)
+I (../../../../../../Drivers/STM32L4xx_HAL_Driver/Inc/stm32l4xx_hal.h)(0x6182A7E0)
+I (../Inc/stm32l4xx_hal_conf.h)(0x6182A7E3)
+I (../../../../../../Drivers/STM32L4xx_HAL_Driver/Inc/stm32l4xx_hal_rcc.h)(0x6182A7E0)
+I (../../../../../../Drivers/STM32L4xx_HAL_Driver/Inc/stm32l4xx_hal_def.h)(0x6182A7E0)
+I (../../../../../../Drivers/CMSIS/Device/ST/STM32L4xx/Include/stm32l4xx.h)(0x6182A7DB)
+I (../../../../../../Drivers/CMSIS/Device/ST/STM32L4xx/Include/stm32l476xx.h)(0x6182A7DB)
+I (../../../../../../Drivers/CMSIS/Include/core_cm4.h)(0x6182A7DC)
+I (E:\KEIL\ARM\ARMCC\include\stdint.h)(0x6025237E)
+I (../../../../../../Drivers/CMSIS/Include/cmsis_version.h)(0x6182A7DC)
+I (../../../../../../Drivers/CMSIS/Include/cmsis_compiler.h)(0x6182A7DC)
+I (../../../../../../Drivers/CMSIS/Include/cmsis_armcc.h)(0x6182A7DC)
+I (../../../../../../Drivers/CMSIS/Include/mpu_armv7.h)(0x6182A7DC)
+I (../../../../../../Drivers/CMSIS/Device/ST/STM32L4xx/Include/system_stm32l4xx.h)(0x6182A7DB)
+I (../../../../../../Drivers/STM32L4xx_HAL_Driver/Inc/Legacy/stm32_hal_legacy.h)(0x6182A7E0)
+I (E:\KEIL\ARM\ARMCC\include\stddef.h)(0x6025237E)
+I (../../../../../../Drivers/STM32L4xx_HAL_Driver/Inc/stm32l4xx_hal_rcc_ex.h)(0x6182A7E0)
+I (../../../../../../Drivers/STM32L4xx_HAL_Driver/Inc/stm32l4xx_hal_exti.h)(0x6182A7E0)
+I (../../../../../../Drivers/STM32L4xx_HAL_Driver/Inc/stm32l4xx_hal_gpio.h)(0x6182A7E0)
+I (../../../../../../Drivers/STM32L4xx_HAL_Driver/Inc/stm32l4xx_hal_gpio_ex.h)(0x6182A7E0)
+I (../../../../../../Drivers/STM32L4xx_HAL_Driver/Inc/stm32l4xx_hal_dma.h)(0x6182A7E0)
+I (../../../../../../Drivers/STM32L4xx_HAL_Driver/Inc/stm32l4xx_hal_dma_ex.h)(0x6182A7E0)
+I (../../../../../../Drivers/STM32L4xx_HAL_Driver/Inc/stm32l4xx_hal_cortex.h)(0x6182A7E0)
+I (../../../../../../Drivers/STM32L4xx_HAL_Driver/Inc/stm32l4xx_hal_crc.h)(0x6182A7E0)
+I (../../../../../../Drivers/STM32L4xx_HAL_Driver/Inc/stm32l4xx_hal_crc_ex.h)(0x6182A7E0)
+I (../../../../../../Drivers/STM32L4xx_HAL_Driver/Inc/stm32l4xx_hal_flash.h)(0x6182A7E0)
+I (../../../../../../Drivers/STM32L4xx_HAL_Driver/Inc/stm32l4xx_hal_flash_ex.h)(0x6182A7E0)
+I (../../../../../../Drivers/STM32L4xx_HAL_Driver/Inc/stm32l4xx_hal_flash_ramfunc.h)(0x6182A7E0)
+I (../../../../../../Drivers/STM32L4xx_HAL_Driver/Inc/stm32l4xx_hal_i2c.h)(0x6182A7E0)
+I (../../../../../../Drivers/STM32L4xx_HAL_Driver/Inc/stm32l4xx_hal_i2c_ex.h)(0x6182A7E0)
+I (../../../../../../Drivers/STM32L4xx_HAL_Driver/Inc/stm32l4xx_hal_pwr.h)(0x6182A7E0)
+I (../../../../../../Drivers/STM32L4xx_HAL_Driver/Inc/stm32l4xx_hal_pwr_ex.h)(0x6182A7E0)
+I (../../../../../../Drivers/STM32L4xx_HAL_Driver/Inc/stm32l4xx_hal_uart.h)(0x6182A7E0)
+I (../../../../../../Drivers/STM32L4xx_HAL_Driver/Inc/stm32l4xx_hal_uart_ex.h)(0x6182A7E0)
+F (../../../../../../Drivers/STM32L4xx_HAL_Driver/Src/stm32l4xx_hal_i2c_ex.c)(0x6182A7E0)(--c99 -c --cpu Cortex-M4.fp.sp -D__MICROLIB -g -O0 --apcs=interwork --split_sections -I ../../../../../../Drivers/STM32L4xx_HAL_Driver/Inc -I ../../../../../../Drivers/CMSIS/Include -I ../../../../../../Drivers/CMSIS/Device/ST/STM32L4xx/Include -I ../../../../../../Drivers/BSP/STM32L4xx_Nucleo -I ../../../../../../Middlewares/ST/STM32_Cryptographic/STM32L4/Inc -I ../../../../../../Middlewares/ST/STSAFE_Axx0/CoreModules/Inc -I ../Inc-I.\RTE\_NUCLEO-L476RG_Key_Pair_Generation_Debug-IE:\KEIL\Packs\ARM\CMSIS\5.8.0\CMSIS\Core\Include-IE:\KEIL\Packs\Keil\STM32L4xx_DFP\2.6.0\Drivers\CMSIS\Device\ST\STM32L4xx\Include-D__UVISION_VERSION="536" -D_RTE_ -DSTM32L476xx -D_RTE_ -DUSE_HAL_DRIVER -DSTM32L476xx -DSTSAFE_A110-o .\nucleo-l476rg_key_pair_generation_debug\obj\stm32l4xx_hal_i2c_ex.o --omf_browse .\nucleo-l476rg_key_pair_generation_debug\obj\stm32l4xx_hal_i2c_ex.crf --depend .\nucleo-l476rg_key_pair_generation_debug\obj\stm32l4xx_hal_i2c_ex.d)
+I (../../../../../../Drivers/STM32L4xx_HAL_Driver/Inc/stm32l4xx_hal.h)(0x6182A7E0)
+I (../Inc/stm32l4xx_hal_conf.h)(0x6182A7E3)
+I (../../../../../../Drivers/STM32L4xx_HAL_Driver/Inc/stm32l4xx_hal_rcc.h)(0x6182A7E0)
+I (../../../../../../Drivers/STM32L4xx_HAL_Driver/Inc/stm32l4xx_hal_def.h)(0x6182A7E0)
+I (../../../../../../Drivers/CMSIS/Device/ST/STM32L4xx/Include/stm32l4xx.h)(0x6182A7DB)
+I (../../../../../../Drivers/CMSIS/Device/ST/STM32L4xx/Include/stm32l476xx.h)(0x6182A7DB)
+I (../../../../../../Drivers/CMSIS/Include/core_cm4.h)(0x6182A7DC)
+I (E:\KEIL\ARM\ARMCC\include\stdint.h)(0x6025237E)
+I (../../../../../../Drivers/CMSIS/Include/cmsis_version.h)(0x6182A7DC)
+I (../../../../../../Drivers/CMSIS/Include/cmsis_compiler.h)(0x6182A7DC)
+I (../../../../../../Drivers/CMSIS/Include/cmsis_armcc.h)(0x6182A7DC)
+I (../../../../../../Drivers/CMSIS/Include/mpu_armv7.h)(0x6182A7DC)
+I (../../../../../../Drivers/CMSIS/Device/ST/STM32L4xx/Include/system_stm32l4xx.h)(0x6182A7DB)
+I (../../../../../../Drivers/STM32L4xx_HAL_Driver/Inc/Legacy/stm32_hal_legacy.h)(0x6182A7E0)
+I (E:\KEIL\ARM\ARMCC\include\stddef.h)(0x6025237E)
+I (../../../../../../Drivers/STM32L4xx_HAL_Driver/Inc/stm32l4xx_hal_rcc_ex.h)(0x6182A7E0)
+I (../../../../../../Drivers/STM32L4xx_HAL_Driver/Inc/stm32l4xx_hal_exti.h)(0x6182A7E0)
+I (../../../../../../Drivers/STM32L4xx_HAL_Driver/Inc/stm32l4xx_hal_gpio.h)(0x6182A7E0)
+I (../../../../../../Drivers/STM32L4xx_HAL_Driver/Inc/stm32l4xx_hal_gpio_ex.h)(0x6182A7E0)
+I (../../../../../../Drivers/STM32L4xx_HAL_Driver/Inc/stm32l4xx_hal_dma.h)(0x6182A7E0)
+I (../../../../../../Drivers/STM32L4xx_HAL_Driver/Inc/stm32l4xx_hal_dma_ex.h)(0x6182A7E0)
+I (../../../../../../Drivers/STM32L4xx_HAL_Driver/Inc/stm32l4xx_hal_cortex.h)(0x6182A7E0)
+I (../../../../../../Drivers/STM32L4xx_HAL_Driver/Inc/stm32l4xx_hal_crc.h)(0x6182A7E0)
+I (../../../../../../Drivers/STM32L4xx_HAL_Driver/Inc/stm32l4xx_hal_crc_ex.h)(0x6182A7E0)
+I (../../../../../../Drivers/STM32L4xx_HAL_Driver/Inc/stm32l4xx_hal_flash.h)(0x6182A7E0)
+I (../../../../../../Drivers/STM32L4xx_HAL_Driver/Inc/stm32l4xx_hal_flash_ex.h)(0x6182A7E0)
+I (../../../../../../Drivers/STM32L4xx_HAL_Driver/Inc/stm32l4xx_hal_flash_ramfunc.h)(0x6182A7E0)
+I (../../../../../../Drivers/STM32L4xx_HAL_Driver/Inc/stm32l4xx_hal_i2c.h)(0x6182A7E0)
+I (../../../../../../Drivers/STM32L4xx_HAL_Driver/Inc/stm32l4xx_hal_i2c_ex.h)(0x6182A7E0)
+I (../../../../../../Drivers/STM32L4xx_HAL_Driver/Inc/stm32l4xx_hal_pwr.h)(0x6182A7E0)
+I (../../../../../../Drivers/STM32L4xx_HAL_Driver/Inc/stm32l4xx_hal_pwr_ex.h)(0x6182A7E0)
+I (../../../../../../Drivers/STM32L4xx_HAL_Driver/Inc/stm32l4xx_hal_uart.h)(0x6182A7E0)
+I (../../../../../../Drivers/STM32L4xx_HAL_Driver/Inc/stm32l4xx_hal_uart_ex.h)(0x6182A7E0)
+F (../../../../../../Drivers/STM32L4xx_HAL_Driver/Src/stm32l4xx_hal_pwr.c)(0x6182A7E0)(--c99 -c --cpu Cortex-M4.fp.sp -D__MICROLIB -g -O0 --apcs=interwork --split_sections -I ../../../../../../Drivers/STM32L4xx_HAL_Driver/Inc -I ../../../../../../Drivers/CMSIS/Include -I ../../../../../../Drivers/CMSIS/Device/ST/STM32L4xx/Include -I ../../../../../../Drivers/BSP/STM32L4xx_Nucleo -I ../../../../../../Middlewares/ST/STM32_Cryptographic/STM32L4/Inc -I ../../../../../../Middlewares/ST/STSAFE_Axx0/CoreModules/Inc -I ../Inc-I.\RTE\_NUCLEO-L476RG_Key_Pair_Generation_Debug-IE:\KEIL\Packs\ARM\CMSIS\5.8.0\CMSIS\Core\Include-IE:\KEIL\Packs\Keil\STM32L4xx_DFP\2.6.0\Drivers\CMSIS\Device\ST\STM32L4xx\Include-D__UVISION_VERSION="536" -D_RTE_ -DSTM32L476xx -D_RTE_ -DUSE_HAL_DRIVER -DSTM32L476xx -DSTSAFE_A110-o .\nucleo-l476rg_key_pair_generation_debug\obj\stm32l4xx_hal_pwr.o --omf_browse .\nucleo-l476rg_key_pair_generation_debug\obj\stm32l4xx_hal_pwr.crf --depend .\nucleo-l476rg_key_pair_generation_debug\obj\stm32l4xx_hal_pwr.d)
+I (../../../../../../Drivers/STM32L4xx_HAL_Driver/Inc/stm32l4xx_hal.h)(0x6182A7E0)
+I (../Inc/stm32l4xx_hal_conf.h)(0x6182A7E3)
+I (../../../../../../Drivers/STM32L4xx_HAL_Driver/Inc/stm32l4xx_hal_rcc.h)(0x6182A7E0)
+I (../../../../../../Drivers/STM32L4xx_HAL_Driver/Inc/stm32l4xx_hal_def.h)(0x6182A7E0)
+I (../../../../../../Drivers/CMSIS/Device/ST/STM32L4xx/Include/stm32l4xx.h)(0x6182A7DB)
+I (../../../../../../Drivers/CMSIS/Device/ST/STM32L4xx/Include/stm32l476xx.h)(0x6182A7DB)
+I (../../../../../../Drivers/CMSIS/Include/core_cm4.h)(0x6182A7DC)
+I (E:\KEIL\ARM\ARMCC\include\stdint.h)(0x6025237E)
+I (../../../../../../Drivers/CMSIS/Include/cmsis_version.h)(0x6182A7DC)
+I (../../../../../../Drivers/CMSIS/Include/cmsis_compiler.h)(0x6182A7DC)
+I (../../../../../../Drivers/CMSIS/Include/cmsis_armcc.h)(0x6182A7DC)
+I (../../../../../../Drivers/CMSIS/Include/mpu_armv7.h)(0x6182A7DC)
+I (../../../../../../Drivers/CMSIS/Device/ST/STM32L4xx/Include/system_stm32l4xx.h)(0x6182A7DB)
+I (../../../../../../Drivers/STM32L4xx_HAL_Driver/Inc/Legacy/stm32_hal_legacy.h)(0x6182A7E0)
+I (E:\KEIL\ARM\ARMCC\include\stddef.h)(0x6025237E)
+I (../../../../../../Drivers/STM32L4xx_HAL_Driver/Inc/stm32l4xx_hal_rcc_ex.h)(0x6182A7E0)
+I (../../../../../../Drivers/STM32L4xx_HAL_Driver/Inc/stm32l4xx_hal_exti.h)(0x6182A7E0)
+I (../../../../../../Drivers/STM32L4xx_HAL_Driver/Inc/stm32l4xx_hal_gpio.h)(0x6182A7E0)
+I (../../../../../../Drivers/STM32L4xx_HAL_Driver/Inc/stm32l4xx_hal_gpio_ex.h)(0x6182A7E0)
+I (../../../../../../Drivers/STM32L4xx_HAL_Driver/Inc/stm32l4xx_hal_dma.h)(0x6182A7E0)
+I (../../../../../../Drivers/STM32L4xx_HAL_Driver/Inc/stm32l4xx_hal_dma_ex.h)(0x6182A7E0)
+I (../../../../../../Drivers/STM32L4xx_HAL_Driver/Inc/stm32l4xx_hal_cortex.h)(0x6182A7E0)
+I (../../../../../../Drivers/STM32L4xx_HAL_Driver/Inc/stm32l4xx_hal_crc.h)(0x6182A7E0)
+I (../../../../../../Drivers/STM32L4xx_HAL_Driver/Inc/stm32l4xx_hal_crc_ex.h)(0x6182A7E0)
+I (../../../../../../Drivers/STM32L4xx_HAL_Driver/Inc/stm32l4xx_hal_flash.h)(0x6182A7E0)
+I (../../../../../../Drivers/STM32L4xx_HAL_Driver/Inc/stm32l4xx_hal_flash_ex.h)(0x6182A7E0)
+I (../../../../../../Drivers/STM32L4xx_HAL_Driver/Inc/stm32l4xx_hal_flash_ramfunc.h)(0x6182A7E0)
+I (../../../../../../Drivers/STM32L4xx_HAL_Driver/Inc/stm32l4xx_hal_i2c.h)(0x6182A7E0)
+I (../../../../../../Drivers/STM32L4xx_HAL_Driver/Inc/stm32l4xx_hal_i2c_ex.h)(0x6182A7E0)
+I (../../../../../../Drivers/STM32L4xx_HAL_Driver/Inc/stm32l4xx_hal_pwr.h)(0x6182A7E0)
+I (../../../../../../Drivers/STM32L4xx_HAL_Driver/Inc/stm32l4xx_hal_pwr_ex.h)(0x6182A7E0)
+I (../../../../../../Drivers/STM32L4xx_HAL_Driver/Inc/stm32l4xx_hal_uart.h)(0x6182A7E0)
+I (../../../../../../Drivers/STM32L4xx_HAL_Driver/Inc/stm32l4xx_hal_uart_ex.h)(0x6182A7E0)
+F (../../../../../../Drivers/STM32L4xx_HAL_Driver/Src/stm32l4xx_hal_pwr_ex.c)(0x6182A7E0)(--c99 -c --cpu Cortex-M4.fp.sp -D__MICROLIB -g -O0 --apcs=interwork --split_sections -I ../../../../../../Drivers/STM32L4xx_HAL_Driver/Inc -I ../../../../../../Drivers/CMSIS/Include -I ../../../../../../Drivers/CMSIS/Device/ST/STM32L4xx/Include -I ../../../../../../Drivers/BSP/STM32L4xx_Nucleo -I ../../../../../../Middlewares/ST/STM32_Cryptographic/STM32L4/Inc -I ../../../../../../Middlewares/ST/STSAFE_Axx0/CoreModules/Inc -I ../Inc-I.\RTE\_NUCLEO-L476RG_Key_Pair_Generation_Debug-IE:\KEIL\Packs\ARM\CMSIS\5.8.0\CMSIS\Core\Include-IE:\KEIL\Packs\Keil\STM32L4xx_DFP\2.6.0\Drivers\CMSIS\Device\ST\STM32L4xx\Include-D__UVISION_VERSION="536" -D_RTE_ -DSTM32L476xx -D_RTE_ -DUSE_HAL_DRIVER -DSTM32L476xx -DSTSAFE_A110-o .\nucleo-l476rg_key_pair_generation_debug\obj\stm32l4xx_hal_pwr_ex.o --omf_browse .\nucleo-l476rg_key_pair_generation_debug\obj\stm32l4xx_hal_pwr_ex.crf --depend .\nucleo-l476rg_key_pair_generation_debug\obj\stm32l4xx_hal_pwr_ex.d)
+I (../../../../../../Drivers/STM32L4xx_HAL_Driver/Inc/stm32l4xx_hal.h)(0x6182A7E0)
+I (../Inc/stm32l4xx_hal_conf.h)(0x6182A7E3)
+I (../../../../../../Drivers/STM32L4xx_HAL_Driver/Inc/stm32l4xx_hal_rcc.h)(0x6182A7E0)
+I (../../../../../../Drivers/STM32L4xx_HAL_Driver/Inc/stm32l4xx_hal_def.h)(0x6182A7E0)
+I (../../../../../../Drivers/CMSIS/Device/ST/STM32L4xx/Include/stm32l4xx.h)(0x6182A7DB)
+I (../../../../../../Drivers/CMSIS/Device/ST/STM32L4xx/Include/stm32l476xx.h)(0x6182A7DB)
+I (../../../../../../Drivers/CMSIS/Include/core_cm4.h)(0x6182A7DC)
+I (E:\KEIL\ARM\ARMCC\include\stdint.h)(0x6025237E)
+I (../../../../../../Drivers/CMSIS/Include/cmsis_version.h)(0x6182A7DC)
+I (../../../../../../Drivers/CMSIS/Include/cmsis_compiler.h)(0x6182A7DC)
+I (../../../../../../Drivers/CMSIS/Include/cmsis_armcc.h)(0x6182A7DC)
+I (../../../../../../Drivers/CMSIS/Include/mpu_armv7.h)(0x6182A7DC)
+I (../../../../../../Drivers/CMSIS/Device/ST/STM32L4xx/Include/system_stm32l4xx.h)(0x6182A7DB)
+I (../../../../../../Drivers/STM32L4xx_HAL_Driver/Inc/Legacy/stm32_hal_legacy.h)(0x6182A7E0)
+I (E:\KEIL\ARM\ARMCC\include\stddef.h)(0x6025237E)
+I (../../../../../../Drivers/STM32L4xx_HAL_Driver/Inc/stm32l4xx_hal_rcc_ex.h)(0x6182A7E0)
+I (../../../../../../Drivers/STM32L4xx_HAL_Driver/Inc/stm32l4xx_hal_exti.h)(0x6182A7E0)
+I (../../../../../../Drivers/STM32L4xx_HAL_Driver/Inc/stm32l4xx_hal_gpio.h)(0x6182A7E0)
+I (../../../../../../Drivers/STM32L4xx_HAL_Driver/Inc/stm32l4xx_hal_gpio_ex.h)(0x6182A7E0)
+I (../../../../../../Drivers/STM32L4xx_HAL_Driver/Inc/stm32l4xx_hal_dma.h)(0x6182A7E0)
+I (../../../../../../Drivers/STM32L4xx_HAL_Driver/Inc/stm32l4xx_hal_dma_ex.h)(0x6182A7E0)
+I (../../../../../../Drivers/STM32L4xx_HAL_Driver/Inc/stm32l4xx_hal_cortex.h)(0x6182A7E0)
+I (../../../../../../Drivers/STM32L4xx_HAL_Driver/Inc/stm32l4xx_hal_crc.h)(0x6182A7E0)
+I (../../../../../../Drivers/STM32L4xx_HAL_Driver/Inc/stm32l4xx_hal_crc_ex.h)(0x6182A7E0)
+I (../../../../../../Drivers/STM32L4xx_HAL_Driver/Inc/stm32l4xx_hal_flash.h)(0x6182A7E0)
+I (../../../../../../Drivers/STM32L4xx_HAL_Driver/Inc/stm32l4xx_hal_flash_ex.h)(0x6182A7E0)
+I (../../../../../../Drivers/STM32L4xx_HAL_Driver/Inc/stm32l4xx_hal_flash_ramfunc.h)(0x6182A7E0)
+I (../../../../../../Drivers/STM32L4xx_HAL_Driver/Inc/stm32l4xx_hal_i2c.h)(0x6182A7E0)
+I (../../../../../../Drivers/STM32L4xx_HAL_Driver/Inc/stm32l4xx_hal_i2c_ex.h)(0x6182A7E0)
+I (../../../../../../Drivers/STM32L4xx_HAL_Driver/Inc/stm32l4xx_hal_pwr.h)(0x6182A7E0)
+I (../../../../../../Drivers/STM32L4xx_HAL_Driver/Inc/stm32l4xx_hal_pwr_ex.h)(0x6182A7E0)
+I (../../../../../../Drivers/STM32L4xx_HAL_Driver/Inc/stm32l4xx_hal_uart.h)(0x6182A7E0)
+I (../../../../../../Drivers/STM32L4xx_HAL_Driver/Inc/stm32l4xx_hal_uart_ex.h)(0x6182A7E0)
+F (../../../../../../Drivers/STM32L4xx_HAL_Driver/Src/stm32l4xx_hal_rcc.c)(0x6182A7E0)(--c99 -c --cpu Cortex-M4.fp.sp -D__MICROLIB -g -O0 --apcs=interwork --split_sections -I ../../../../../../Drivers/STM32L4xx_HAL_Driver/Inc -I ../../../../../../Drivers/CMSIS/Include -I ../../../../../../Drivers/CMSIS/Device/ST/STM32L4xx/Include -I ../../../../../../Drivers/BSP/STM32L4xx_Nucleo -I ../../../../../../Middlewares/ST/STM32_Cryptographic/STM32L4/Inc -I ../../../../../../Middlewares/ST/STSAFE_Axx0/CoreModules/Inc -I ../Inc-I.\RTE\_NUCLEO-L476RG_Key_Pair_Generation_Debug-IE:\KEIL\Packs\ARM\CMSIS\5.8.0\CMSIS\Core\Include-IE:\KEIL\Packs\Keil\STM32L4xx_DFP\2.6.0\Drivers\CMSIS\Device\ST\STM32L4xx\Include-D__UVISION_VERSION="536" -D_RTE_ -DSTM32L476xx -D_RTE_ -DUSE_HAL_DRIVER -DSTM32L476xx -DSTSAFE_A110-o .\nucleo-l476rg_key_pair_generation_debug\obj\stm32l4xx_hal_rcc.o --omf_browse .\nucleo-l476rg_key_pair_generation_debug\obj\stm32l4xx_hal_rcc.crf --depend .\nucleo-l476rg_key_pair_generation_debug\obj\stm32l4xx_hal_rcc.d)
+I (../../../../../../Drivers/STM32L4xx_HAL_Driver/Inc/stm32l4xx_hal.h)(0x6182A7E0)
+I (../Inc/stm32l4xx_hal_conf.h)(0x6182A7E3)
+I (../../../../../../Drivers/STM32L4xx_HAL_Driver/Inc/stm32l4xx_hal_rcc.h)(0x6182A7E0)
+I (../../../../../../Drivers/STM32L4xx_HAL_Driver/Inc/stm32l4xx_hal_def.h)(0x6182A7E0)
+I (../../../../../../Drivers/CMSIS/Device/ST/STM32L4xx/Include/stm32l4xx.h)(0x6182A7DB)
+I (../../../../../../Drivers/CMSIS/Device/ST/STM32L4xx/Include/stm32l476xx.h)(0x6182A7DB)
+I (../../../../../../Drivers/CMSIS/Include/core_cm4.h)(0x6182A7DC)
+I (E:\KEIL\ARM\ARMCC\include\stdint.h)(0x6025237E)
+I (../../../../../../Drivers/CMSIS/Include/cmsis_version.h)(0x6182A7DC)
+I (../../../../../../Drivers/CMSIS/Include/cmsis_compiler.h)(0x6182A7DC)
+I (../../../../../../Drivers/CMSIS/Include/cmsis_armcc.h)(0x6182A7DC)
+I (../../../../../../Drivers/CMSIS/Include/mpu_armv7.h)(0x6182A7DC)
+I (../../../../../../Drivers/CMSIS/Device/ST/STM32L4xx/Include/system_stm32l4xx.h)(0x6182A7DB)
+I (../../../../../../Drivers/STM32L4xx_HAL_Driver/Inc/Legacy/stm32_hal_legacy.h)(0x6182A7E0)
+I (E:\KEIL\ARM\ARMCC\include\stddef.h)(0x6025237E)
+I (../../../../../../Drivers/STM32L4xx_HAL_Driver/Inc/stm32l4xx_hal_rcc_ex.h)(0x6182A7E0)
+I (../../../../../../Drivers/STM32L4xx_HAL_Driver/Inc/stm32l4xx_hal_exti.h)(0x6182A7E0)
+I (../../../../../../Drivers/STM32L4xx_HAL_Driver/Inc/stm32l4xx_hal_gpio.h)(0x6182A7E0)
+I (../../../../../../Drivers/STM32L4xx_HAL_Driver/Inc/stm32l4xx_hal_gpio_ex.h)(0x6182A7E0)
+I (../../../../../../Drivers/STM32L4xx_HAL_Driver/Inc/stm32l4xx_hal_dma.h)(0x6182A7E0)
+I (../../../../../../Drivers/STM32L4xx_HAL_Driver/Inc/stm32l4xx_hal_dma_ex.h)(0x6182A7E0)
+I (../../../../../../Drivers/STM32L4xx_HAL_Driver/Inc/stm32l4xx_hal_cortex.h)(0x6182A7E0)
+I (../../../../../../Drivers/STM32L4xx_HAL_Driver/Inc/stm32l4xx_hal_crc.h)(0x6182A7E0)
+I (../../../../../../Drivers/STM32L4xx_HAL_Driver/Inc/stm32l4xx_hal_crc_ex.h)(0x6182A7E0)
+I (../../../../../../Drivers/STM32L4xx_HAL_Driver/Inc/stm32l4xx_hal_flash.h)(0x6182A7E0)
+I (../../../../../../Drivers/STM32L4xx_HAL_Driver/Inc/stm32l4xx_hal_flash_ex.h)(0x6182A7E0)
+I (../../../../../../Drivers/STM32L4xx_HAL_Driver/Inc/stm32l4xx_hal_flash_ramfunc.h)(0x6182A7E0)
+I (../../../../../../Drivers/STM32L4xx_HAL_Driver/Inc/stm32l4xx_hal_i2c.h)(0x6182A7E0)
+I (../../../../../../Drivers/STM32L4xx_HAL_Driver/Inc/stm32l4xx_hal_i2c_ex.h)(0x6182A7E0)
+I (../../../../../../Drivers/STM32L4xx_HAL_Driver/Inc/stm32l4xx_hal_pwr.h)(0x6182A7E0)
+I (../../../../../../Drivers/STM32L4xx_HAL_Driver/Inc/stm32l4xx_hal_pwr_ex.h)(0x6182A7E0)
+I (../../../../../../Drivers/STM32L4xx_HAL_Driver/Inc/stm32l4xx_hal_uart.h)(0x6182A7E0)
+I (../../../../../../Drivers/STM32L4xx_HAL_Driver/Inc/stm32l4xx_hal_uart_ex.h)(0x6182A7E0)
+F (../../../../../../Drivers/STM32L4xx_HAL_Driver/Src/stm32l4xx_hal_rcc_ex.c)(0x6182A7E0)(--c99 -c --cpu Cortex-M4.fp.sp -D__MICROLIB -g -O0 --apcs=interwork --split_sections -I ../../../../../../Drivers/STM32L4xx_HAL_Driver/Inc -I ../../../../../../Drivers/CMSIS/Include -I ../../../../../../Drivers/CMSIS/Device/ST/STM32L4xx/Include -I ../../../../../../Drivers/BSP/STM32L4xx_Nucleo -I ../../../../../../Middlewares/ST/STM32_Cryptographic/STM32L4/Inc -I ../../../../../../Middlewares/ST/STSAFE_Axx0/CoreModules/Inc -I ../Inc-I.\RTE\_NUCLEO-L476RG_Key_Pair_Generation_Debug-IE:\KEIL\Packs\ARM\CMSIS\5.8.0\CMSIS\Core\Include-IE:\KEIL\Packs\Keil\STM32L4xx_DFP\2.6.0\Drivers\CMSIS\Device\ST\STM32L4xx\Include-D__UVISION_VERSION="536" -D_RTE_ -DSTM32L476xx -D_RTE_ -DUSE_HAL_DRIVER -DSTM32L476xx -DSTSAFE_A110-o .\nucleo-l476rg_key_pair_generation_debug\obj\stm32l4xx_hal_rcc_ex.o --omf_browse .\nucleo-l476rg_key_pair_generation_debug\obj\stm32l4xx_hal_rcc_ex.crf --depend .\nucleo-l476rg_key_pair_generation_debug\obj\stm32l4xx_hal_rcc_ex.d)
+I (../../../../../../Drivers/STM32L4xx_HAL_Driver/Inc/stm32l4xx_hal.h)(0x6182A7E0)
+I (../Inc/stm32l4xx_hal_conf.h)(0x6182A7E3)
+I (../../../../../../Drivers/STM32L4xx_HAL_Driver/Inc/stm32l4xx_hal_rcc.h)(0x6182A7E0)
+I (../../../../../../Drivers/STM32L4xx_HAL_Driver/Inc/stm32l4xx_hal_def.h)(0x6182A7E0)
+I (../../../../../../Drivers/CMSIS/Device/ST/STM32L4xx/Include/stm32l4xx.h)(0x6182A7DB)
+I (../../../../../../Drivers/CMSIS/Device/ST/STM32L4xx/Include/stm32l476xx.h)(0x6182A7DB)
+I (../../../../../../Drivers/CMSIS/Include/core_cm4.h)(0x6182A7DC)
+I (E:\KEIL\ARM\ARMCC\include\stdint.h)(0x6025237E)
+I (../../../../../../Drivers/CMSIS/Include/cmsis_version.h)(0x6182A7DC)
+I (../../../../../../Drivers/CMSIS/Include/cmsis_compiler.h)(0x6182A7DC)
+I (../../../../../../Drivers/CMSIS/Include/cmsis_armcc.h)(0x6182A7DC)
+I (../../../../../../Drivers/CMSIS/Include/mpu_armv7.h)(0x6182A7DC)
+I (../../../../../../Drivers/CMSIS/Device/ST/STM32L4xx/Include/system_stm32l4xx.h)(0x6182A7DB)
+I (../../../../../../Drivers/STM32L4xx_HAL_Driver/Inc/Legacy/stm32_hal_legacy.h)(0x6182A7E0)
+I (E:\KEIL\ARM\ARMCC\include\stddef.h)(0x6025237E)
+I (../../../../../../Drivers/STM32L4xx_HAL_Driver/Inc/stm32l4xx_hal_rcc_ex.h)(0x6182A7E0)
+I (../../../../../../Drivers/STM32L4xx_HAL_Driver/Inc/stm32l4xx_hal_exti.h)(0x6182A7E0)
+I (../../../../../../Drivers/STM32L4xx_HAL_Driver/Inc/stm32l4xx_hal_gpio.h)(0x6182A7E0)
+I (../../../../../../Drivers/STM32L4xx_HAL_Driver/Inc/stm32l4xx_hal_gpio_ex.h)(0x6182A7E0)
+I (../../../../../../Drivers/STM32L4xx_HAL_Driver/Inc/stm32l4xx_hal_dma.h)(0x6182A7E0)
+I (../../../../../../Drivers/STM32L4xx_HAL_Driver/Inc/stm32l4xx_hal_dma_ex.h)(0x6182A7E0)
+I (../../../../../../Drivers/STM32L4xx_HAL_Driver/Inc/stm32l4xx_hal_cortex.h)(0x6182A7E0)
+I (../../../../../../Drivers/STM32L4xx_HAL_Driver/Inc/stm32l4xx_hal_crc.h)(0x6182A7E0)
+I (../../../../../../Drivers/STM32L4xx_HAL_Driver/Inc/stm32l4xx_hal_crc_ex.h)(0x6182A7E0)
+I (../../../../../../Drivers/STM32L4xx_HAL_Driver/Inc/stm32l4xx_hal_flash.h)(0x6182A7E0)
+I (../../../../../../Drivers/STM32L4xx_HAL_Driver/Inc/stm32l4xx_hal_flash_ex.h)(0x6182A7E0)
+I (../../../../../../Drivers/STM32L4xx_HAL_Driver/Inc/stm32l4xx_hal_flash_ramfunc.h)(0x6182A7E0)
+I (../../../../../../Drivers/STM32L4xx_HAL_Driver/Inc/stm32l4xx_hal_i2c.h)(0x6182A7E0)
+I (../../../../../../Drivers/STM32L4xx_HAL_Driver/Inc/stm32l4xx_hal_i2c_ex.h)(0x6182A7E0)
+I (../../../../../../Drivers/STM32L4xx_HAL_Driver/Inc/stm32l4xx_hal_pwr.h)(0x6182A7E0)
+I (../../../../../../Drivers/STM32L4xx_HAL_Driver/Inc/stm32l4xx_hal_pwr_ex.h)(0x6182A7E0)
+I (../../../../../../Drivers/STM32L4xx_HAL_Driver/Inc/stm32l4xx_hal_uart.h)(0x6182A7E0)
+I (../../../../../../Drivers/STM32L4xx_HAL_Driver/Inc/stm32l4xx_hal_uart_ex.h)(0x6182A7E0)
+F (..\..\..\..\..\..\Drivers\STM32L4xx_HAL_Driver\Src\stm32l4xx_hal_uart.c)(0x6182A7E0)(--c99 -c --cpu Cortex-M4.fp.sp -D__MICROLIB -g -O0 --apcs=interwork --split_sections -I ../../../../../../Drivers/STM32L4xx_HAL_Driver/Inc -I ../../../../../../Drivers/CMSIS/Include -I ../../../../../../Drivers/CMSIS/Device/ST/STM32L4xx/Include -I ../../../../../../Drivers/BSP/STM32L4xx_Nucleo -I ../../../../../../Middlewares/ST/STM32_Cryptographic/STM32L4/Inc -I ../../../../../../Middlewares/ST/STSAFE_Axx0/CoreModules/Inc -I ../Inc-I.\RTE\_NUCLEO-L476RG_Key_Pair_Generation_Debug-IE:\KEIL\Packs\ARM\CMSIS\5.8.0\CMSIS\Core\Include-IE:\KEIL\Packs\Keil\STM32L4xx_DFP\2.6.0\Drivers\CMSIS\Device\ST\STM32L4xx\Include-D__UVISION_VERSION="536" -D_RTE_ -DSTM32L476xx -D_RTE_ -DUSE_HAL_DRIVER -DSTM32L476xx -DSTSAFE_A110-o .\nucleo-l476rg_key_pair_generation_debug\obj\stm32l4xx_hal_uart.o --omf_browse .\nucleo-l476rg_key_pair_generation_debug\obj\stm32l4xx_hal_uart.crf --depend .\nucleo-l476rg_key_pair_generation_debug\obj\stm32l4xx_hal_uart.d)
+I (../../../../../../Drivers/STM32L4xx_HAL_Driver/Inc/stm32l4xx_hal.h)(0x6182A7E0)
+I (../Inc/stm32l4xx_hal_conf.h)(0x6182A7E3)
+I (../../../../../../Drivers/STM32L4xx_HAL_Driver/Inc/stm32l4xx_hal_rcc.h)(0x6182A7E0)
+I (../../../../../../Drivers/STM32L4xx_HAL_Driver/Inc/stm32l4xx_hal_def.h)(0x6182A7E0)
+I (../../../../../../Drivers/CMSIS/Device/ST/STM32L4xx/Include/stm32l4xx.h)(0x6182A7DB)
+I (../../../../../../Drivers/CMSIS/Device/ST/STM32L4xx/Include/stm32l476xx.h)(0x6182A7DB)
+I (../../../../../../Drivers/CMSIS/Include/core_cm4.h)(0x6182A7DC)
+I (E:\KEIL\ARM\ARMCC\include\stdint.h)(0x6025237E)
+I (../../../../../../Drivers/CMSIS/Include/cmsis_version.h)(0x6182A7DC)
+I (../../../../../../Drivers/CMSIS/Include/cmsis_compiler.h)(0x6182A7DC)
+I (../../../../../../Drivers/CMSIS/Include/cmsis_armcc.h)(0x6182A7DC)
+I (../../../../../../Drivers/CMSIS/Include/mpu_armv7.h)(0x6182A7DC)
+I (../../../../../../Drivers/CMSIS/Device/ST/STM32L4xx/Include/system_stm32l4xx.h)(0x6182A7DB)
+I (../../../../../../Drivers/STM32L4xx_HAL_Driver/Inc/Legacy/stm32_hal_legacy.h)(0x6182A7E0)
+I (E:\KEIL\ARM\ARMCC\include\stddef.h)(0x6025237E)
+I (../../../../../../Drivers/STM32L4xx_HAL_Driver/Inc/stm32l4xx_hal_rcc_ex.h)(0x6182A7E0)
+I (../../../../../../Drivers/STM32L4xx_HAL_Driver/Inc/stm32l4xx_hal_exti.h)(0x6182A7E0)
+I (../../../../../../Drivers/STM32L4xx_HAL_Driver/Inc/stm32l4xx_hal_gpio.h)(0x6182A7E0)
+I (../../../../../../Drivers/STM32L4xx_HAL_Driver/Inc/stm32l4xx_hal_gpio_ex.h)(0x6182A7E0)
+I (../../../../../../Drivers/STM32L4xx_HAL_Driver/Inc/stm32l4xx_hal_dma.h)(0x6182A7E0)
+I (../../../../../../Drivers/STM32L4xx_HAL_Driver/Inc/stm32l4xx_hal_dma_ex.h)(0x6182A7E0)
+I (../../../../../../Drivers/STM32L4xx_HAL_Driver/Inc/stm32l4xx_hal_cortex.h)(0x6182A7E0)
+I (../../../../../../Drivers/STM32L4xx_HAL_Driver/Inc/stm32l4xx_hal_crc.h)(0x6182A7E0)
+I (../../../../../../Drivers/STM32L4xx_HAL_Driver/Inc/stm32l4xx_hal_crc_ex.h)(0x6182A7E0)
+I (../../../../../../Drivers/STM32L4xx_HAL_Driver/Inc/stm32l4xx_hal_flash.h)(0x6182A7E0)
+I (../../../../../../Drivers/STM32L4xx_HAL_Driver/Inc/stm32l4xx_hal_flash_ex.h)(0x6182A7E0)
+I (../../../../../../Drivers/STM32L4xx_HAL_Driver/Inc/stm32l4xx_hal_flash_ramfunc.h)(0x6182A7E0)
+I (../../../../../../Drivers/STM32L4xx_HAL_Driver/Inc/stm32l4xx_hal_i2c.h)(0x6182A7E0)
+I (../../../../../../Drivers/STM32L4xx_HAL_Driver/Inc/stm32l4xx_hal_i2c_ex.h)(0x6182A7E0)
+I (../../../../../../Drivers/STM32L4xx_HAL_Driver/Inc/stm32l4xx_hal_pwr.h)(0x6182A7E0)
+I (../../../../../../Drivers/STM32L4xx_HAL_Driver/Inc/stm32l4xx_hal_pwr_ex.h)(0x6182A7E0)
+I (../../../../../../Drivers/STM32L4xx_HAL_Driver/Inc/stm32l4xx_hal_uart.h)(0x6182A7E0)
+I (../../../../../../Drivers/STM32L4xx_HAL_Driver/Inc/stm32l4xx_hal_uart_ex.h)(0x6182A7E0)
+F (..\..\..\..\..\..\Drivers\STM32L4xx_HAL_Driver\Src\stm32l4xx_hal_uart_ex.c)(0x6182A7E0)(--c99 -c --cpu Cortex-M4.fp.sp -D__MICROLIB -g -O0 --apcs=interwork --split_sections -I ../../../../../../Drivers/STM32L4xx_HAL_Driver/Inc -I ../../../../../../Drivers/CMSIS/Include -I ../../../../../../Drivers/CMSIS/Device/ST/STM32L4xx/Include -I ../../../../../../Drivers/BSP/STM32L4xx_Nucleo -I ../../../../../../Middlewares/ST/STM32_Cryptographic/STM32L4/Inc -I ../../../../../../Middlewares/ST/STSAFE_Axx0/CoreModules/Inc -I ../Inc-I.\RTE\_NUCLEO-L476RG_Key_Pair_Generation_Debug-IE:\KEIL\Packs\ARM\CMSIS\5.8.0\CMSIS\Core\Include-IE:\KEIL\Packs\Keil\STM32L4xx_DFP\2.6.0\Drivers\CMSIS\Device\ST\STM32L4xx\Include-D__UVISION_VERSION="536" -D_RTE_ -DSTM32L476xx -D_RTE_ -DUSE_HAL_DRIVER -DSTM32L476xx -DSTSAFE_A110-o .\nucleo-l476rg_key_pair_generation_debug\obj\stm32l4xx_hal_uart_ex.o --omf_browse .\nucleo-l476rg_key_pair_generation_debug\obj\stm32l4xx_hal_uart_ex.crf --depend .\nucleo-l476rg_key_pair_generation_debug\obj\stm32l4xx_hal_uart_ex.d)
+I (../../../../../../Drivers/STM32L4xx_HAL_Driver/Inc/stm32l4xx_hal.h)(0x6182A7E0)
+I (../Inc/stm32l4xx_hal_conf.h)(0x6182A7E3)
+I (../../../../../../Drivers/STM32L4xx_HAL_Driver/Inc/stm32l4xx_hal_rcc.h)(0x6182A7E0)
+I (../../../../../../Drivers/STM32L4xx_HAL_Driver/Inc/stm32l4xx_hal_def.h)(0x6182A7E0)
+I (../../../../../../Drivers/CMSIS/Device/ST/STM32L4xx/Include/stm32l4xx.h)(0x6182A7DB)
+I (../../../../../../Drivers/CMSIS/Device/ST/STM32L4xx/Include/stm32l476xx.h)(0x6182A7DB)
+I (../../../../../../Drivers/CMSIS/Include/core_cm4.h)(0x6182A7DC)
+I (E:\KEIL\ARM\ARMCC\include\stdint.h)(0x6025237E)
+I (../../../../../../Drivers/CMSIS/Include/cmsis_version.h)(0x6182A7DC)
+I (../../../../../../Drivers/CMSIS/Include/cmsis_compiler.h)(0x6182A7DC)
+I (../../../../../../Drivers/CMSIS/Include/cmsis_armcc.h)(0x6182A7DC)
+I (../../../../../../Drivers/CMSIS/Include/mpu_armv7.h)(0x6182A7DC)
+I (../../../../../../Drivers/CMSIS/Device/ST/STM32L4xx/Include/system_stm32l4xx.h)(0x6182A7DB)
+I (../../../../../../Drivers/STM32L4xx_HAL_Driver/Inc/Legacy/stm32_hal_legacy.h)(0x6182A7E0)
+I (E:\KEIL\ARM\ARMCC\include\stddef.h)(0x6025237E)
+I (../../../../../../Drivers/STM32L4xx_HAL_Driver/Inc/stm32l4xx_hal_rcc_ex.h)(0x6182A7E0)
+I (../../../../../../Drivers/STM32L4xx_HAL_Driver/Inc/stm32l4xx_hal_exti.h)(0x6182A7E0)
+I (../../../../../../Drivers/STM32L4xx_HAL_Driver/Inc/stm32l4xx_hal_gpio.h)(0x6182A7E0)
+I (../../../../../../Drivers/STM32L4xx_HAL_Driver/Inc/stm32l4xx_hal_gpio_ex.h)(0x6182A7E0)
+I (../../../../../../Drivers/STM32L4xx_HAL_Driver/Inc/stm32l4xx_hal_dma.h)(0x6182A7E0)
+I (../../../../../../Drivers/STM32L4xx_HAL_Driver/Inc/stm32l4xx_hal_dma_ex.h)(0x6182A7E0)
+I (../../../../../../Drivers/STM32L4xx_HAL_Driver/Inc/stm32l4xx_hal_cortex.h)(0x6182A7E0)
+I (../../../../../../Drivers/STM32L4xx_HAL_Driver/Inc/stm32l4xx_hal_crc.h)(0x6182A7E0)
+I (../../../../../../Drivers/STM32L4xx_HAL_Driver/Inc/stm32l4xx_hal_crc_ex.h)(0x6182A7E0)
+I (../../../../../../Drivers/STM32L4xx_HAL_Driver/Inc/stm32l4xx_hal_flash.h)(0x6182A7E0)
+I (../../../../../../Drivers/STM32L4xx_HAL_Driver/Inc/stm32l4xx_hal_flash_ex.h)(0x6182A7E0)
+I (../../../../../../Drivers/STM32L4xx_HAL_Driver/Inc/stm32l4xx_hal_flash_ramfunc.h)(0x6182A7E0)
+I (../../../../../../Drivers/STM32L4xx_HAL_Driver/Inc/stm32l4xx_hal_i2c.h)(0x6182A7E0)
+I (../../../../../../Drivers/STM32L4xx_HAL_Driver/Inc/stm32l4xx_hal_i2c_ex.h)(0x6182A7E0)
+I (../../../../../../Drivers/STM32L4xx_HAL_Driver/Inc/stm32l4xx_hal_pwr.h)(0x6182A7E0)
+I (../../../../../../Drivers/STM32L4xx_HAL_Driver/Inc/stm32l4xx_hal_pwr_ex.h)(0x6182A7E0)
+I (../../../../../../Drivers/STM32L4xx_HAL_Driver/Inc/stm32l4xx_hal_uart.h)(0x6182A7E0)
+I (../../../../../../Drivers/STM32L4xx_HAL_Driver/Inc/stm32l4xx_hal_uart_ex.h)(0x6182A7E0)
+F (..\..\..\..\..\..\Middlewares\ST\STM32_Cryptographic\Lib\STM32CryptographicV3.0.0_CM4_KEIL_slsm1elfspf.lib)(0x00000000)()
+F (../../../../../../Middlewares/ST/STSAFE_Axx0/CoreModules/Src/stsafea_core.c)(0x64269911)(--c99 -c --cpu Cortex-M4.fp.sp -D__MICROLIB -g -O0 --apcs=interwork --split_sections -I ../../../../../../Drivers/STM32L4xx_HAL_Driver/Inc -I ../../../../../../Drivers/CMSIS/Include -I ../../../../../../Drivers/CMSIS/Device/ST/STM32L4xx/Include -I ../../../../../../Drivers/BSP/STM32L4xx_Nucleo -I ../../../../../../Middlewares/ST/STM32_Cryptographic/STM32L4/Inc -I ../../../../../../Middlewares/ST/STSAFE_Axx0/CoreModules/Inc -I ../Inc-I.\RTE\_NUCLEO-L476RG_Key_Pair_Generation_Debug-IE:\KEIL\Packs\ARM\CMSIS\5.8.0\CMSIS\Core\Include-IE:\KEIL\Packs\Keil\STM32L4xx_DFP\2.6.0\Drivers\CMSIS\Device\ST\STM32L4xx\Include-D__UVISION_VERSION="536" -D_RTE_ -DSTM32L476xx -D_RTE_ -DUSE_HAL_DRIVER -DSTM32L476xx -DSTSAFE_A110-o .\nucleo-l476rg_key_pair_generation_debug\obj\stsafea_core.o --omf_browse .\nucleo-l476rg_key_pair_generation_debug\obj\stsafea_core.crf --depend .\nucleo-l476rg_key_pair_generation_debug\obj\stsafea_core.d)
+I (../../../../../../Middlewares/ST/STSAFE_Axx0/CoreModules/Inc/stsafea_core.h)(0x651C1EAA)
+I (../../../../../../Middlewares/ST/STSAFE_Axx0/CoreModules/Inc/stsafeaxxx.h)(0x64269911)
+I (../../../../../../Middlewares/ST/STSAFE_Axx0/CoreModules/Inc/stsafea110.h)(0x64269911)
+I (../Inc/stsafea_conf.h)(0x6512F46F)
+I (E:\KEIL\ARM\ARMCC\include\stdint.h)(0x6025237E)
+I (../../../../../../Middlewares/ST/STSAFE_Axx0/CoreModules/Inc/stsafea_types.h)(0x64269911)
+I (../../../../../../Middlewares/ST/STSAFE_Axx0/CoreModules/Inc/stsafea_crypto.h)(0x64269911)
+I (../../../../../../Middlewares/ST/STSAFE_Axx0/CoreModules/Inc/stsafea_service.h)(0x64269911)
+I (E:\KEIL\ARM\ARMCC\include\string.h)(0x6025237E)
+F (../../../../../../Middlewares/ST/STSAFE_Axx0/CoreModules/Src/stsafea_crypto.c)(0x64269911)(--c99 -c --cpu Cortex-M4.fp.sp -D__MICROLIB -g -O0 --apcs=interwork --split_sections -I ../../../../../../Drivers/STM32L4xx_HAL_Driver/Inc -I ../../../../../../Drivers/CMSIS/Include -I ../../../../../../Drivers/CMSIS/Device/ST/STM32L4xx/Include -I ../../../../../../Drivers/BSP/STM32L4xx_Nucleo -I ../../../../../../Middlewares/ST/STM32_Cryptographic/STM32L4/Inc -I ../../../../../../Middlewares/ST/STSAFE_Axx0/CoreModules/Inc -I ../Inc-I.\RTE\_NUCLEO-L476RG_Key_Pair_Generation_Debug-IE:\KEIL\Packs\ARM\CMSIS\5.8.0\CMSIS\Core\Include-IE:\KEIL\Packs\Keil\STM32L4xx_DFP\2.6.0\Drivers\CMSIS\Device\ST\STM32L4xx\Include-D__UVISION_VERSION="536" -D_RTE_ -DSTM32L476xx -D_RTE_ -DUSE_HAL_DRIVER -DSTM32L476xx -DSTSAFE_A110-o .\nucleo-l476rg_key_pair_generation_debug\obj\stsafea_crypto.o --omf_browse .\nucleo-l476rg_key_pair_generation_debug\obj\stsafea_crypto.crf --depend .\nucleo-l476rg_key_pair_generation_debug\obj\stsafea_crypto.d)
+I (../../../../../../Middlewares/ST/STSAFE_Axx0/CoreModules/Inc/stsafea_crypto.h)(0x64269911)
+I (../../../../../../Middlewares/ST/STSAFE_Axx0/CoreModules/Inc/stsafeaxxx.h)(0x64269911)
+I (../../../../../../Middlewares/ST/STSAFE_Axx0/CoreModules/Inc/stsafea110.h)(0x64269911)
+I (../Inc/stsafea_conf.h)(0x6512F46F)
+I (E:\KEIL\ARM\ARMCC\include\stdint.h)(0x6025237E)
+I (../../../../../../Middlewares/ST/STSAFE_Axx0/CoreModules/Inc/stsafea_types.h)(0x64269911)
+I (E:\KEIL\ARM\ARMCC\include\string.h)(0x6025237E)
+F (../../../../../../Middlewares/ST/STSAFE_Axx0/CoreModules/Src/stsafea_service.c)(0x651BE00D)(--c99 -c --cpu Cortex-M4.fp.sp -D__MICROLIB -g -O0 --apcs=interwork --split_sections -I ../../../../../../Drivers/STM32L4xx_HAL_Driver/Inc -I ../../../../../../Drivers/CMSIS/Include -I ../../../../../../Drivers/CMSIS/Device/ST/STM32L4xx/Include -I ../../../../../../Drivers/BSP/STM32L4xx_Nucleo -I ../../../../../../Middlewares/ST/STM32_Cryptographic/STM32L4/Inc -I ../../../../../../Middlewares/ST/STSAFE_Axx0/CoreModules/Inc -I ../Inc-I.\RTE\_NUCLEO-L476RG_Key_Pair_Generation_Debug-IE:\KEIL\Packs\ARM\CMSIS\5.8.0\CMSIS\Core\Include-IE:\KEIL\Packs\Keil\STM32L4xx_DFP\2.6.0\Drivers\CMSIS\Device\ST\STM32L4xx\Include-D__UVISION_VERSION="536" -D_RTE_ -DSTM32L476xx -D_RTE_ -DUSE_HAL_DRIVER -DSTM32L476xx -DSTSAFE_A110-o .\nucleo-l476rg_key_pair_generation_debug\obj\stsafea_service.o --omf_browse .\nucleo-l476rg_key_pair_generation_debug\obj\stsafea_service.crf --depend .\nucleo-l476rg_key_pair_generation_debug\obj\stsafea_service.d)
+I (../../../../../../Middlewares/ST/STSAFE_Axx0/CoreModules/Inc/stsafea_service.h)(0x64269911)
+I (../../../../../../Middlewares/ST/STSAFE_Axx0/CoreModules/Inc/stsafeaxxx.h)(0x64269911)
+I (../../../../../../Middlewares/ST/STSAFE_Axx0/CoreModules/Inc/stsafea110.h)(0x64269911)
+I (../Inc/stsafea_conf.h)(0x6512F46F)
+I (E:\KEIL\ARM\ARMCC\include\stdint.h)(0x6025237E)
+I (../../../../../../Middlewares/ST/STSAFE_Axx0/CoreModules/Inc/stsafea_types.h)(0x64269911)
+I (E:\KEIL\ARM\ARMCC\include\string.h)(0x6025237E)

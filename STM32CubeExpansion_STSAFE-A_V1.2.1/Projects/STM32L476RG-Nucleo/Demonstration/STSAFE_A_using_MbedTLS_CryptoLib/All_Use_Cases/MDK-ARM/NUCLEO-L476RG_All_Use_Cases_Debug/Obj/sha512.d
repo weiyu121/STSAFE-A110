@@ -1,0 +1,11 @@
+.\nucleo-l476rg_all_use_cases_debug\obj\sha512.o: ../../../../../../Middlewares/Third_Party/MbedTLS/library/sha512.c
+.\nucleo-l476rg_all_use_cases_debug\obj\sha512.o: ../../../../../../Middlewares/Third_Party/MbedTLS/library/common.h
+.\nucleo-l476rg_all_use_cases_debug\obj\sha512.o: ../Inc/config_mbedtls.h
+.\nucleo-l476rg_all_use_cases_debug\obj\sha512.o: ../../../../../../Middlewares/Third_Party/MbedTLS/include/mbedtls/check_config.h
+.\nucleo-l476rg_all_use_cases_debug\obj\sha512.o: E:\KEIL\ARM\ARMCC\Bin\..\include\limits.h
+.\nucleo-l476rg_all_use_cases_debug\obj\sha512.o: ../../../../../../Middlewares/Third_Party/MbedTLS/include/mbedtls/sha512.h
+.\nucleo-l476rg_all_use_cases_debug\obj\sha512.o: E:\KEIL\ARM\ARMCC\Bin\..\include\stddef.h
+.\nucleo-l476rg_all_use_cases_debug\obj\sha512.o: E:\KEIL\ARM\ARMCC\Bin\..\include\stdint.h
+.\nucleo-l476rg_all_use_cases_debug\obj\sha512.o: ../../../../../../Middlewares/Third_Party/MbedTLS/include/mbedtls/platform_util.h
+.\nucleo-l476rg_all_use_cases_debug\obj\sha512.o: ../../../../../../Middlewares/Third_Party/MbedTLS/include/mbedtls/error.h
+.\nucleo-l476rg_all_use_cases_debug\obj\sha512.o: E:\KEIL\ARM\ARMCC\Bin\..\include\string.h
